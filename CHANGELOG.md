@@ -1,0 +1,286 @@
+# Corrections log
+
+Every claim made during this project that later turned out to be wrong, what replaced it, and
+how it was caught. This file exists because a project that only reports its successes is not
+reporting honestly — and because *how* an error gets caught is the most transferable thing a
+student can take from a piece of research.
+
+---
+
+## 1. "No genetic therapy for GNAO1 has reached patients"
+
+**Wrong.** Stated confidently, twice.
+
+An allele-specific antisense oligonucleotide, **Tianasen (ASO-GNAO1)**, has been in a
+first-in-human Phase 1/2 trial since **9 September 2025** (ClinicalTrials.gov
+[NCT07363603](https://clinicaltrials.gov/study/NCT07363603)). Its enrolment criterion is a
+confirmed **c.607G>A** variant — the exact variant this project had independently converged on.
+
+**How it was caught:** by finally running a ClinicalTrials.gov search that had been available
+from the first hour and was flagged as "not done" three separate times.
+
+**Lesson:** the cheapest available check was the one postponed longest. Order checks by cost,
+not by interest.
+
+---
+
+## 2. The zinc evidence was presented as stronger than it is
+
+**Overstated.** A striking single-patient response to oral zinc was cited as the most
+clinically advanced option.
+
+A completed 13-patient trial ([ZINCGNAO1](https://clinicaltrials.gov/study/NCT06412653),
+published as [Thiel et al. 2026](https://doi.org/10.1016/j.eclinm.2026.104092)) found zinc safe
+and feasible but with **no change in movement-disorder severity** — the outcome the single case
+had been dramatic about. Note also that the 13 participants carried 11 *different* variants, so
+it was never a clean test of any one of them.
+
+**How it was caught:** reading the trial record rather than stopping at the case report.
+
+**Lesson:** a dramatic n-of-1 usually does not reproduce. That is the base rate, and it should
+be the prior.
+
+---
+
+## 3. The structural explanation for why Gly203 matters
+
+**Wrong, and repeated several times**, including on the published page: that arginine at
+position 203 "jams a hinge."
+
+Two tests, both negative:
+
+| Test | Prediction if the claim were true | Measured |
+|---|---|---|
+| Backbone needs glycine | positive φ (glycine-only region) | **φ = −71.3°** — ordinary, any residue fits |
+| No room for a side chain | unusually crowded | **14 atoms within 6 Å vs median 21** — 2nd roomiest of 12 glycines |
+
+What replaced it: the site is roomy but **electrically crowded** — Lys46 at 3.69 Å, Asp201 at
+3.76 Å, Arg206 at 4.72 Å. Adding a third positive charge there is a plausible mechanism, and is
+labelled a **hypothesis**, not a finding.
+
+**Important caveat that keeps this open:** PDB 6K41 contains **no nucleotide**. The GTP that
+this motif exists to sense is absent from the structure, so the crowding measurement may
+understate the real situation.
+
+**How it was caught:** by testing a mechanism that had been asserted rather than measured, and
+by comparing Gly203 against every other glycine in the same protein instead of against
+intuition.
+
+**Lesson:** a mechanism that sounds right and is never measured is a story, not a result. The
+control — other glycines in the same structure — did the work.
+
+---
+
+## 4. The RNA-editing proposal was presented as more promising than it is
+
+**Overstated.** An ADAR-based RNA-editing approach was proposed as a way around the delivery
+problem, with enthusiasm, before its coverage was checked.
+
+On checking:
+
+- Only **12 of 76** variants are ADAR-addressable, and that set is a **strict subset** of what a
+  base editor reaches. It helps nobody a base editor could not also reach.
+- For **c.607G>A specifically** — the variant this project is about — it is the **worst of the
+  twelve** on local accessibility (0.128 mature mRNA, 0.103 pre-mRNA).
+- The best RNA-editing candidate is **c.118G>A (G40R)**, not G203R.
+
+The idea survives for the gene. It is poor for this particular variant.
+
+**Lesson:** check coverage before advocating a method.
+
+---
+
+## 5. "Delivery is essentially unsolved"
+
+**Too pessimistic.** Delivery was described as the largest and most intractable gap.
+
+[Günaydin et al. 2025](https://doi.org/10.1177/10430342251401888) prime-edited a single base
+throughout living mouse brain, using exactly the split-vector workaround that had been described
+here as hypothetical — and a blood-brain-barrier-crossing capsid given intravenously matched
+direct brain injection.
+
+**Lesson:** "hard" and "unsolved" are different claims, and the literature decides which applies.
+
+---
+
+## 6. A pegRNA design error, caught before it reached a file
+
+The first pass at prime-editing designs built each spacer from the **reference** genome. For any
+variant sitting inside the protospacer that is wrong — the guide would carry a mismatch against
+the very allele it is meant to bind, at a PAM-proximal position where mismatches hurt most.
+
+For c.607G>C the reference-built spacer ended `...GACGTCGG`; the correct patient-matched spacer
+ends `...GACGTCCG`.
+
+**How it was caught:** by simulating each design — applying the flap it encodes and checking the
+result equals the reference sequence — instead of trusting the construction logic.
+
+All 42 final designs pass that simulation.
+
+---
+
+## 7. A genomic coordinate recalled from memory
+
+An early step asserted chr16:56,336,760 for codon 203. The genome had an A there. The correct
+coordinate, **56,336,744**, was computed from the exon map and confirmed (codon reads `GGA`).
+
+**Lesson:** every coordinate in this repository is derived. None is recalled.
+
+---
+
+## 8. Two smaller fixes
+
+- **"G203R is the most frequently reported variant"** → it is *one of* the most frequent: 25 of
+  282 patients in the review consulted.
+- **"GNAI1 is identical to GNAO1 across FRLFDVGGQRSERKK"** (written in the private guide) → it
+  differs at residues 198 and 199. Identity runs from residue **200** onward: `FDVGGQRSERKK`.
+  Caught during the final verification pass.
+- **A figure panel claimed** off-target mismatches fall mostly outside the PAM-proximal half.
+  The counts said otherwise (1.50 of 3, against a chance value of 1.5). The title was rewritten
+  to state the chance-level result.
+
+---
+
+## 9. "Base and prime editing have barely been tried in the brain" — true, but incomplete in a way that mattered
+
+The working assumption while drafting the presentation material was that no gene-editing trial
+had targeted the central nervous system. A registry search found one, and it is the most
+relevant trial in the world to this project.
+
+`NCT06860672`: a child with Snijders Blok–Campeau syndrome — a dominant missense mutation,
+`CHD3 p.(Arg1025Trp)` — received a dual-vector AAV base editor by intrathecal injection on
+19 February 2025. **The child died on 31 March 2025 of thrombotic microangiopathy, recorded as
+definitely related to the study drug.** The trial was terminated.
+
+That design is almost exactly the hypothetical route described earlier in this project for
+GNAO1: a base editor, split across two AAV vectors to beat the packaging limit, delivered into
+spinal fluid, correcting one dominant missense variant in a neurodevelopmental gene.
+
+**How it was caught:** by searching the registry for the *condition* as well as the
+intervention, rather than assuming the absence of CNS trials.
+
+**Lesson:** "I'm not aware of any" and "there are none" are different statements. The earlier
+framing in this project — that delivery was a hypothetical obstacle — understated it. The
+obstacle is documented, and it has a name and a date.
+
+---
+
+# Second audit — 16 December 2026
+
+Everything below was found by re-deriving the results from source files rather than re-reading
+the notes: the genome from `hg38.2bit`, the variants from the ClinVar download, the structure
+from the coordinate file, the trials from their registry records, the DOIs from Crossref. Six
+things needed correcting. The headline scientific results survived.
+
+## 10. The `spacer` column held the reference genome, not the guide to order
+
+**This was the worst one, because it sat in the deliverable.**
+
+`gnao1_base_editing_feasibility.csv` had a column called `spacer`. For all 34 base-editable
+variants it contained the protospacer **as it appears in the reference genome** — which at the
+target position carries the *healthy* base. The guide you would actually order has to match the
+patient's allele, because for a base editor the patient's allele is the thing that supplies the
+substrate.
+
+For `c.607G>A` the column read `GACGTCGGAGGCCAGCGATC`. The guide to order is
+`GACGTCAGAGGCCAGCGATC`. Anyone who copied the column into an oligo order would have received a
+20-mer perfectly complementary to the wild-type allele.
+
+**What was NOT wrong**, and this matters: the analysis behind the column was correct throughout.
+Re-derived independently, the bystander counts were computed on the patient allele (34 of 34
+match), the window positions are right (34 of 34), the editable base is present at the stated
+position in every row, and the off-target scan was run with the **patient-matched** guide — which
+is why its closest genomic match is the patient's own healthy allele. The prose in
+`FINDINGS_RANKED.md` and `report_outline.md` quoted the correct guide all along. The defect was
+confined to one reported column and to the data dictionary, which did not describe that column at
+all.
+
+**Fix:** the column is now `protospacer_reference_genome`, and a new `spacer_patient_allele`
+column holds the guide to order. `src/base_editor_scan.py` gained a `patient_spacer()` function
+and a comment on the dataclass field warning against exactly this mistake, and its `__main__`
+now labels the two sequences unambiguously. The data dictionary documents both.
+
+**How it was caught:** by re-extracting the reference protospacer from the genome and comparing it
+to the column, instead of checking the column against itself.
+
+**Lesson:** this is the same bug as entry 6. I found it in the prime-editing designs, fixed it
+there, documented it — and never checked whether the same error was sitting in the base-editing
+table. Finding a bug is not the same as finding its class.
+
+## 11. Both p-values were one-sided and not labelled as such
+
+`p = 0.0018` for hotspot invariance is Fisher's exact test **one-sided**. Two-sided it is
+`0.0026`. Likewise `p = 1.2 × 10⁻¹¹` for paralogue identity is a one-sided Mann–Whitney;
+two-sided it is `2.4 × 10⁻¹¹`.
+
+A one-sided test is defensible here — the hypothesis genuinely is directional — but it has to be
+declared, and it was not, in four places. Both results remain strongly significant either way, so
+no conclusion changes. **Fix:** two-sided values throughout, labelled.
+
+## 12. "90 of 91 structures are receptor complexes" was wrong, and the inference overstated
+
+It is **91 of 91**. Reading every title, all of them are receptor or GPCR complexes, including
+the single X-ray structure (`6FUF`, rhodopsin–mini-Go); the 90 refers to how many are cryo-EM.
+`private/YASARA_AND_BLAST_GUIDE.md` had this right; `docs/FAQ.md` did not.
+
+More importantly, the FAQ asserted that the nucleotide pocket is "empty by design" in all of
+them. Ligand lists are populated for only **3 of the 91** records, and none of those three lists
+a nucleotide. So for the other 88 an empty pocket is an inference from what kind of structure
+they are — sound, but not a measurement. Only `6K41` was actually parsed. **Fix:** both passages
+now state the inference as an inference.
+
+## 13. VERVE-102 described as "running right now across 78 sites"
+
+The registry says 175 is the **planned** enrolment, not patients dosed; the trial began on
+24 September 2026; and of the 78 registered sites, only **5** were listed as recruiting. "A
+175-patient Phase 2 running across 78 sites" reads as a far larger ongoing programme than the
+record supports. **Fix:** corrected in three documents, with the dates and the open-site count
+stated.
+
+## 14. The Wilson disease parallel was overstated
+
+The speaker notes called PM577a "conceptually, exactly what we're proposing." It is the closest
+precedent, and it is genuinely a prime editor correcting one named missense variant. But Wilson
+disease is autosomal **recessive** — the trial requires biallelic *ATP7B* variants — so there is
+no healthy allele to protect and more correction is simply better. GNAO1 here is a heterozygous
+dominant-negative, where allele-selectivity is the whole problem. A specialist would have caught
+this in the first question. **Fix:** the difference is now stated in both documents.
+
+## 15. The three new documents made mechanistic claims with no sources
+
+`EDITING_LANDSCAPE.md`, `FAQ.md` and `SPEAKER_NOTES_EDITING.md` were written quickly and carried
+no citations, in a repository whose README promises them. **Fix:** each now ends with a sourcing
+section that separates what was read from a record, what is computed here, and what is
+uncited field background to be cited properly if it goes into the written report.
+
+## Verified unchanged
+
+Re-derived from source and confirmed: all sequence and coordinate facts; the 76/34/42 variant
+split; the guide, its window position, its PAM and its zero bystanders; the wild-type window
+`GTCGG` with no adenine; all 216 off-target sites re-extracted byte-identically from `hg38.2bit`
+with the 1/0/18/197 mismatch distribution and `POU6F1` as the lone coding site at 3 mismatches;
+the CpG result (10/10 against 24/66); the 34/42/12/0 route split; all 42 pegRNA flaps restoring
+reference; the 13-in-spacer and 9-in-PAM allele-selectivity counts; Gly203's crowding rank of 2
+of 12; the ADAR subset relationship and accessibility ranking; the conservation percentages and
+odds ratio; the NG and NGG PAM densities; and all 25 DOIs, none retracted.
+
+## 16. One paper was dated inconsistently, and one was cited from its abstract when the full text was available
+
+`Günaydin et al.` appeared as **2026** in `CHANGELOG.md` and `docs/literature.md` but as **2025**
+in `docs/EDITING_LANDSCAPE.md`. Crossref registers 2025; the 2026 is the print year. Standardised
+to 2025 throughout.
+
+More substantively, `Ji et al. 2026` was marked *Abstract only* in `docs/literature.md` and the
+claims resting on it were drawn from the abstract. The full text is open in PubMed Central
+(`PMC13399103`). Reading it supplied the mechanistic account of why post-mitotic neurons resist
+editing — replication-coupled repair versus maintenance repair, plus chromatin accessibility —
+which is a sharper argument than the abstract's one-line mention, and it supports a conclusion
+the project had not drawn: that the post-mitotic penalty falls harder on prime editing than on
+base editing, because only prime editing asks the cell to incorporate a template.
+
+That is now a section of `docs/EDITING_LANDSCAPE.md` and a short teaching passage in `README.md`,
+flagged in both places as a mechanistic prediction rather than a measured result.
+
+**Lesson:** the citation was accurate from the abstract. It was also costing the project its best
+available argument, which was two paragraphs into the full text. "Accurate" and "sufficient" are
+different standards.

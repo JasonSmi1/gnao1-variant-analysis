@@ -1,0 +1,77 @@
+hgvs_c,codon,aa,sub,route
+c.4G>C,2,G2R,G>C,prime editing only
+c.17G>T,6,S6I,G>T,prime editing only
+c.38T>C,13,L13P,T>C,base editor only
+c.57T>G,19,I19M,T>G,prime editing only
+c.67C>T,23,L23F,C>T,base editor only
+c.118G>A,40,G40R,G>A,ADAR (RNA) or base editor
+c.118G>T,40,G40W,G>T,prime editing only
+c.119G>A,40,G40E,G>A,ADAR (RNA) or base editor
+c.119G>C,40,G40A,G>C,prime editing only
+c.119G>T,40,G40V,G>T,prime editing only
+c.124G>A,42,G42R,G>A,ADAR (RNA) or base editor
+c.124G>C,42,G42R,G>C,prime editing only
+c.130T>C,44,S44P,T>C,base editor only
+c.133G>C,45,G45R,G>C,prime editing only
+c.136A>G,46,K46E,A>G,base editor only
+c.138A>T,46,K46N,A>T,prime editing only
+c.140G>A,47,S47N,G>A,ADAR (RNA) or base editor
+c.143C>A,48,T48N,C>A,prime editing only
+c.143C>T,48,T48I,C>T,base editor only
+c.155A>C,52,Q52P,A>C,prime editing only
+c.155A>G,52,Q52R,A>G,base editor only
+c.156G>C,52,Q52H,G>C,prime editing only
+c.220T>G,74,Y74D,T>G,prime editing only
+c.451G>A,151,D151N,G>A,ADAR (RNA) or base editor
+c.470T>C,157,L157P,T>C,base editor only
+c.502T>G,168,Y168D,T>G,prime editing only
+c.509C>G,170,P170R,C>G,prime editing only
+c.521A>G,174,D174G,A>G,base editor only
+c.545C>T,182,T182I,C>T,base editor only
+c.550G>C,184,G184R,G>C,prime editing only
+c.596T>C,199,L199P,T>C,base editor only
+c.601G>T,201,D201Y,G>T,prime editing only
+c.602A>T,201,D201V,A>T,prime editing only
+c.607G>A,203,G203R,G>A,ADAR (RNA) or base editor
+c.607G>C,203,G203R,G>C,prime editing only
+c.608G>A,203,G203E,G>A,ADAR (RNA) or base editor
+c.610G>C,204,G204R,G>C,prime editing only
+c.614A>C,205,Q205P,A>C,prime editing only
+c.616C>G,206,R206G,C>G,prime editing only
+c.617G>T,206,R206L,G>T,prime editing only
+c.620C>A,207,S207Y,C>A,prime editing only
+c.620C>T,207,S207F,C>T,base editor only
+c.625C>G,209,R209G,C>G,prime editing only
+c.625C>T,209,R209C,C>T,base editor only
+c.626G>A,209,R209H,G>A,ADAR (RNA) or base editor
+c.626G>T,209,R209L,G>T,prime editing only
+c.631A>C,211,K211Q,A>C,prime editing only
+c.649G>A,217,E217K,G>A,ADAR (RNA) or base editor
+c.662C>A,221,A221D,C>A,prime editing only
+c.680C>T,227,A227V,C>T,base editor only
+c.683T>C,228,L228P,T>C,base editor only
+c.687C>G,229,S229R,C>G,prime editing only
+c.692A>G,231,Y231C,A>G,base editor only
+c.709G>A,237,E237K,G>A,ADAR (RNA) or base editor
+c.711A>C,237,E237D,A>C,prime editing only
+c.713A>G,238,D238G,A>G,base editor only
+c.725A>C,242,N242T,A>C,prime editing only
+c.731T>A,244,M244K,T>A,prime editing only
+c.736G>A,246,E246K,G>A,ADAR (RNA) or base editor
+c.736G>C,246,E246Q,G>C,prime editing only
+c.737A>G,246,E246G,A>G,base editor only
+c.737A>T,246,E246V,A>T,prime editing only
+c.751T>A,251,F251I,T>A,prime editing only
+c.809A>G,270,N270S,A>G,base editor only
+c.810C>A,270,N270K,C>A,prime editing only
+c.813G>C,271,K271N,G>C,prime editing only
+c.813G>T,271,K271N,G>T,prime editing only
+c.817G>T,273,D273Y,G>T,prime editing only
+c.818A>G,273,D273G,A>G,base editor only
+c.836T>A,279,I279N,T>A,prime editing only
+c.844T>C,282,S282P,T>C,base editor only
+c.851T>C,284,L284S,T>C,base editor only
+c.871T>A,291,Y291N,T>A,prime editing only
+c.982G>T,328,D328Y,G>T,prime editing only
+c.983A>G,328,D328G,A>G,base editor only
+c.1054G>A,352,G352S,G>A,ADAR (RNA) or base editor

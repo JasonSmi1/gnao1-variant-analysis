@@ -1,0 +1,35 @@
+hgvs_c,hgvs_p,codon,exon,editor,nuclease,pam,guide_vs_mutant_allele,strand,pos,n_bystander_4_8,n_editable_pos9,protein_if_full_window_edited,clean,clinsig,stars
+c.67C>T,p.Leu23Phe,23,1,ABE,SpRY(NYN),TTG,TGAAGTTTTTCTCAATCGCC,-,4,0,1,wild-type,True,Likely pathogenic,1
+c.118G>A,p.Gly40Arg,40,1,ABE,SpCas9-NG,TG,TGCTCAGTAAGGACCGCCGC,+,6,0,1,wild-type,True,Pathogenic/Likely pathogenic,2
+c.119G>A,p.Gly40Glu,40,2,ABE,SpRY(NRN),AAA,CAGAGGCTGGAGAATCAGGA,+,4,0,0,wild-type,True,Pathogenic/Likely pathogenic,2
+c.124G>A,p.Gly42Arg,42,2,ABE,SpRY(NRN),AAG,GGGGCTAGAGAATCAGGAAA,+,7,0,1,wild-type,True,Pathogenic,2
+c.130T>C,p.Ser44Pro,44,2,CBE,SpRY(NYN),CCA,TGGAGAACCAGGAAAAAGCA,+,8,0,1,wild-type,True,Pathogenic,1
+c.136A>G,p.Lys46Glu,46,2,CBE,SpRY(NYN),GCC,TGCTTTCTCCTGATTCTCCA,-,7,0,2,wild-type,True,Pathogenic,1
+c.143C>T,p.Thr48Ile,48,2,ABE,SpRY(NYN),TCC,ATGATGCTTTTTCCTGATTC,-,4,0,0,wild-type,True,Pathogenic/Likely pathogenic,2
+c.521A>G,p.Asp174Gly,174,5,CBE,SpRY(NYN),GCT,GAGGATGCCCTGCTCGGTGG,-,8,0,1,wild-type,True,Pathogenic,1
+c.545C>T,p.Thr182Ile,182,5,ABE,SpCas9,CGG,CAGTGATTTTGACCCTGGTT,-,6,0,0,wild-type,True,Likely pathogenic,0
+c.596T>C,p.Leu199Pro,199,6,CBE,SpRY(NRN),CAG,GGCCGTTTGACGTCGGAGGC,+,4,0,1,wild-type,True,Pathogenic,1
+c.607G>A,p.Gly203Arg,203,6,ABE,SpCas9-NG,TG,GACGTCAGAGGCCAGCGATC,+,7,0,1,wild-type,True,Pathogenic,2
+c.608G>A,p.Gly203Glu,203,6,ABE,SpCas9-NG,TG,GACGTCGAAGGCCAGCGATC,+,8,0,1,wild-type,True,Pathogenic,1
+c.625C>T,p.Arg209Cys,209,6,ABE,SpRY(NYN),TCC,TTGCATTCAGATCGCTGGCC,-,5,0,1,wild-type,True,Pathogenic,2
+c.649G>A,p.Glu217Lys,217,6,ABE,SpRY(NYN),CCA,TTGCTTCAAGGACGTCACGG,+,8,0,1,wild-type,True,Pathogenic/Likely pathogenic,2
+c.680C>T,p.Ala227Val,227,6,ABE,SpRY(NYN),ATG,TGAGCACGACACAGAAAATG,-,6,0,2,wild-type,True,Pathogenic/Likely pathogenic,2
+c.809A>G,p.Asn270Ser,270,7,CBE,SpCas9,TGG,CTTGCTGAGGAAGAGAATGA,-,5,0,0,wild-type,True,Likely pathogenic,1
+c.818A>G,p.Asp273Gly,273,7,CBE,SpCas9-NG,GG,AAAGAGACCTTTCTTGTTGA,-,8,0,1,wild-type,True,Likely pathogenic,1
+c.844T>C,p.Ser282Pro,282,7,CBE,SpRY(NYN),TCT,CAAGAAGCCACCTTTGACCA,+,8,0,1,wild-type,True,Likely pathogenic,1
+c.851T>C,p.Leu284Ser,284,7,CBE,SpRY(NYN),CTG,ACCTTCGACCATCTGCTTTC,+,6,0,2,wild-type,True,Pathogenic,1
+c.1054G>A,p.Gly352Ser,352,8,ABE,SpCas9-NG,TG,TGCAGCTTGTACTGACCTCT,+,4,0,0,wild-type,True,Pathogenic/Likely pathogenic,2
+c.38T>C,p.Leu13Pro,13,1,CBE,SpRY(NYN),ATT,CCCCCGAGCGGAGCAAGGCG,+,4,1,2,wild-type,True,Likely pathogenic,1
+c.155A>G,p.Gln52Arg,52,2,CBE,SpRY(NYN),TTT,ATCCGCTTCACAATGGTGCT,-,4,1,2,wild-type,True,Pathogenic,2
+c.470T>C,p.Leu157Pro,157,5,CBE,SpRY(NRN),GAT,TACCCGGACAGCCTGGATCG,+,5,1,2,wild-type,True,Pathogenic/Likely pathogenic,2
+c.620C>T,p.Ser207Phe,207,6,ABE,SpCas9-NG,CG,GCGTTCAAATCGCTGGCCTC,-,8,1,1,wild-type,True,Pathogenic/Likely pathogenic,2
+c.140G>A,p.Ser47Asn,47,2,ABE,SpRY(NYN),ATG,AAAACACCATTGTGAAGCAG,+,4,1,2,Thr48Ala,False,Pathogenic,2
+c.451G>A,p.Asp151Asn,151,4,ABE,SpCas9-NG,AG,AACAACTCTGCCAAATAGTG,+,4,1,0,Asp151Gly,False,Likely pathogenic,2
+c.692A>G,p.Tyr231Cys,231,6,CBE,SpCas9-NG,CG,CTGGTCACAGCCGCTGAGCG,-,8,1,0,Asp232Asn,False,Pathogenic,2
+c.709G>A,p.Glu237Lys,237,6,ABE,SpCas9,CGG,GCTCCACAAAGACGAAACCA,+,8,1,1,His236Arg,False,Pathogenic/Likely pathogenic,2
+c.713A>G,p.Asp238Gly,238,6,CBE,SpCas9-NG,GG,TTCGCCTTCGTGGAGCACCT,-,5,1,2,Asp238Asn,False,Likely pathogenic,1
+c.736G>A,p.Glu246Lys,246,7,ABE,SpCas9-NG,CG,CACAAGTCTCTCATGCTCTT,+,4,1,0,Glu246Gly,False,Pathogenic,2
+c.737A>G,p.Glu246Gly,246,7,CBE,SpCas9,CGG,GACCCGTGCATGCGGTTCTG,-,4,1,2,Glu246Lys,False,Pathogenic,0
+c.983A>G,p.Asp328Gly,328,8,CBE,SpCas9-NG,TG,CGTGCCTGTGGCACAAGTCA,-,5,1,0,Asp328Asn,False,Likely pathogenic,1
+c.626G>A,p.Arg209His,209,6,ABE,SpCas9-NG,TG,AACACAAGAAGTGGATCCAT,+,4,2,1,Lys210Gly,False,Pathogenic,2
+c.683T>C,p.Leu228Pro,228,6,CBE,SpCas9,AGG,CGCGCCCAGCGGCTATGACC,+,6,2,1,Leu228Phe,False,Likely pathogenic,1

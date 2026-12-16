@@ -1,0 +1,137 @@
+{
+ "Rhesus macaque": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Mouse": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Opossum": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Saltwater crocodile": {
+  "kind": "ortholog",
+  "aa": 111,
+  "coverage_of_human": 0.3136
+ },
+ "Chinese softshell turtle": {
+  "kind": "ortholog",
+  "aa": 302,
+  "coverage_of_human": 0.8531
+ },
+ "Zebrafish": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Atlantic salmon": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Fugu": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Elephant shark": {
+  "kind": "ortholog",
+  "aa": 313,
+  "coverage_of_human": 0.8842
+ },
+ "Sea lamprey": {
+  "kind": "ortholog",
+  "aa": 111,
+  "coverage_of_human": 0.3136
+ },
+ "Fruit fly": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "Nematode": {
+  "kind": "ortholog",
+  "aa": 354,
+  "coverage_of_human": 1.0
+ },
+ "GNA15 (paralogue)": {
+  "kind": "paralog",
+  "aa": 374,
+  "coverage_of_human": 0.9944
+ },
+ "GNAI3 (paralogue)": {
+  "kind": "paralog",
+  "aa": 354,
+  "coverage_of_human": 0.9972
+ },
+ "GNAS (paralogue)": {
+  "kind": "paralog",
+  "aa": 394,
+  "coverage_of_human": 0.9944
+ },
+ "GNA11 (paralogue)": {
+  "kind": "paralog",
+  "aa": 359,
+  "coverage_of_human": 0.9944
+ },
+ "GNAT1 (paralogue)": {
+  "kind": "paralog",
+  "aa": 350,
+  "coverage_of_human": 0.9831
+ },
+ "GNAI2 (paralogue)": {
+  "kind": "paralog",
+  "aa": 355,
+  "coverage_of_human": 1.0
+ },
+ "GNA13 (paralogue)": {
+  "kind": "paralog",
+  "aa": 377,
+  "coverage_of_human": 0.9972
+ },
+ "GNAI1 (paralogue)": {
+  "kind": "paralog",
+  "aa": 354,
+  "coverage_of_human": 0.9972
+ },
+ "GNAZ (paralogue)": {
+  "kind": "paralog",
+  "aa": 355,
+  "coverage_of_human": 1.0
+ },
+ "GNAT2 (paralogue)": {
+  "kind": "paralog",
+  "aa": 354,
+  "coverage_of_human": 0.9944
+ },
+ "GNAL (paralogue)": {
+  "kind": "paralog",
+  "aa": 458,
+  "coverage_of_human": 0.9944
+ },
+ "GNA12 (paralogue)": {
+  "kind": "paralog",
+  "aa": 381,
+  "coverage_of_human": 0.9972
+ },
+ "GNA14 (paralogue)": {
+  "kind": "paralog",
+  "aa": 355,
+  "coverage_of_human": 0.9944
+ },
+ "GNAQ (paralogue)": {
+  "kind": "paralog",
+  "aa": 359,
+  "coverage_of_human": 0.9944
+ },
+ "GNAT3 (paralogue)": {
+  "kind": "paralog",
+  "aa": 354,
+  "coverage_of_human": 0.9972
+ }
+}

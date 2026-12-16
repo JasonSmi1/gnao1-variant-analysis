@@ -1,0 +1,13 @@
+hgvs_c,hgvs_p,aa_change,codon,sub,exon,nt_to_exon_5p,nt_to_exon_3p,adar_addressable,n_A_within_25,n_damaging,nearest_damaging_nt,nearest_damaging_effect
+c.118G>A,p.Gly40Arg,G40R,40,G>A,1,117,0,True,18.0,10.0,10.0,E43G
+c.119G>A,p.Gly40Glu,G40E,40,G>A,2,0,42,True,18.0,10.0,9.0,E43G
+c.1054G>A,p.Gly352Ser,G352S,352,G>A,8,176,11,True,7.0,6.0,7.0,Y354C
+c.608G>A,p.Gly203Glu,G203E,203,G>A,6,14,115,True,12.0,9.0,6.0,D201G
+c.607G>A,p.Gly203Arg,G203R,203,G>A,6,13,116,True,12.0,9.0,5.0,D201G
+c.124G>A,p.Gly42Arg,G42R,42,G>A,2,5,37,True,15.0,8.0,4.0,E43G
+c.626G>A,p.Arg209His,R209H,209,G>A,6,32,97,True,13.0,10.0,2.0,K210E
+c.649G>A,p.Glu217Lys,E217K,217,G>A,6,55,74,True,12.0,11.0,1.0,K217R
+c.451G>A,p.Asp151Asn,D151N,151,G>A,4,147,13,True,13.0,12.0,1.0,N151S
+c.736G>A,p.Glu246Lys,E246K,246,G>A,7,12,141,True,14.0,12.0,1.0,K246R
+c.140G>A,p.Ser47Asn,S47N,47,G>A,2,21,21,True,18.0,13.0,1.0,N47D
+c.709G>A,p.Glu237Lys,E237K,237,G>A,6,115,14,True,16.0,14.0,1.0,K237R

@@ -1,0 +1,85 @@
+section,claim,computed,expected,result
+A sequence,CDS is 1065 nt,1065,1065,PASS
+A sequence,protein is 354 aa,354,354,PASS
+A sequence,CDS translates to the stored protein,True,True,PASS
+A sequence,residue 203 is glycine,G,G,PASS
+A sequence,codon 203 reads GGA,GGA,GGA,PASS
+A sequence,switch II DVGG sits at residues 201-204,DVGG,DVGG,PASS
+A sequence,P-loop GAGESGKST sits at residues 40-48,GAGESGKST,GAGESGKST,PASS
+A sequence,"c.607 maps to chr16:56,336,744",56336744,56336744,PASS
+A sequence,"reference base at chr16:56,336,744 is G",G,G,PASS
+B variants,76 pathogenic/likely-pathogenic coding missense variants,76,76,PASS
+B variants,every row is a missense consequence,True,True,PASS
+B variants,34 are transitions,34,34,PASS
+B variants,42 are transversions,42,42,PASS
+B variants,they hit 51 distinct residues,51,51,PASS
+B variants,12 are G>A on the coding strand,12,12,PASS
+C base editing,34 variants are base-editable,34,34,PASS
+C base editing,the base-editable set is exactly the transition set,True,True,PASS
+C base editing,c.607G>A guide to order (patient-matched),GACGTCAGAGGCCAGCGATC,GACGTCAGAGGCCAGCGATC,PASS
+C base editing,c.607G>A reference protospacer,GACGTCGGAGGCCAGCGATC,GACGTCGGAGGCCAGCGATC,PASS
+C base editing,c.607G>A best nuclease is SpCas9-NG,SpCas9-NG,SpCas9-NG,PASS
+C base editing,c.607G>A PAM is TG,TG,TG,PASS
+C base editing,c.607G>A target sits at window position 7,7,7,PASS
+C base editing,c.607G>A has zero bystanders,0,0,PASS
+C base editing,reference protospacer re-extracted from the genomic sequence,GACGTCGGAGGCCAGCGATC,GACGTCGGAGGCCAGCGATC,PASS
+C base editing,wild-type editing window is GTCGG,GTCGG,GTCGG,PASS
+C base editing,wild-type window holds no editable adenine,False,False,PASS
+C base editing,patient window holds exactly one adenine,1,1,PASS
+C base editing,each patient spacer differs from reference at exactly 1 position,[1],[1],PASS
+C base editing,the editable base is present at the stated window position (34/34),34,34,PASS
+C base editing,bystander counts recompute on the patient allele (34/34),34,34,PASS
+D CpG,10 variants are CpG-deamination products,10,10,PASS
+D CpG,all 10 are base-editable,10,10,PASS
+D CpG,24 of the other 66 are base-editable,"(24, 66)","(24, 66)",PASS
+E routes,routes partition all 76 variants,76,76,PASS
+E routes,no variant is unreachable,0,0,PASS
+E routes,42 are prime-editing-only,42,42,PASS
+E routes,22 are base-editor-only,22,22,PASS
+E routes,12 are reachable by ADAR or a base editor,12,12,PASS
+F prime editing,42 pegRNA designs,42,42,PASS
+F prime editing,all 42 simulated flaps restore the reference sequence,42,42,PASS
+F prime editing,38 designs use an NGG PAM,38,38,PASS
+F prime editing,all 42 have a PE3 second-nick option,42,42,PASS
+F prime editing,13 designs place the variant inside the protospacer,13,13,PASS
+F prime editing,9 designs place the variant inside the PAM,9,9,PASS
+F prime editing,22 designs are inherently allele-selective,22,22,PASS
+F prime editing,c.607G>C spacer (patient allele),TACAGGCTGTTTGACGTCCG,TACAGGCTGTTTGACGTCCG,PASS
+F prime editing,c.607G>C PBS is 13 nt,13,13,PASS
+F prime editing,c.607G>C RTT is 15 nt,15,15,PASS
+G structure,12 glycines analysed in the coordinate file,12,12,PASS
+G structure,Gly203 has 14 atoms within 6 A,14,14,PASS
+G structure,median glycine has 21 atoms within 6 A,21,21,PASS
+G structure,Gly203 is the 2nd roomiest of the 12,2,2,PASS
+G structure,91 PDB entries map to this protein,91,91,PASS
+G structure,90 of them are cryo-EM,90,90,PASS
+G structure,ligand lists are populated for only 3 of 91 (so pocket occupancy is an inference for the rest),3,3,PASS
+H conservation,354 residues scored,354,354,PASS
+H conservation,Gly203 identical in all 10 orthologues covering the position,"(10, 10)","(10, 10)",PASS
+H conservation,Gly203 identical in all 15 paralogues,"(15, 15)","(15, 15)",PASS
+H conservation,51 hotspot residues,51,51,PASS
+H conservation,hotspot residues invariant 88.2% of the time,88.2,88.2,PASS
+H conservation,other residues invariant 68.3% of the time,68.3,68.3,PASS
+H conservation,Fisher odds ratio 3.48,3.48,3.48,PASS
+H conservation,"Fisher p = 0.0026, TWO-SIDED",0.0026,0.0026,PASS
+H conservation,paralogue identity 0.852 vs 0.513,"(np.float64(0.852), np.float64(0.513))","(0.852, 0.513)",PASS
+H conservation,"paralogue identity p = 2.4e-11, TWO-SIDED",2.4e-11,2.4e-11,PASS
+I ADAR,12 variants are ADAR-addressable,12,12,PASS
+I ADAR,all of them are G>A on the coding strand,{'G>A'},{'G>A'},PASS
+I ADAR,the ADAR set is a strict subset of the base-editable set,True,True,PASS
+I ADAR,c.607G>A is the least accessible of the 12 in mature mRNA,G203R,G203R,PASS
+I ADAR,c.607G>A is the least accessible of the 12 in pre-mRNA,G203R,G203R,PASS
+I ADAR,G40R has the most clear design room (10 nt),"('G40R', 10)","('G40R', 10)",PASS
+J off-targets,216 sites within 4 mismatches,216,216,PASS
+J off-targets,mismatch distribution 1/0/18/197 at 1/2/3/4,"(np.int64(1), 0, np.int64(18), np.int64(197))","(1, 0, 18, 197)",PASS
+J off-targets,the closest match is the GNAO1 reference locus,"('chr16', 56336738)","('chr16', 56336738)",PASS
+J off-targets,that site's editing window holds no adenine,False,False,PASS
+J off-targets,"one coding site at 3 mismatches, and it is POU6F1","(1, ['POU6F1'])","(1, ['POU6F1'])",PASS
+J off-targets,19 coding sites at 4 mismatches,19,19,PASS
+J off-targets,no paralogue is hit within 4 mismatches,[],[],PASS
+J off-targets,mean PAM-proximal mismatches at 3 mm gives no positional protection,True,True,PASS
+J off-targets,mean PAM-proximal mismatches at 4 mm gives no positional protection,True,True,PASS
+J off-targets,all 216 protospacers re-extract identically from hg38.2bit,0,0,PASS
+J off-targets,all 216 mismatch counts recompute against the PATIENT-matched guide,216,216,PASS
+J off-targets,NG PAM density is 19.48% of positions,19.48,19.48,PASS
+J off-targets,NGG PAM density is 4.94% of positions,4.94,4.94,PASS

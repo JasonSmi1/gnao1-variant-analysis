@@ -1,0 +1,52 @@
+codon,aa_ref,n_alleles,changes,max_stars,clinsigs,exon
+40,G,5,"G40A,G40E,G40R,G40V,G40W",2,Likely pathogenic / Pathogenic / Pathogenic/Likely pathogenic,1
+209,R,4,"R209C,R209G,R209H,R209L",2,Pathogenic / Pathogenic/Likely pathogenic,6
+246,E,4,"E246G,E246K,E246Q,E246V",2,Likely pathogenic / Pathogenic,7
+52,Q,3,"Q52H,Q52P,Q52R",2,Likely pathogenic / Pathogenic,2
+203,G,3,"G203E,G203R",2,Pathogenic,6
+42,G,2,G42R,2,Pathogenic,2
+46,K,2,"K46E,K46N",1,Likely pathogenic / Pathogenic,2
+48,T,2,"T48I,T48N",2,Likely pathogenic / Pathogenic/Likely pathogenic,2
+201,D,2,"D201V,D201Y",1,Likely pathogenic / Pathogenic,6
+206,R,2,"R206G,R206L",2,Likely pathogenic / Pathogenic/Likely pathogenic,6
+207,S,2,"S207F,S207Y",2,Pathogenic / Pathogenic/Likely pathogenic,6
+237,E,2,"E237D,E237K",2,Likely pathogenic / Pathogenic/Likely pathogenic,6
+270,N,2,"N270K,N270S",1,Likely pathogenic / Pathogenic,7
+271,K,2,K271N,1,Likely pathogenic / Pathogenic,7
+273,D,2,"D273G,D273Y",1,Likely pathogenic,7
+328,D,2,"D328G,D328Y",1,Likely pathogenic,8
+2,G,1,G2R,1,Likely pathogenic,1
+6,S,1,S6I,0,Pathogenic,1
+13,L,1,L13P,1,Likely pathogenic,1
+19,I,1,I19M,1,Likely pathogenic,1
+23,L,1,L23F,1,Likely pathogenic,1
+44,S,1,S44P,1,Pathogenic,2
+45,G,1,G45R,2,Pathogenic/Likely pathogenic,2
+47,S,1,S47N,2,Pathogenic,2
+74,Y,1,Y74D,1,Pathogenic,3
+151,D,1,D151N,2,Likely pathogenic,4
+157,L,1,L157P,2,Pathogenic/Likely pathogenic,5
+168,Y,1,Y168D,1,Pathogenic,5
+170,P,1,P170R,1,Likely pathogenic,5
+174,D,1,D174G,1,Pathogenic,5
+182,T,1,T182I,0,Likely pathogenic,5
+184,G,1,G184R,1,Likely pathogenic,5
+199,L,1,L199P,1,Pathogenic,6
+204,G,1,G204R,1,Pathogenic,6
+205,Q,1,Q205P,1,Likely pathogenic,6
+211,K,1,K211Q,1,Pathogenic,6
+217,E,1,E217K,2,Pathogenic/Likely pathogenic,6
+221,A,1,A221D,2,Likely pathogenic,6
+227,A,1,A227V,2,Pathogenic/Likely pathogenic,6
+228,L,1,L228P,1,Likely pathogenic,6
+229,S,1,S229R,1,Likely pathogenic,6
+231,Y,1,Y231C,2,Pathogenic,6
+238,D,1,D238G,1,Likely pathogenic,6
+242,N,1,N242T,1,Pathogenic,7
+244,M,1,M244K,1,Likely pathogenic,7
+251,F,1,F251I,1,Likely pathogenic,7
+279,I,1,I279N,0,Pathogenic,7
+282,S,1,S282P,1,Likely pathogenic,7
+284,L,1,L284S,1,Pathogenic,7
+291,Y,1,Y291N,2,Pathogenic/Likely pathogenic,7
+352,G,1,G352S,2,Pathogenic/Likely pathogenic,8

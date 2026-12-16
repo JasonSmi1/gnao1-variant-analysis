@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GNAO1 — the one base a CRISPR editor could change</title>
+<meta name="claude:search" content="An interactive report on the GNAO1 gene and the rare neurological disease its mutations cause. It shows the Gao protein in 3D with every pathogenic mutation colour-coded onto the parts that grip and read GTP, a sortable table of all 76 pathogenic missense variants, and a diagram of the single DNA base an adenine base editor would have to change to correct the commonest variant, c.607G>A p.Gly203Arg. Part structural biology explainer, part CRISPR guide-RNA design readout.">
+<style>
+  :root { --bg:#fff; --fg:#191919; --dim:#6B6B6B; --rule:#e4e4e4; }
+  @media (prefers-color-scheme: dark) {
+    html:not([data-theme="light"]) { --bg:#191919; --fg:#efefef; --dim:#a8a8a8; --rule:#333; }
+  }
+  html[data-theme="dark"] { --bg:#191919; --fg:#efefef; --dim:#a8a8a8; --rule:#333; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    font-size:16px; line-height:1.62; -webkit-font-smoothing:antialiased; }
+  main { max-width:860px; margin:0 auto; padding:56px 24px 96px; }
+  h1 { font-size:28px; line-height:1.28; font-weight:600; margin:0 0 14px; letter-spacing:-0.01em; }
+  h2 { font-size:18px; font-weight:600; margin:52px 0 10px; }
+  h3 { font-size:16px; font-weight:600; margin:30px 0 6px; }
+  p { margin:0 0 14px; }
+  .lede { font-size:17px; color:var(--dim); margin-bottom:34px; }
+  .dim { color:var(--dim); }
+  .small { font-size:14px; color:var(--dim); }
+  code, .mono { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:14.5px; }
+  hr { border:0; border-top:1px solid var(--rule); margin:0; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 26px; }
+  button { font:inherit; font-size:14px; color:var(--fg); background:transparent;
+    border:1px solid var(--rule); border-radius:6px; padding:6px 12px; cursor:pointer; }
+  button:hover { border-color:var(--dim); }
+  science-view { display:block; margin:18px 0 8px; }
+  .facts { width:100%; border-collapse:collapse; margin:10px 0 24px; font-size:15px; }
+  .facts td { padding:9px 0; border-top:1px solid var(--rule); vertical-align:top; }
+  .facts td:first-child { color:var(--dim); width:44%; padding-right:18px; }
+  .note { border-left:2px solid var(--rule); padding-left:16px; margin:22px 0; color:var(--dim);
+    font-size:15px; }
+  ul { margin:0 0 16px; padding-left:20px; } li { margin-bottom:7px; }
+  a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>GNAO1: where the disease variants sit, and the one base a CRISPR editor could plausibly change</h1>
+<p class="lede">Everything below is computed from the GRCh38 reference sequence, the ClinVar record as
+gnomAD mirrored it on 11 October 2026, and two experimentally determined structures. No coordinate,
+guide sequence or variant on this page was recalled from memory.</p>
+<p class="small" style="margin-top:-6px">Revised 16 December 2026. Earlier versions of this page contained
+three claims that later testing contradicted, each now corrected in place: that no genetic therapy had reached
+patients (one has been enrolling since September 2025); that the single-patient zinc result was the strongest
+clinical evidence (a 13-patient trial has since reported no change in movement-disorder severity); and that
+arginine at position 203 jams a hinge (two structural tests say otherwise — see section 2). The genome-wide
+off-target screen and the finding that the healthy allele carries no editable base were added in the same
+revision. A full corrections log accompanies the project repository.</p>
+
+<h2>1 · The protein, and what the mutations have in common</h2>
+<p>GNAO1 encodes Gαo, the α-subunit of the Go protein and one of the most abundant proteins in the
+mammalian brain. It is a molecular timer: it binds GTP, holds a signal on, hydrolyses the GTP to GDP,
+and switches the signal off. The structure below is that timer caught in the act — Gαo (grey) docked onto
+a receptor, still holding its Gβ and Gγ partners.</p>
+<p>Spin it and look at where the coloured patches are. Every one of them is part of the machinery that
+grips, reads or hydrolyses the nucleotide. <strong>51 different residues</strong> carry
+a pathogenic missense change in ClinVar, and they are not scattered at random — they pile onto these few
+elements.</p>
+
+<science-view id="cx" file="gao_complex_6K41.cif" title="Gαo bound to Gβγ and a receptor (PDB 6K41)" style="height:540px">
+<script type="application/json">{"legend": "Region of G\u03b1o", "colors": [{"name": "G\u03b1o (the GNAO1 protein)", "at": "A", "color": "#c9c9c9"}, {"name": "P-loop \u2014 grips the phosphates", "at": "A:40-48", "color": "#3f6fc4"}, {"name": "Switch I", "at": "A:176-186", "color": "#8fb2e0"}, {"name": "Switch II \u2014 the moving lever", "at": "A:201-219", "color": "#1f4e9c"}, {"name": "Switch III", "at": "A:235-245", "color": "#8fb2e0"}, {"name": "NKxD + TCAT \u2014 read the base", "at": "A:270-273, A:324-327", "color": "#c87a1e"}, {"name": "Gly203 \u2014 the target", "at": "A:203", "color": "#c2318f"}, {"name": "G\u03b2 subunit", "at": "B", "color": "#a9b7a6"}, {"name": "G\u03b3 subunit", "at": "G", "color": "#c3cdc1"}, {"name": "receptor it docks onto", "at": "R", "color": "#e0d6c6"}], "labels": [{"at": "A:203", "text": "Gly203"}, {"at": "A:44", "text": "P-loop"}, {"at": "A:271", "text": "NKxD"}, {"at": "A:352", "text": "\u03b15 tip, touches receptor"}], "sticks": "A:203", "hidden": ["H"], "glass": ["R"]}</script>
+</science-view>
+<div class="row">
+  <button onclick="cx.show('A:203')">Gly203, the target</button>
+  <button onclick="cx.show('A:40-48')">P-loop</button>
+  <button onclick="cx.show('A:201-219')">Switch II</button>
+  <button onclick="cx.show('A:270-273, A:324-327')">Base-reading motifs</button>
+  <button onclick="cx.show('A:207, B')">Where Gαo grips Gβ</button>
+  <button onclick="cx.reset()">Whole complex</button>
+</div>
+<p class="small">PDB 6K41, cryo-EM at 2.9 Å (Yuan et al., <em>Nat Chem Biol</em> 2020). The crystallisation
+antibody is hidden and the receptor is shown as a transparent envelope. Chain A numbering matches UniProt
+P09471 exactly — I checked every modelled residue against the reference sequence. Residues 54–183 and
+235–241 are not resolved in this structure, which is why the helical domain looks missing; the predicted
+model further down fills it in.</p>
+
+<h3>How to read it</h3>
+<ul>
+<li><strong>Blue, dark blue, pale blue</strong> — the P-loop and the three switch regions. These clamp the
+phosphates of GTP and physically swing when GTP becomes GDP. That swing is the signal.</li>
+<li><strong>Orange</strong> — NKxD and TCAT. These two short motifs read the guanine base itself, which is
+how the protein tells GTP from ATP.</li>
+<li><strong>Pink</strong> — Gly203, the single residue this page is about.</li>
+<li><strong>Olive</strong> — Gβ and Gγ. When Gαo binds GTP it lets these go, and they carry their own signal
+to ion channels. A Gαo that cannot cycle holds onto them and silences that branch too.</li>
+</ul>
+
+<h2>2 · What I measured on the structure</h2>
+<p>Minimum heavy-atom distances, computed from the deposited coordinates:</p>
+<table class="facts">
+<tr><td>Residues within 8 Å of the P-loop</td><td>G40, G42, K46, T48, Q52, D201, <strong>G203</strong>, R206, R209, E246, N270, K271, D328 — 13 of the 22 hotspot residues</td></tr>
+<tr><td>Gly203 to the P-loop</td><td>4.2 Å — it sits directly against the phosphate clamp</td></tr>
+<tr><td>Gly203 to Gβ</td><td>8.4 Å — close to the interface but not touching it</td></tr>
+<tr><td>Residues actually touching Gβ</td><td>Ser207 (2.6 Å) and Glu217 (2.6 Å)</td></tr>
+<tr><td>Arg209 to Glu246</td><td>8.3 Å in this structure. With GTP bound these two form a salt bridge that locks the protein on; this structure is nucleotide-free, so the bridge is open — you are looking at the other half of the cycle</td></tr>
+<tr><td>Gly203 to Gly204</td><td>1.3 Å — a peptide bond. Gly203 sits immediately before the residue that anchors the γ-phosphate and holds that salt bridge together</td></tr>
+<tr><td>Residue touching the receptor</td><td>Gly352 (3.3 Å), at the very tip of the α5 helix</td></tr>
+<tr><td>Motif sequences, read off the verified protein</td><td>P-loop <span class="mono">GAGESGKST</span> · switch II <span class="mono">DVGG</span> · NKxD <span class="mono">NKKD</span> · TCAT <span class="mono">TCAT</span></td></tr>
+</table>
+<p>Gly203 is the third residue of <span class="mono">DVGG</span>, the DxxG motif that every GTPase in biology
+uses to sense whether the γ-phosphate is still there.</p>
+
+<h3>A correction: why glycine matters here is not settled</h3>
+<p>An earlier version of this page said that arginine at 203 jams a hinge, and that this is a mechanical
+explanation for the disease. <strong>I tested that claim two ways and it failed both times.</strong></p>
+<table class="facts">
+<tr><td>Does the backbone require glycine?</td><td><strong>No.</strong> φ = −71.3°, ψ = −23.4° — an ordinary
+right-handed conformation that any amino acid can adopt. Glycine-only backbone geometry would show a positive φ.</td></tr>
+<tr><td>Is there no room for a side chain?</td><td><strong>No.</strong> Measured against every glycine resolved
+in the structure rather than against intuition: 14 atoms within 6 Å of where a side chain would sit, against a
+median of 21. Gly203 is the <em>second roomiest</em> of the twelve.</td></tr>
+</table>
+<p>What the structure does show is that the position is roomy but <strong>electrically crowded</strong>. The
+three nearest things to where a side chain would begin are <span class="mono">Lys46</span> at 3.69 Å — the
+P-loop lysine that grips the phosphates — <span class="mono">Asp201</span> at 3.76 Å, and
+<span class="mono">Arg206</span> at 4.72 Å. Placing a third positive charge into a pocket that already holds
+two, immediately beside the catalytic lysine, is a plausible mechanism.</p>
+<p><strong>Plausible, not demonstrated.</strong> One confident mechanism has already failed two tests on this
+page and it would be poor practice to replace it with another assertion. There is also a limitation that keeps
+the question open: this structure is <em>nucleotide-free</em>, and of the 91 PDB entries that map to Gαo,
+90 are receptor complexes in which the G protein is nucleotide-free by design. The GTP that this motif exists
+to sense is absent from essentially the entire structural record for this protein, so the crowding measurement
+may understate the real occupancy of the site.</p>
+<p>The disease mechanism itself — that the variant protein is still made, still folds, still binds Gβγ and
+still occupies the receptor, while no longer completing a cycle — rests on the genetic evidence below, not on
+this structural reasoning.</p>
+
+<h2>3 · The one base</h2>
+<p>This is the result I would stake the page on. Of the <strong>76</strong> pathogenic or
+likely pathogenic missense alleles in ClinVar, <strong>42</strong> are transversions, which
+no base editor can make — those need prime editing. Of the 34 that a base editor could in
+principle reverse, I scanned the real sequence for every protospacer from seven different Cas enzymes and then
+translated <em>every</em> edit the enzyme could make inside its window. Only <strong>20</strong>
+come back as the exact wild-type protein with no other editable base in the window at all.</p>
+<p>The cleanest of those is also one of the most frequently reported variants in patients:
+<strong>c.607G&gt;A, p.Gly203Arg</strong>, at chr16:56,336,744. The review that catalogued 282 patients lists 25 carrying this exact change, almost all of them with the severe epilepsy-plus-movement-disorder form.</p>
+
+<div style="margin:26px 0 8px"><svg viewBox="0 0 760 330" width="100%" role="img" aria-label="Base-editing window for GNAO1 c.607G>A">
+<style>.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px}.s{font-family:inherit;font-size:11px;fill:#6B6B6B}.l{font-family:inherit;font-size:12.5px;fill:#191919}</style>
+<rect x="157" y="70" width="156" height="56" fill="#eaf0fa"/>
+<text x="235.0" y="63" text-anchor="middle" class="s">editing window (positions 4–8)</text>
+<text x="85.0" y="142" text-anchor="middle" class="s">1</text>
+<text x="205.0" y="142" text-anchor="middle" class="s">5</text>
+<text x="265.0" y="142" text-anchor="middle" class="s">7</text>
+<text x="355.0" y="142" text-anchor="middle" class="s">10</text>
+<text x="505.0" y="142" text-anchor="middle" class="s">15</text>
+<text x="655.0" y="142" text-anchor="middle" class="s">20</text>
+<text x="85.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="115.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">A</text>
+<text x="145.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">C</text>
+<text x="175.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="205.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">T</text>
+<text x="235.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">C</text>
+<text x="265.0" y="102" text-anchor="middle" class="m" fill="#c2318f" font-weight="700">A</text>
+<text x="295.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="325.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">A</text>
+<text x="355.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="385.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="415.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">C</text>
+<text x="445.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">C</text>
+<text x="475.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">A</text>
+<text x="505.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="535.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">C</text>
+<text x="565.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">G</text>
+<text x="595.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">A</text>
+<text x="625.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">T</text>
+<text x="655.0" y="102" text-anchor="middle" class="m" fill="#191919" font-weight="400">C</text>
+<rect x="666" y="72" width="68" height="52" fill="none" stroke="#c87a1e" stroke-width="1.2" rx="3"/>
+<text x="685.0" y="102" text-anchor="middle" class="m" fill="#c87a1e">T</text>
+<text x="715.0" y="102" text-anchor="middle" class="m" fill="#c87a1e">G</text>
+<text x="700" y="65" text-anchor="middle" class="s">PAM</text>
+<text x="60" y="102" text-anchor="end" class="s">5′</text>
+<text x="744" y="102" class="s">3′</text>
+<line x1="265.0" y1="152" x2="265.0" y2="120" stroke="#c2318f" stroke-width="1.4" marker-end="url(#ah)"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L8,5 L0,9 z" fill="#c2318f"/></marker></defs>
+<text x="265.0" y="170" text-anchor="middle" class="l" fill="#c2318f">the single base the editor changes: A → G</text>
+<rect x="250" y="196" width="90" height="30" fill="none" stroke="#9a9a9a" stroke-width="1" rx="3"/>
+<text x="295.0" y="189" text-anchor="middle" class="s">codon 203 (c.607–609)</text>
+<text x="265.0" y="216" text-anchor="middle" class="m" fill="#c2318f">A</text>
+<text x="295.0" y="216" text-anchor="middle" class="m" fill="#191919">G</text>
+<text x="325.0" y="216" text-anchor="middle" class="m" fill="#191919">A</text>
+<text x="362" y="216" class="l">= Arg &#160;&#160;<tspan fill="#6B6B6B">the disease allele</tspan></text>
+<rect x="250" y="244" width="90" height="30" fill="none" stroke="#3f6fc4" stroke-width="1.2" rx="3"/>
+<text x="265.0" y="264" text-anchor="middle" class="m" fill="#3f6fc4">G</text>
+<text x="295.0" y="264" text-anchor="middle" class="m" fill="#191919">G</text>
+<text x="325.0" y="264" text-anchor="middle" class="m" fill="#191919">A</text>
+<text x="362" y="264" class="l">= Gly &#160;&#160;<tspan fill="#6B6B6B">wild type, restored</tspan></text>
+<line x1="234" y1="222" x2="234" y2="242" stroke="#9a9a9a" stroke-width="1" marker-end="url(#ah2)"/>
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L8,5 L0,9 z" fill="#9a9a9a"/></marker></defs>
+</svg></div>
+<p class="small">The sequence shown is the patient's mutant allele on the forward strand, exactly as the
+reference genome reads with the single G→A change applied. Positions are counted from the far end of the
+20-base protospacer; an adenine base editor acts on roughly positions 4–8.</p>
+
+<table class="facts">
+<tr><td>Variant</td><td>NM_020988.3:c.607G&gt;A, p.(Gly203Arg) — chr16:56,336,744 G&gt;A, GRCh38</td></tr>
+<tr><td>ClinVar</td><td>Pathogenic, 2 review stars (reviewed by expert panel)</td></tr>
+<tr><td>Edit required</td><td>A → G on the forward strand — an adenine base editor, not a cut</td></tr>
+<tr><td>Enzyme</td><td>SpCas9-NG. Wild-type SpCas9 does <em>not</em> work here: there is no NGG anywhere in range</td></tr>
+<tr><td>PAM</td><td><span class="mono">TG</span> at chr16:56,336,758–759</td></tr>
+<tr><td>Guide (20 nt, matches the mutant allele)</td><td><span class="mono">5′-GACGTCAGAGGCCAGCGATC-3′</span></td></tr>
+<tr><td>Target sits at</td><td>position 7 — the centre of the editing window</td></tr>
+<tr><td>Other editable bases in positions 4–8</td><td><strong>none</strong></td></tr>
+<tr><td>The one other adenine nearby</td><td>position 9, c.609. Editing it alone changes nothing (AGA→AGG, still Arg); editing it together with the target gives GGG, still Gly. Either way the protein is unharmed.</td></tr>
+</table>
+
+<p>That last row is the unusual part. For this variant there is <em>no combination</em> of edits the enzyme
+can make within its window that produces a third, novel protein. It either leaves the mutant alone or restores
+glycine. Most targets are not like that.</p>
+
+<h3>The same guide also covers a second variant</h3>
+<p>c.608G&gt;A, p.(Gly203Glu), sits one base along, at position 8 of the identical protospacer. One guide RNA,
+two pathogenic alleles, both reverting cleanly to wild-type glycine.</p>
+
+<h3>What the comparison variants do</h3>
+<p>These are the cautionary cases, and they are why the whole-window translation matters:</p>
+<ul>
+<li><strong>c.736G&gt;A, p.(Glu246Lys)</strong> — one of the two commonest alleles. Reachable, but the adjacent
+base c.737 is also an adenine. Edit both and you get p.(Glu246Gly) — which is <em>itself a pathogenic variant in
+ClinVar</em>. Over-editing converts one disease allele into another.</li>
+<li><strong>c.709G&gt;A, p.(Glu237Lys)</strong> — the only hotspot reachable with ordinary wild-type SpCas9
+(a clean <span class="mono">CGG</span> PAM), but a bystander adenine at c.707 introduces p.(His236Arg).</li>
+<li><strong>c.626G&gt;A, p.(Arg209His)</strong> — three bystanders; full-window editing yields p.(Lys210Gly).</li>
+<li><strong>c.625C&gt;T, p.(Arg209Cys)</strong> — clean, like G203R, but needs the near-PAMless SpRY enzyme.</li>
+</ul>
+
+
+<h3>What the rest of the genome says</h3>
+<p>A guide that looks clean on its own gene still has to be checked against everything else. I scanned
+<strong>3,099,750,718</strong> bases — both strands of the GRCh38 primary assembly — for any 20-mer within
+four mismatches of the guide and followed by an NG PAM. That PAM is satisfied at 19.5% of all positions,
+about one position in five, against one in sixteen for a conventional NGG guide, so this was a large search
+space by design.</p>
+<table class="facts">
+<tr><td>1 mismatch</td><td><strong>1 site — the patient's own healthy <em>GNAO1</em> copy</strong></td></tr>
+<tr><td>2 mismatches</td><td><strong>none anywhere in the genome</strong></td></tr>
+<tr><td>3 mismatches</td><td>18 sites; 1 of them coding (<em>POU6F1</em>), 6 intronic, 11 intergenic</td></tr>
+<tr><td>4 mismatches</td><td>197 sites; 19 coding</td></tr>
+<tr><td>GNAO1 paralogues</td><td><em>GNAI1/2/3</em>, <em>GNAZ</em> and the transducins are all further than 4 mismatches away</td></tr>
+</table>
+
+<p>The first row is the important one, and it was not what I expected. The closest match to this guide
+anywhere in the human genome is the <em>healthy</em> copy of the very gene being treated, one mismatch away
+at position 7. A single PAM-distal mismatch is well tolerated, so the editor will bind that healthy copy
+readily.</p>
+<p>But the healthy allele's editing window reads <span class="mono">GTCGG</span>. <strong>There is no adenine
+in it.</strong> An adenine base editor has nothing there to act on. The mutation is what creates the only
+editable base in the window.</p>
+<p>So the allele discrimination does not come from the guide failing to bind the healthy copy. It comes from
+the healthy copy offering no substrate. That is a sturdier mechanism than binding-based discrimination, which
+is what the RNA-interference and antisense approaches have to engineer and tune. The one loose end: with an
+extended window (positions 3–9), position 9 is an adenine on both alleles — but on the healthy one that edit
+is c.609A&gt;G, <span class="mono">GGA→GGG</span>, still glycine. Silent either way.</p>
+
+<p>The screen also turned up something that argues the other way, and it belongs here rather than in a
+footnote. Mismatches close to the PAM disrupt binding much more than distant ones, so an off-target list
+whose mismatches sit PAM-proximal is reassuring. This one is not: the 3-mismatch sites carry 1.50 of 3
+mismatches in the PAM-proximal half, against the 1.5 that chance alone would give, and the 4-mismatch sites
+2.17 of 4 against a chance value of 2.0. The list is short because the guide is unusual, not because the
+near-misses sit in forgiving places.</p>
+<p class="small">Every one of these 216 sites is a <em>predicted</em> binding site. None has been shown to be
+bound, let alone edited. The scan models mismatches only, not DNA or RNA bulges, which can create off-targets
+a mismatch count cannot see. Alt and fix contigs were excluded as redundant; gene annotation is RefSeq, so a
+site called intergenic could still lie in an unannotated transcript or a regulatory element.</p>
+
+<h2>4 · Why the correctable variants are the common ones</h2>
+<p>This part surprised me, and I think it is the most useful thing on the page.</p>
+<p>Cytosine followed by guanine — a CpG site — is usually methylated in the human genome, and methylated
+cytosine decays spontaneously to thymine. It is the single most common source of point mutations in human
+disease. That decay can only ever produce one kind of change: C→T, or G→A read from the other strand.
+Both are transitions.</p>
+<p>An adenine base editor can only ever reverse one kind of change: transitions, in the same two flavours.
+The chemistry lines up exactly.</p>
+<p>So I checked the sequence context of all 76 alleles. <strong>Ten of them sit at a CpG site and have the
+signature of cytosine decay. All ten are reachable by a base editor.</strong> Of the 66 that arose some other
+way, only 24 are. And the ten include almost every variant a clinician would recognise by name:</p>
+<p class="mono" style="font-size:14px;line-height:2.0">c.118G&gt;A G40R&#160;&#160;·&#160;&#160;c.607G&gt;A
+G203R&#160;&#160;·&#160;&#160;c.625C&gt;T R209C&#160;&#160;·&#160;&#160;c.626G&gt;A
+R209H&#160;&#160;·&#160;&#160;c.709G&gt;A E237K&#160;&#160;·&#160;&#160;c.736G&gt;A E246K</p>
+<p>The reason these particular variants keep turning up in unrelated children is that the genome keeps
+making them, at the same handful of methylated CpG sites, independently, generation after generation. And
+the process that keeps making them is the one process a base editor is built to run backwards.</p>
+<p>That is not a coincidence so much as a structural fact about the disease, and it has a practical
+consequence: effort spent on base-editing GNAO1 is aimed at a disproportionate share of patients, because
+recurrence and editability come from the same chemistry. A gene whose common variants were transversions
+would offer no such opening.</p>
+
+<h2>5 · Every variant, and what could be done to it</h2>
+<p>All 76 pathogenic and likely pathogenic missense alleles, with the correction route I
+computed for each. Sort by any column.</p>
+<science-view file="gnao1_variants.csv" title="GNAO1 pathogenic missense variants and their editability" style="height:460px"></science-view>
+<p class="small">"Clean single-base reversion" means that editing the entire 4–8 window still yields the
+wild-type protein. "Mutant-only NGG PAM" means the variant itself creates a PAM that exists on the mutant
+allele and not the healthy one — which is what you would need to cut and destroy the bad copy selectively
+rather than repair it. 21 of the 76 alleles do that; c.607G&gt;A
+is not one of them, so for G203R, repair is the route and selective destruction is not.</p>
+
+<h2>6 · The full-length protein, including the part the experiment could not see</h2>
+<p>The cryo-EM structure above has a gap where the helical domain should be, because that domain swings loose
+when the protein docks onto a receptor. The predicted model below has all 354 residues, so you can see the
+nucleotide pocket as a closed pocket — the cleft between the two domains.</p>
+<science-view id="af" file="gao_alphafold_P09471.cif" title="Predicted full-length Gαo (AlphaFold DB, P09471)" style="height:500px">
+<script type="application/json">{"legend": "Region of G\u03b1o", "colors": [{"name": "G\u03b1o", "at": "A", "color": "#c9c9c9"}, {"name": "P-loop", "at": "A:40-48", "color": "#3f6fc4"}, {"name": "Switch II", "at": "A:201-219", "color": "#1f4e9c"}, {"name": "NKxD + TCAT", "at": "A:270-273, A:324-327", "color": "#c87a1e"}, {"name": "Gly203", "at": "A:203", "color": "#c2318f"}, {"name": "helical domain (missing above)", "at": "A:60-175", "color": "#e3c9a8"}], "labels": [{"at": "A:203", "text": "Gly203"}], "sticks": "A:203"}</script>
+</science-view>
+<div class="row">
+  <button onclick="af.show('A:203')">Gly203</button>
+  <button onclick="af.show('A:40-48')">P-loop</button>
+  <button onclick="af.show('A:60-175')">Helical domain</button>
+  <button onclick="af.reset()">Whole protein</button>
+</div>
+<p class="small">AlphaFold DB model AF-P09471-F1, version 6, mean pLDDT 94.5, with 87% of residues above 90.
+This is a prediction, not an experiment, and it is not for clinical use.</p>
+
+<h2>7 · Why anyone thinks this is treatable at all</h2>
+<p>Two independent lines of evidence say the healthy copy of the gene is doing most of the work, and the
+mutant copy is actively getting in the way rather than simply being absent:</p>
+<ul>
+<li>ClinGen's dosage curation rates GNAO1 as having <strong>little evidence for haploinsufficiency</strong>.
+People who truly lose one copy are reported with a mild, late-onset movement disorder — not the severe
+infantile encephalopathy the missense variants cause.</li>
+<li>gnomAD's constraint statistics point the same way: missense variants are strongly depleted in the
+general population (missense Z = 6.10; only 166 observed against 479 expected), which is what you see when
+the damage comes from a <em>changed</em> protein rather than a missing one.</li>
+</ul>
+<p>If that reading is right, then destroying the mutant copy and leaving the patient with one working gene
+should be a large improvement, and correcting it should be better still. Several groups are trying: allele-selective
+RNA interference delivered by AAV for c.607G&gt;A, allele-selective antisense oligonucleotides for c.736G&gt;A,
+and AAV delivery of extra wild-type protein in two different mouse models.
+The disease affects roughly 1 in 100,000 to 1 in 200,000 people.</p>
+
+<h3>One of them is already in children</h3>
+<p>An allele-specific antisense oligonucleotide, <strong>Tianasen (ASO-GNAO1)</strong>, has been in a
+first-in-human Phase 1/2 trial since <strong>9 September 2025</strong> at the Veltischev Institute, Pirogov
+Russian National Research Medical University, Moscow (ClinicalTrials.gov
+<a href="https://clinicaltrials.gov/study/NCT07363603">NCT07363603</a>). Five children aged 1–14 receive
+intrathecal doses escalated from 0.3 to 1.5 mg/kg over twelve months, with primary completion at the end of
+2026.</p>
+<p>Its enrolment criterion is not GNAO1 generally. It is <strong>a confirmed c.607G&gt;A variant</strong> —
+the same single base this page is about. The registry record reports roughly 85% suppression of the mutant
+allele in vitro with no significant effect on wild-type, and describes the compound as having come from the
+screening platform used for Milasen, the personalised oligonucleotide authorised for one patient with Batten
+disease; the preclinical package was rat toxicology alone, following that same precedent.</p>
+<p class="small">Five patients, open-label, no control arm, one centre. That design can detect severe toxicity
+and little else, and no conclusion about efficacy will follow from it. This page reports the registry record;
+I have seen no protocol, safety report or result, and nothing here is an assessment of the trial's conduct.</p>
+
+<h3>And the small-molecule result came in weaker than its case report</h3>
+<p>Oral zinc acetate was reported to stop dyskinetic crises in a single three-year-old with G203R. A
+13-patient open-label pilot (ZINCGNAO1,
+<a href="https://clinicaltrials.gov/study/NCT06412653">NCT06412653</a>) has since completed, and the
+published result is more sober: zinc was safe and feasible over six months, with
+<strong>no change in movement-disorder severity</strong> — the thing the single case had been striking about.
+Disability, gross motor function and occupational-performance measures improved on nominal p-values,
+uncontrolled and exploratory, and the authors call for larger controlled trials. The dramatic individual
+response did not reproduce as a group effect.</p>
+
+<div class="note">
+<p style="margin:0">Nothing on this page is a treatment plan, and <strong>none of it has been
+tested in a cell</strong>. The genome-wide off-target screen above is a computation, not an experiment:
+confirming it means GUIDE-seq or CIRCLE-seq followed by deep sequencing at the nominated sites. Adenine base
+editors also deaminate RNA and DNA <em>guide-independently</em>, through the deaminase domain alone, which no
+sequence search can see and only RNA-seq in edited cells detects.</p>
+<p style="margin:12px 0 0">The largest gap is one this page barely addresses: <strong>delivery</strong>. An
+adenine base editor plus its guide runs to about 5.2 kb, over AAV's ~4.7 kb packaging limit, so it needs
+split-intein dual-AAV or a non-viral route, and lipid nanoparticles cross the blood–brain barrier poorly. The
+antisense trial above sidesteps this entirely — intrathecal delivery of a short oligonucleotide is solved
+technology. This page's approach offers permanence; its hard part is unsolved. There is also a timing
+question no amount of sequence analysis answers: the disease presents in infancy, and correcting the gene
+afterwards assumes the deficit is ongoing rather than already built in.</p>
+<p style="margin:12px 0 0">Decisions about anyone's care belong with their clinical and genetics team.</p>
+</div>
+
+</main>
+</body>
+</html>

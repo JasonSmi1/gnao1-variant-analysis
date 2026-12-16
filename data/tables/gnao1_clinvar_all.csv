@@ -1,0 +1,567 @@
+variant_id,clinvar_variation_id,clinical_significance,gold_stars,review_status,major_consequence,pos,transcript_id,in_gnomad
+16-56192239-G-C,2584381,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192239,ENST00000262493,False
+16-56192243-G-A,3677141,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192243,ENST00000262493,False
+16-56192244-T-C,2988258,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192244,ENST00000262493,True
+16-56192252-G-T,1802165,Pathogenic,0,no assertion criteria provided,missense_variant,56192252,ENST00000262493,False
+16-56192256-A-G,461352,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192256,ENST00000262493,True
+16-56192256-AGAG-A,2698697,Uncertain significance,1,"criteria provided, single submitter",inframe_deletion,56192256,ENST00000262493,False
+16-56192259-G-A,1088967,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192259,ENST00000262493,False
+16-56192262-G-A,461353,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56192262,ENST00000262493,True
+16-56192268-C-T,1594730,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192268,ENST00000262493,True
+16-56192271-C-T,794714,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192271,ENST00000262493,False
+16-56192273-T-C,493183,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192273,ENST00000262493,False
+16-56192275-G-A,4976037,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192275,ENST00000262493,False
+16-56192279-G-A,4879635,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56192279,ENST00000262493,True
+16-56192289-G-A,1091992,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",synonymous_variant,56192289,ENST00000262493,True
+16-56192291-T-A,2117211,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192291,ENST00000262493,False
+16-56192292-T-G,2500270,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192292,ENST00000262493,False
+16-56192293-G-A,946388,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56192293,ENST00000262493,False
+16-56192301-C-T,530650,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192301,ENST00000262493,True
+16-56192302-C-T,1721121,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192302,ENST00000262493,False
+16-56192310-G-A,241367,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56192310,ENST00000262493,True
+16-56192311-G-A,1504443,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192311,ENST00000262493,False
+16-56192319-C-T,2966319,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192319,ENST00000262493,True
+16-56192320-A-G,3652321,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192320,ENST00000262493,False
+16-56192324-C-T,1056359,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192324,ENST00000262493,False
+16-56192326-G-T,1766177,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192326,ENST00000262493,False
+16-56192331-A-G,3006599,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192331,ENST00000262493,False
+16-56192337-G-T,2703762,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192337,ENST00000262493,True
+16-56192342-T-C,3381585,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192342,ENST00000262493,False
+16-56192346-C-T,1954015,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192346,ENST00000262493,True
+16-56192346-CCTG-C,3775674,Likely pathogenic,1,"criteria provided, single submitter",inframe_deletion,56192346,ENST00000262493,False
+16-56192347-C-T,4808241,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192347,ENST00000262493,True
+16-56192350-C-CTCG,3366980,Likely pathogenic,1,"criteria provided, single submitter",inframe_insertion,56192350,ENST00000262493,False
+16-56192350-C-T,1690704,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192350,ENST00000262493,False
+16-56192351-T-C,521814,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56192351,ENST00000262493,False
+16-56192352-C-G,1166416,Benign,1,"criteria provided, single submitter",splice_region_variant,56192352,ENST00000262493,True
+16-56192352-C-T,1001265,Uncertain significance,1,"criteria provided, single submitter",splice_region_variant,56192352,ENST00000262493,True
+16-56192353-G-A,666297,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192353,ENST00000262493,True
+16-56192353-G-C,287466,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56192353,ENST00000262493,False
+16-56192353-G-T,280526,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192353,ENST00000262493,False
+16-56192356-A-G,2030255,Likely benign,1,"criteria provided, single submitter",intron_variant,56192356,ENST00000262493,False
+16-56192361-C-T,699025,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56192361,ENST00000262493,True
+16-56192362-C-T,2836661,Likely benign,1,"criteria provided, single submitter",intron_variant,56192362,ENST00000262493,False
+16-56192363-G-A,4761404,Likely benign,1,"criteria provided, single submitter",intron_variant,56192363,ENST00000262493,True
+16-56192366-G-A,3639981,Likely benign,1,"criteria provided, single submitter",intron_variant,56192366,ENST00000262493,True
+16-56192367-C-T,3662800,Likely benign,1,"criteria provided, single submitter",intron_variant,56192367,ENST00000262493,True
+16-56192372-A-G,3627141,Likely benign,1,"criteria provided, single submitter",intron_variant,56192372,ENST00000262493,True
+16-56192373-C-A,2121455,Likely benign,1,"criteria provided, single submitter",intron_variant,56192373,ENST00000262493,True
+16-56192373-C-T,2814517,Likely benign,1,"criteria provided, single submitter",intron_variant,56192373,ENST00000262493,True
+16-56192385-G-C,1206561,Likely benign,1,"criteria provided, single submitter",intron_variant,56192385,ENST00000262493,True
+16-56192405-C-G,1195601,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56192405,ENST00000262493,True
+16-56192556-C-T,2038509,Likely benign,1,"criteria provided, single submitter",intron_variant,56192556,ENST00000262493,False
+16-56192557-T-C,1564104,Likely benign,1,"criteria provided, single submitter",intron_variant,56192557,ENST00000262493,True
+16-56192560-C-G,1590092,Likely benign,1,"criteria provided, single submitter",intron_variant,56192560,ENST00000262493,True
+16-56192562-G-A,1653937,Likely benign,1,"criteria provided, single submitter",intron_variant,56192562,ENST00000262493,True
+16-56192564-G-A,1561326,Benign,1,"criteria provided, single submitter",intron_variant,56192564,ENST00000262493,False
+16-56192569-A-G,530583,Likely benign,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56192569,ENST00000262493,True
+16-56192571-CAG-C,2121069,Likely pathogenic,1,"criteria provided, single submitter",splice_acceptor_variant,56192571,ENST00000262493,False
+16-56192574-G-A,280589,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192574,ENST00000262493,False
+16-56192574-G-C,1802972,Pathogenic,0,no assertion criteria provided,missense_variant,56192574,ENST00000262493,False
+16-56192574-G-T,587482,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192574,ENST00000262493,False
+16-56192576-G-A,1016656,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192576,ENST00000262493,False
+16-56192579-G-A,1374497,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192579,ENST00000262493,True
+16-56192579-G-C,2499605,Pathogenic,1,"criteria provided, single submitter",missense_variant,56192579,ENST00000262493,False
+16-56192583-A-T,3338599,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192583,ENST00000262493,False
+16-56192584-A-G,1094587,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192584,ENST00000262493,True
+16-56192585-T-C,3662712,Pathogenic,1,"criteria provided, single submitter",missense_variant,56192585,ENST00000262493,False
+16-56192587-A-G,748098,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192587,ENST00000262493,True
+16-56192588-G-C,225047,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192588,ENST00000262493,False
+16-56192588-G-T,2824114,Pathogenic,1,"criteria provided, single submitter",stop_gained,56192588,ENST00000262493,False
+16-56192589-G-A,4930019,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192589,ENST00000262493,False
+16-56192590-A-G,2797315,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192590,ENST00000262493,True
+16-56192591-A-G,1012170,Pathogenic,1,"criteria provided, single submitter",missense_variant,56192591,ENST00000262493,False
+16-56192593-A-T,1338804,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192593,ENST00000262493,False
+16-56192595-G-A,641655,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192595,ENST00000262493,False
+16-56192598-C-A,803255,Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192598,ENST00000262493,False
+16-56192598-C-T,435341,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192598,ENST00000262493,False
+16-56192600-A-C,1313127,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192600,ENST00000262493,True
+16-56192601-T-C,3654238,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192601,ENST00000262493,False
+16-56192602-T-TTTC,4077215,Uncertain significance,1,"criteria provided, single submitter",inframe_insertion,56192602,ENST00000262493,False
+16-56192606-A-G,1325832,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192606,ENST00000262493,False
+16-56192607-A-G,3652663,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192607,ENST00000262493,False
+16-56192608-G-A,530629,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192608,ENST00000262493,False
+16-56192610-A-C,2152262,Pathogenic,1,"criteria provided, single submitter",missense_variant,56192610,ENST00000262493,False
+16-56192610-A-G,1389555,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56192610,ENST00000262493,False
+16-56192611-G-A,589987,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56192611,ENST00000262493,False
+16-56192611-G-C,4291992,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56192611,ENST00000262493,False
+16-56192612-A-T,3520912,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192612,ENST00000262493,False
+16-56192613-T-A,1187380,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56192613,ENST00000262493,False
+16-56192624-C-G,415875,Likely benign,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56192624,ENST00000262493,True
+16-56192624-C-T,415873,Benign,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56192624,ENST00000262493,True
+16-56192625-C-T,1674489,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56192625,ENST00000569295,True
+16-56192628-T-G,1623505,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56192628,ENST00000569295,True
+16-56192629-G-T,1541331,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56192629,ENST00000569295,True
+16-56192630-G-T,2722796,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56192630,ENST00000569295,True
+16-56192632-A-G,2075210,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56192632,ENST00000569295,True
+16-56192633-T-C,1614505,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",3_prime_UTR_variant,56192633,ENST00000569295,True
+16-56213246-C-T,3255301,Benign,1,"criteria provided, single submitter",intron_variant,56213246,ENST00000262493,True
+16-56213298-C-T,2646540,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56213298,ENST00000570235,True
+16-56213373-G-A,2646541,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56213373,ENST00000570235,True
+16-56275883-A-G,1214227,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56275883,ENST00000262493,True
+16-56275920-T-A,4930020,Likely benign,1,"criteria provided, single submitter",intron_variant,56275920,ENST00000262493,True
+16-56275925-C-T,4777434,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56275925,ENST00000262493,True
+16-56275927-C-T,4722739,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56275927,ENST00000262493,False
+16-56275937-C-T,2837462,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56275937,ENST00000262493,True
+16-56275939-A-G,2432199,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56275939,ENST00000262493,False
+16-56275941-G-A,3769662,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56275941,ENST00000262493,False
+16-56275943-A-G,1116831,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56275943,ENST00000262493,True
+16-56275955-C-T,695390,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56275955,ENST00000262493,True
+16-56275956-G-A,530473,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56275956,ENST00000262493,True
+16-56275964-C-T,697955,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56275964,ENST00000262493,True
+16-56275965-G-A,2875024,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56275965,ENST00000262493,True
+16-56275970-A-G,1087476,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56275970,ENST00000262493,True
+16-56275973-G-A,1674374,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56275973,ENST00000262493,False
+16-56275989-T-C,4975336,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56275989,ENST00000262493,False
+16-56275989-T-G,3340582,Pathogenic,1,"criteria provided, single submitter",missense_variant,56275989,ENST00000262493,False
+16-56275998-A-G,1973644,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56275998,ENST00000262493,False
+16-56276001-A-C,1338887,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56276001,ENST00000262493,True
+16-56276003-C-T,4780735,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56276003,ENST00000262493,False
+16-56276021-C-T,530552,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56276021,ENST00000262493,True
+16-56276022-G-A,3893136,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276022,ENST00000262493,True
+16-56276025-C-T,2663094,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56276025,ENST00000262493,True
+16-56276026-G-A,1158863,Likely benign,1,"criteria provided, single submitter",missense_variant,56276026,ENST00000262493,True
+16-56276028-G-T,2696873,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276028,ENST00000262493,False
+16-56276030-C-T,1617521,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56276030,ENST00000262493,True
+16-56276031-A-G,450553,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56276031,ENST00000262493,True
+16-56276031-A-T,2764744,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276031,ENST00000262493,False
+16-56276032-T-C,3390415,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56276032,ENST00000262493,True
+16-56276032-T-G,808048,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276032,ENST00000262493,False
+16-56276036-C-T,1365599,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56276036,ENST00000262493,True
+16-56276043-G-A,590085,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56276043,ENST00000262493,True
+16-56276044-G-A,2109047,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56276044,ENST00000262493,True
+16-56276046-A-G,2291242,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56276046,ENST00000262493,True
+16-56276048-C-T,1658445,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56276048,ENST00000262493,True
+16-56276049-G-A,2629073,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276049,ENST00000262493,True
+16-56276051-A-G,950059,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56276051,ENST00000262493,True
+16-56276053-A-G,1208260,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56276053,ENST00000262493,True
+16-56276055-G-A,570873,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56276055,ENST00000262493,True
+16-56276055-G-C,1718374,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276055,ENST00000262493,False
+16-56276056-G-A,3906078,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276056,ENST00000262493,True
+16-56276056-G-C,1964915,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276056,ENST00000262493,True
+16-56276059-A-G,1056470,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56276059,ENST00000262493,True
+16-56276059-A-T,4809223,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276059,ENST00000262493,True
+16-56276074-T-C,4879636,Uncertain significance,1,"criteria provided, single submitter",splice_donor_variant,56276074,ENST00000262493,False
+16-56276075-A-G,3359014,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56276075,ENST00000262493,False
+16-56276076-G-A,1473230,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56276076,ENST00000563661,True
+16-56276078-C-A,1004047,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56276078,ENST00000262493,True
+16-56276078-C-T,461354,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56276078,ENST00000262493,False
+16-56276079-C-A,2802805,Likely benign,1,"criteria provided, single submitter",missense_variant,56276079,ENST00000563661,True
+16-56276081-C-T,2858863,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56276081,ENST00000563661,False
+16-56276085-G-A,2846724,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56276085,ENST00000563661,False
+16-56328612-C-T,3611483,Likely benign,1,"criteria provided, single submitter",intron_variant,56328612,ENST00000262493,False
+16-56328621-C-A,1168675,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56328621,ENST00000262493,True
+16-56328623-C-T,3704244,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56328623,ENST00000262493,True
+16-56328624-C-T,1135137,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56328624,ENST00000262493,True
+16-56328636-C-T,1620196,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328636,ENST00000262493,True
+16-56328637-G-A,1444295,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328637,ENST00000262493,True
+16-56328645-G-C,959425,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56328645,ENST00000262493,True
+16-56328646-G-C,2805103,Likely benign,1,"criteria provided, single submitter",missense_variant,56328646,ENST00000262493,True
+16-56328647-T-C,3682467,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328647,ENST00000262493,True
+16-56328648-G-T,1904216,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328648,ENST00000262493,True
+16-56328653-A-T,1707928,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328653,ENST00000262493,False
+16-56328654-T-G,2232063,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328654,ENST00000262493,True
+16-56328657-G-C,764518,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328657,ENST00000262493,True
+16-56328658-G-T,3639990,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328658,ENST00000262493,False
+16-56328659-T-C,4074691,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328659,ENST00000262493,False
+16-56328660-G-A,589174,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328660,ENST00000262493,True
+16-56328663-T-C,3702404,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328663,ENST00000262493,True
+16-56328665-G-A,530463,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328665,ENST00000262493,True
+16-56328665-G-C,2272364,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328665,ENST00000262493,False
+16-56328670-G-A,1170334,Benign,1,"criteria provided, single submitter",missense_variant,56328670,ENST00000262493,True
+16-56328676-A-G,4088059,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328676,ENST00000262493,False
+16-56328678-C-G,1130464,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328678,ENST00000262493,True
+16-56328678-C-T,461355,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328678,ENST00000262493,True
+16-56328681-G-C,661513,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328681,ENST00000262493,False
+16-56328681-G-T,590035,Likely benign,1,"criteria provided, single submitter",missense_variant,56328681,ENST00000262493,False
+16-56328684-C-A,2748744,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328684,ENST00000262493,False
+16-56328685-T-G,1806538,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328685,ENST00000262493,True
+16-56328696-G-T,3688313,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328696,ENST00000262493,True
+16-56328699-G-C,2004024,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328699,ENST00000262493,False
+16-56328700-C-G,4264610,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328700,ENST00000262493,False
+16-56328707-C-A,3687950,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328707,ENST00000262493,True
+16-56328710-T-C,3907688,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328710,ENST00000262493,False
+16-56328711-G-T,4798706,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328711,ENST00000262493,True
+16-56328713-T-C,409946,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328713,ENST00000262493,True
+16-56328714-G-A,2852767,Likely benign,1,"criteria provided, single submitter",missense_variant,56328714,ENST00000262493,False
+16-56328715-C-A,1735873,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328715,ENST00000262493,True
+16-56328715-C-T,1053025,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56328715,ENST00000262493,True
+16-56328716-G-A,657487,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328716,ENST00000262493,True
+16-56328717-G-A,2838019,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328717,ENST00000262493,False
+16-56328720-C-G,1084841,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56328720,ENST00000262493,True
+16-56328724-G-A,643497,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56328724,ENST00000262493,True
+16-56328724-G-C,663173,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328724,ENST00000262493,True
+16-56328724-G-GGCGAC,2705877,Pathogenic,1,"criteria provided, single submitter",frameshift_variant,56328724,ENST00000262493,False
+16-56328726-C-T,1165281,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328726,ENST00000262493,True
+16-56328727-G-A,4712084,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328727,ENST00000262493,True
+16-56328739-C-G,409945,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328739,ENST00000262493,True
+16-56328740-A-G,1441643,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328740,ENST00000262493,True
+16-56328741-A-G,415872,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328741,ENST00000262493,True
+16-56328742-G-A,2126769,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328742,ENST00000262493,True
+16-56328744-G-A,751207,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328744,ENST00000262493,True
+16-56328751-A-C,4030511,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328751,ENST00000262493,True
+16-56328752-A-C,2126994,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328752,ENST00000262493,True
+16-56328752-A-G,461356,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328752,ENST00000262493,True
+16-56328754-C-T,1540265,Likely benign,1,"criteria provided, single submitter",missense_variant,56328754,ENST00000262493,False
+16-56328755-G-A,976398,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56328755,ENST00000262493,True
+16-56328755-G-C,3773651,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328755,ENST00000262493,False
+16-56328755-G-T,1470239,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328755,ENST00000262493,False
+16-56328760-C-T,1473849,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328760,ENST00000262493,True
+16-56328761-G-A,2807287,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328761,ENST00000262493,True
+16-56328764-A-G,4745986,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328764,ENST00000262493,False
+16-56328770-A-C,4930021,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328770,ENST00000262493,True
+16-56328775-A-C,915356,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56328775,ENST00000262493,True
+16-56328777-C-T,794339,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56328777,ENST00000262493,True
+16-56328778-G-A,803256,Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56328778,ENST00000262493,False
+16-56328787-A-C,3689767,Likely benign,1,"criteria provided, single submitter",missense_variant,56328787,ENST00000262493,True
+16-56328790-T-C,3774234,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56328790,ENST00000262493,False
+16-56328792-G-A,3663014,Likely pathogenic,1,"criteria provided, single submitter",splice_donor_variant,56328792,ENST00000262493,False
+16-56328792-G-T,2632300,Uncertain significance,1,"criteria provided, single submitter",splice_donor_variant,56328792,ENST00000262493,False
+16-56328793-T-C,1475821,Likely pathogenic,1,"criteria provided, single submitter",splice_donor_variant,56328793,ENST00000262493,False
+16-56328796-G-A,1393575,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56328796,ENST00000262493,False
+16-56328798-G-A,1120950,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56328798,ENST00000262493,False
+16-56328803-A-G,2728447,Likely benign,1,"criteria provided, single submitter",intron_variant,56328803,ENST00000262493,False
+16-56328804-G-GC,2871250,Likely benign,1,"criteria provided, single submitter",intron_variant,56328804,ENST00000262493,False
+16-56328805-C-T,1609296,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56328805,ENST00000262493,True
+16-56328806-G-A,1652079,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56328806,ENST00000262493,True
+16-56328809-C-T,1672208,Benign,1,"criteria provided, single submitter",intron_variant,56328809,ENST00000262493,True
+16-56328810-G-A,1672849,Likely benign,1,"criteria provided, single submitter",intron_variant,56328810,ENST00000262493,True
+16-56328813-T-C,1247516,Benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56328813,ENST00000262493,True
+16-56334718-G-T,2828814,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56334718,ENST00000262493,False
+16-56334725-T-C,1141848,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56334725,ENST00000262493,True
+16-56334726-C-T,808049,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56334726,ENST00000262493,True
+16-56334733-C-T,2918684,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334733,ENST00000262493,True
+16-56334734-T-C,1012172,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334734,ENST00000262493,False
+16-56334738-C-G,2627783,Uncertain significance,0,no assertion criteria provided,missense_variant,56334738,ENST00000262493,False
+16-56334738-C-T,530581,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56334738,ENST00000262493,True
+16-56334743-T-C,1353146,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334743,ENST00000262493,False
+16-56334744-G-A,1952359,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334744,ENST00000262493,True
+16-56334748-C-G,2807891,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334748,ENST00000262493,False
+16-56334749-G-A,1914952,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334749,ENST00000262493,True
+16-56334749-G-T,1719014,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334749,ENST00000262493,False
+16-56334752-T-C,1357007,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334752,ENST00000262493,True
+16-56334756-G-C,2002546,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334756,ENST00000262493,True
+16-56334758-C-T,4772451,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334758,ENST00000262493,False
+16-56334759-C-T,697668,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56334759,ENST00000262493,True
+16-56334760-G-A,956578,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334760,ENST00000262493,True
+16-56334761-C-T,2799386,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334761,ENST00000262493,False
+16-56334762-C-G,2972593,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334762,ENST00000262493,True
+16-56334762-C-T,1534463,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56334762,ENST00000262493,True
+16-56334763-G-A,1744646,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334763,ENST00000262493,True
+16-56334763-G-C,1334064,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334763,ENST00000262493,False
+16-56334765-C-A,2778366,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334765,ENST00000262493,False
+16-56334766-T-G,3639643,Pathogenic,1,"criteria provided, single submitter",missense_variant,56334766,ENST00000262493,False
+16-56334771-GC-G,3572883,Pathogenic,1,"criteria provided, single submitter",frameshift_variant,56334771,ENST00000262493,False
+16-56334773-C-G,813742,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56334773,ENST00000262493,False
+16-56334776-C-G,3385003,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334776,ENST00000262493,False
+16-56334776-C-T,4992385,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334776,ENST00000262493,False
+16-56334777-C-A,4715025,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334777,ENST00000262493,False
+16-56334777-C-T,585942,Benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56334777,ENST00000262493,True
+16-56334781-C-T,1684774,Uncertain significance,1,"criteria provided, single submitter",stop_gained,56334781,ENST00000262493,False
+16-56334782-A-T,3064729,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334782,ENST00000262493,False
+16-56334784-G-A,590094,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56334784,ENST00000262493,False
+16-56334785-A-G,66113,Pathogenic,1,"criteria provided, single submitter",missense_variant,56334785,ENST00000262493,False
+16-56334789-C-T,2110407,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334789,ENST00000262493,True
+16-56334791-TC-AA,952618,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56334791,ENST00000262493,False
+16-56334793-C-T,1024118,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",stop_gained,56334793,ENST00000262493,False
+16-56334794-G-A,1943224,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56334794,ENST00000262493,False
+16-56334798-C-T,2800566,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334798,ENST00000262493,True
+16-56334801-G-A,2846381,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334801,ENST00000262493,False
+16-56334804-C-A,1570602,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334804,ENST00000262493,False
+16-56334807-A-G,1118846,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334807,ENST00000262493,True
+16-56334809-C-T,812779,Likely pathogenic,0,no assertion criteria provided,missense_variant,56334809,ENST00000262493,False
+16-56334813-T-G,1574679,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334813,ENST00000262493,True
+16-56334814-G-C,521928,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56334814,ENST00000262493,False
+16-56334817-A-G,1377624,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334817,ENST00000262493,False
+16-56334817-A-T,4930022,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334817,ENST00000262493,False
+16-56334819-C-A,3003323,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334819,ENST00000262493,True
+16-56334819-C-T,3027093,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56334819,ENST00000262493,True
+16-56334820-G-A,2202339,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56334820,ENST00000262493,True
+16-56334822-A-G,3694830,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334822,ENST00000262493,True
+16-56334827-C-T,2804854,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334827,ENST00000262493,True
+16-56334827-CCCACTTCACATTCAAGAACCT-C,66114,Pathogenic,0,no assertion criteria provided,inframe_deletion,56334827,ENST00000262493,False
+16-56334834-C-T,2824087,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334834,ENST00000262493,False
+16-56334836-C-T,4030513,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334836,ENST00000262493,True
+16-56334844-A-G,4071721,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56334844,ENST00000262493,False
+16-56334849-C-T,1534798,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56334849,ENST00000262493,True
+16-56334858-G-A,2764519,Likely pathogenic,1,"criteria provided, single submitter",splice_donor_variant,56334858,ENST00000262493,True
+16-56334863-G-A,1004626,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56334863,ENST00000262493,True
+16-56334866-C-T,2806705,Likely benign,1,"criteria provided, single submitter",intron_variant,56334866,ENST00000262493,True
+16-56334867-A-G,799140,Likely benign,1,"criteria provided, single submitter",intron_variant,56334867,ENST00000262493,True
+16-56334869-A-C,1531543,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56334869,ENST00000262493,True
+16-56334871-A-G,1557230,Likely benign,1,"criteria provided, single submitter",intron_variant,56334871,ENST00000262493,False
+16-56334873-G-A,2150744,Likely benign,1,"criteria provided, single submitter",intron_variant,56334873,ENST00000262493,True
+16-56334873-G-T,4799407,Likely benign,1,"criteria provided, single submitter",intron_variant,56334873,ENST00000262493,True
+16-56334874-C-A,1562514,Likely benign,1,"criteria provided, single submitter",intron_variant,56334874,ENST00000262493,True
+16-56334875-C-T,1168528,Benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56334875,ENST00000262493,True
+16-56334876-C-A,2146032,Likely benign,1,"criteria provided, single submitter",intron_variant,56334876,ENST00000262493,True
+16-56334905-C-T,1211744,Likely benign,1,"criteria provided, single submitter",intron_variant,56334905,ENST00000262493,True
+16-56336711-C-T,2989469,Likely benign,1,"criteria provided, single submitter",intron_variant,56336711,ENST00000262493,True
+16-56336716-C-A,1573427,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56336716,ENST00000262493,True
+16-56336721-C-T,3006929,Likely benign,1,"criteria provided, single submitter",intron_variant,56336721,ENST00000262493,False
+16-56336724-C-T,4724842,Likely benign,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56336724,ENST00000262493,True
+16-56336725-C-T,2755617,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56336725,ENST00000262493,True
+16-56336731-G-T,2578218,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336731,ENST00000262493,False
+16-56336733-T-C,1459091,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336733,ENST00000262493,False
+16-56336738-G-T,1751124,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336738,ENST00000262493,True
+16-56336739-A-G,4885954,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336739,ENST00000262493,True
+16-56336739-A-T,1453190,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336739,ENST00000262493,False
+16-56336740-C-T,1152107,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336740,ENST00000262493,True
+16-56336741-G-A,545591,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56336741,ENST00000262493,True
+16-56336743-C-T,700035,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336743,ENST00000262493,True
+16-56336744-G-A,66115,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336744,ENST00000262493,False
+16-56336744-G-C,803257,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336744,ENST00000262493,False
+16-56336745-G-A,1319183,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336745,ENST00000262493,False
+16-56336747-G-C,1685853,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336747,ENST00000262493,False
+16-56336749-C-G,1152491,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336749,ENST00000262493,True
+16-56336751-A-C,1685335,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336751,ENST00000262493,False
+16-56336751-A-T,2860706,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336751,ENST00000262493,False
+16-56336753-C-A,1624142,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336753,ENST00000262493,True
+16-56336753-C-G,2687758,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336753,ENST00000262493,False
+16-56336754-G-A,2498665,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56336754,ENST00000262493,False
+16-56336754-G-T,1453470,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336754,ENST00000262493,True
+16-56336757-C-A,373477,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336757,ENST00000262493,False
+16-56336757-C-T,1685854,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336757,ENST00000262493,False
+16-56336758-T-G,1603313,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336758,ENST00000262493,False
+16-56336759-G-C,2698912,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336759,ENST00000262493,False
+16-56336762-C-G,427726,Pathogenic,0,no assertion criteria provided,missense_variant,56336762,ENST00000262493,False
+16-56336762-C-T,265350,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336762,ENST00000262493,False
+16-56336763-G-A,208677,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336763,ENST00000262493,False
+16-56336763-G-T,431699,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336763,ENST00000262493,False
+16-56336768-A-C,2759489,Pathogenic,1,"criteria provided, single submitter",missense_variant,56336768,ENST00000262493,False
+16-56336773-G-T,1720902,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336773,ENST00000262493,False
+16-56336776-C-A,2041251,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336776,ENST00000262493,True
+16-56336778-A-G,3383693,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336778,ENST00000262493,False
+16-56336785-C-T,2160063,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336785,ENST00000262493,True
+16-56336786-G-A,432130,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336786,ENST00000262493,False
+16-56336788-G-C,1678350,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336788,ENST00000262493,False
+16-56336791-C-T,241366,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336791,ENST00000262493,True
+16-56336792-G-A,950947,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336792,ENST00000262493,True
+16-56336796-C-T,2692996,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336796,ENST00000262493,True
+16-56336797-G-A,695526,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336797,ENST00000262493,True
+16-56336799-C-A,522843,Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336799,ENST00000262493,False
+16-56336799-C-T,3641836,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336799,ENST00000262493,True
+16-56336800-C-T,3707339,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336800,ENST00000262493,False
+16-56336809-CTG-C,425107,Likely pathogenic,1,"criteria provided, single submitter",frameshift_variant,56336809,ENST00000262493,False
+16-56336811-G-A,3341423,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336811,ENST00000262493,False
+16-56336812-T-G,3649465,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336812,ENST00000262493,False
+16-56336815-C-T,590105,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336815,ENST00000262493,True
+16-56336817-C-T,211088,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336817,ENST00000262493,False
+16-56336818-G-A,700921,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336818,ENST00000262493,True
+16-56336818-G-C,4759882,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336818,ENST00000262493,False
+16-56336818-G-T,2813864,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336818,ENST00000262493,True
+16-56336820-T-C,427060,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336820,ENST00000262493,False
+16-56336821-C-T,3680114,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336821,ENST00000262493,True
+16-56336824-C-A,1018745,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336824,ENST00000262493,False
+16-56336824-C-G,1012171,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336824,ENST00000262493,False
+16-56336824-C-T,415876,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336824,ENST00000262493,True
+16-56336825-G-A,3645662,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336825,ENST00000262493,True
+16-56336829-A-G,374381,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336829,ENST00000262493,False
+16-56336831-G-A,1723696,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336831,ENST00000262493,False
+16-56336845-C-T,1336070,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336845,ENST00000262493,True
+16-56336846-G-A,420523,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56336846,ENST00000262493,False
+16-56336848-A-C,4858124,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336848,ENST00000262493,False
+16-56336850-A-G,3906531,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56336850,ENST00000262493,False
+16-56336851-C-T,1084834,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56336851,ENST00000262493,True
+16-56336852-G-A,2744165,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56336852,ENST00000262493,True
+16-56336857-C-T,2034611,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56336857,ENST00000262493,False
+16-56336860-G-A,1362549,Uncertain significance,1,"criteria provided, single submitter",splice_region_variant,56336860,ENST00000262493,True
+16-56336861-G-A,812780,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",splice_donor_variant,56336861,ENST00000262493,False
+16-56336861-G-T,2578317,Pathogenic,1,"criteria provided, single submitter",splice_donor_variant,56336861,ENST00000262493,False
+16-56336862-T-A,1064445,Pathogenic,0,no assertion criteria provided,splice_donor_variant,56336862,ENST00000262493,False
+16-56336869-C-T,2153730,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",intron_variant,56336869,ENST00000262493,True
+16-56336870-C-T,2127711,Likely benign,1,"criteria provided, single submitter",intron_variant,56336870,ENST00000262493,False
+16-56336871-T-C,1543700,Likely benign,1,"criteria provided, single submitter",intron_variant,56336871,ENST00000262493,True
+16-56336871-TG-T,2168955,Likely benign,1,"criteria provided, single submitter",intron_variant,56336871,ENST00000262493,True
+16-56336874-G-C,2803455,Likely benign,1,"criteria provided, single submitter",intron_variant,56336874,ENST00000262493,True
+16-56336874-G-GC,2772309,Benign,1,"criteria provided, single submitter",intron_variant,56336874,ENST00000262493,True
+16-56336875-C-T,2168956,Likely benign,1,"criteria provided, single submitter",intron_variant,56336875,ENST00000262493,True
+16-56336880-C-T,2707945,Likely benign,1,"criteria provided, single submitter",intron_variant,56336880,ENST00000262493,True
+16-56340774-C-T,1181755,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56340774,ENST00000262493,True
+16-56340825-C-T,3068748,Likely benign,1,"criteria provided, single submitter",intron_variant,56340825,ENST00000262493,False
+16-56340837-C-T,2636599,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56340837,ENST00000262494,True
+16-56340843-C-TTGCAGA,4886355,Uncertain significance,1,"criteria provided, single submitter",protein_altering_variant,56340843,ENST00000262494,False
+16-56340845-C-G,2219142,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56340845,ENST00000262494,True
+16-56340880-A-G,585943,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56340880,ENST00000262494,True
+16-56340884-A-G,4821051,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56340884,ENST00000262494,True
+16-56340887-G-A,4538957,Uncertain significance,1,"criteria provided, single submitter",stop_gained,56340887,ENST00000262494,False
+16-56340933-T-C,3367633,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56340933,ENST00000262494,False
+16-56340947-CA-C,2664666,Likely pathogenic,0,no assertion criteria provided,frameshift_variant,56340947,ENST00000262494,False
+16-56340955-C-A,4681134,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56340955,ENST00000262494,False
+16-56340958-C-A,1722771,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56340958,ENST00000262494,True
+16-56340958-C-T,2356710,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56340958,ENST00000262494,True
+16-56340959-G-A,585944,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56340959,ENST00000262494,True
+16-56340966-A-G,930767,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56340966,ENST00000262494,True
+16-56340987-G-A,4077267,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56340987,ENST00000262494,True
+16-56341004-G-A,4930025,Likely benign,1,"criteria provided, single submitter",intron_variant,56341004,ENST00000262493,True
+16-56341007-C-T,4930026,Likely benign,1,"criteria provided, single submitter",intron_variant,56341007,ENST00000262493,True
+16-56343771-G-T,4930027,Likely benign,1,"criteria provided, single submitter",missense_variant,56343771,ENST00000262494,False
+16-56343785-C-T,2646542,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56343785,ENST00000262494,True
+16-56343786-G-C,495256,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56343786,ENST00000262494,True
+16-56343788-G-A,3050438,Likely benign,0,no assertion criteria provided,synonymous_variant,56343788,ENST00000262494,True
+16-56343806-G-A,2646543,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56343806,ENST00000262494,False
+16-56343809-C-T,3341623,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56343809,ENST00000262494,True
+16-56343810-G-A,3911172,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56343810,ENST00000262494,True
+16-56343812-G-A,3058039,Likely benign,0,no assertion criteria provided,synonymous_variant,56343812,ENST00000262494,True
+16-56343814-G-A,2646544,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343814,ENST00000262494,False
+16-56343815-C-G,3854486,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343815,ENST00000262494,True
+16-56343825-T-C,1701290,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343825,ENST00000262494,True
+16-56343831-C-A,4997792,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343831,ENST00000262494,False
+16-56343835-A-G,1708071,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343835,ENST00000262494,True
+16-56343836-A-G,585945,Benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56343836,ENST00000262494,True
+16-56343845-C-A,3030082,Likely benign,0,no assertion criteria provided,stop_gained,56343845,ENST00000262494,True
+16-56343847-C-T,4883215,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343847,ENST00000262494,True
+16-56343860-C-T,4930028,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56343860,ENST00000262494,True
+16-56343866-G-A,4930029,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56343866,ENST00000262494,True
+16-56343894-G-A,3357431,Uncertain significance,0,no assertion criteria provided,missense_variant,56343894,ENST00000262494,False
+16-56343901-T-C,3349814,Uncertain significance,0,no assertion criteria provided,missense_variant,56343901,ENST00000262494,True
+16-56343904-C-T,4930030,Likely benign,1,"criteria provided, single submitter",missense_variant,56343904,ENST00000262494,True
+16-56343908-C-T,4930031,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56343908,ENST00000262494,True
+16-56343917-C-T,4280931,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56343917,ENST00000262494,True
+16-56343930-C-T,1679622,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343930,ENST00000262494,True
+16-56343945-T-C,3393099,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56343945,ENST00000262494,True
+16-56343967-C-T,4930032,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56343967,ENST00000262494,True
+16-56343994-G-A,1190182,Likely benign,2,"criteria provided, multiple submitters, no conflicts",3_prime_UTR_variant,56343994,ENST00000262494,True
+16-56343996-C-T,1268338,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56343996,ENST00000262494,True
+16-56351364-C-T,1644909,Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56351364,ENST00000262493,True
+16-56351368-C-T,1979701,Likely benign,1,"criteria provided, single submitter",intron_variant,56351368,ENST00000262493,False
+16-56351374-G-A,2991834,Likely benign,1,"criteria provided, single submitter",intron_variant,56351374,ENST00000262493,True
+16-56351375-C-T,530577,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",intron_variant,56351375,ENST00000262493,True
+16-56351376-G-A,426965,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",splice_region_variant,56351376,ENST00000262493,False
+16-56351379-C-T,530641,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56351379,ENST00000262493,True
+16-56351380-G-A,796684,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56351380,ENST00000262493,True
+16-56351385-A-C,427004,Pathogenic,1,"criteria provided, single submitter",missense_variant,56351385,ENST00000262493,False
+16-56351387-C-T,2078009,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351387,ENST00000262493,True
+16-56351388-G-A,3002828,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56351388,ENST00000262493,False
+16-56351388-G-T,2698671,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351388,ENST00000262493,True
+16-56351390-A-C,4745988,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351390,ENST00000262493,False
+16-56351391-T-A,870180,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351391,ENST00000262493,False
+16-56351395-C-T,697205,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351395,ENST00000262493,True
+16-56351396-G-A,208777,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56351396,ENST00000262493,False
+16-56351396-G-C,689763,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351396,ENST00000262493,False
+16-56351396-GAG-AAA,1701291,Pathogenic,1,"criteria provided, single submitter",missense_variant,56351396,ENST00000262493,False
+16-56351397-A-G,427730,Pathogenic,0,no assertion criteria provided,missense_variant,56351397,ENST00000262493,False
+16-56351397-A-T,1685336,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351397,ENST00000262493,False
+16-56351404-C-T,1103299,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351404,ENST00000262493,True
+16-56351406-T-C,660930,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351406,ENST00000262493,True
+16-56351408-C-T,1333550,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56351408,ENST00000262493,False
+16-56351411-T-A,1710018,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351411,ENST00000262493,False
+16-56351413-C-T,1567049,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56351413,ENST00000262493,True
+16-56351414-G-A,964792,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56351414,ENST00000262493,True
+16-56351416-C-T,2726302,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351416,ENST00000262493,False
+16-56351417-T-TC,1016767,Pathogenic,1,"criteria provided, single submitter",frameshift_variant,56351417,ENST00000262493,False
+16-56351419-C-T,2115572,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351419,ENST00000262493,False
+16-56351424-G-A,2704742,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351424,ENST00000262493,False
+16-56351425-TAAC-T,569271,Likely benign,1,"criteria provided, single submitter",inframe_deletion,56351425,ENST00000262493,False
+16-56351428-C-T,2796119,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",synonymous_variant,56351428,ENST00000262493,True
+16-56351441-A-G,3640230,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351441,ENST00000262493,True
+16-56351443-C-T,791761,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351443,ENST00000262493,True
+16-56351449-C-G,1699573,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",synonymous_variant,56351449,ENST00000262493,False
+16-56351451-C-T,2099408,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351451,ENST00000262493,False
+16-56351453-A-G,833622,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56351453,ENST00000262493,False
+16-56351464-C-T,2694337,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351464,ENST00000262493,True
+16-56351467-CA-AC,2825827,Pathogenic,1,"criteria provided, single submitter",missense_variant,56351467,ENST00000262493,False
+16-56351469-A-C,639765,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351469,ENST00000262493,False
+16-56351469-A-G,4890734,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351469,ENST00000262493,False
+16-56351470-C-A,1012173,Pathogenic,1,"criteria provided, single submitter",missense_variant,56351470,ENST00000262493,False
+16-56351471-A-G,461357,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351471,ENST00000262493,False
+16-56351473-G-C,530527,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351473,ENST00000262493,False
+16-56351473-G-T,1432250,Pathogenic,1,"criteria provided, single submitter",missense_variant,56351473,ENST00000262493,False
+16-56351477-G-T,1012174,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351477,ENST00000262493,False
+16-56351478-A-G,2767766,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351478,ENST00000262493,False
+16-56351478-A-T,861775,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56351478,ENST00000262493,False
+16-56351480-C-A,2813289,Likely benign,1,"criteria provided, single submitter",missense_variant,56351480,ENST00000262493,False
+16-56351484-T-G,4078800,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351484,ENST00000262493,False
+16-56351485-T-C,1654132,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351485,ENST00000262493,True
+16-56351488-C-T,415877,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56351488,ENST00000262493,True
+16-56351489-GAGA-G,859141,Pathogenic,1,"criteria provided, single submitter",inframe_deletion,56351489,ENST00000262493,False
+16-56351490-A-G,1762858,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351490,ENST00000262493,False
+16-56351496-T-A,66112,Pathogenic,0,no assertion criteria provided,missense_variant,56351496,ENST00000262493,False
+16-56351502-A-C,1932332,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351502,ENST00000262493,False
+16-56351503-G-A,2745079,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351503,ENST00000262493,False
+16-56351504-T-C,1299575,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56351504,ENST00000262493,False
+16-56351511-T-C,496687,Pathogenic,1,"criteria provided, single submitter",missense_variant,56351511,ENST00000262493,False
+16-56351516-A-C,3650539,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351516,ENST00000262493,False
+16-56351516-A-T,851622,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56351516,ENST00000262493,False
+16-56351520-G-A,3253541,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351520,ENST00000262493,False
+16-56351523-T-C,1445893,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56351523,ENST00000262493,False
+16-56351525-C-G,3766374,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351525,ENST00000262493,False
+16-56351530-A-G,699773,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56351530,ENST00000262493,True
+16-56351530-A-T,2879153,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56351530,ENST00000262493,True
+16-56351531-T-A,421826,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56351531,ENST00000262493,False
+16-56351543-T-C,2020178,Uncertain significance,1,"criteria provided, single submitter",intron_variant,56351543,ENST00000262493,False
+16-56351544-G-C,2019159,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56351544,ENST00000262493,True
+16-56351544-G-T,751973,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56351544,ENST00000262493,False
+16-56351556-T-C,2059961,Likely benign,1,"criteria provided, single submitter",intron_variant,56351556,ENST00000262493,False
+16-56351557-G-A,1569777,Likely benign,1,"criteria provided, single submitter",intron_variant,56351557,ENST00000262493,True
+16-56354848-T-C,2987536,Likely benign,1,"criteria provided, single submitter",intron_variant,56354848,ENST00000262493,True
+16-56354853-T-C,2852723,Likely benign,1,"criteria provided, single submitter",intron_variant,56354853,ENST00000262493,False
+16-56354856-C-G,1665142,Likely benign,1,"criteria provided, single submitter",intron_variant,56354856,ENST00000262493,True
+16-56354859-G-C,761984,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56354859,ENST00000262493,False
+16-56354861-T-A,4780296,Likely benign,1,"criteria provided, single submitter",splice_region_variant,56354861,ENST00000262493,True
+16-56354868-C-T,4030512,Likely benign,1,"criteria provided, single submitter",missense_variant,56354868,ENST00000262493,True
+16-56354872-A-G,850688,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56354872,ENST00000262493,True
+16-56354876-C-G,2124248,Likely benign,1,"criteria provided, single submitter",missense_variant,56354876,ENST00000568375,False
+16-56354879-T-C,4930038,Likely benign,1,"criteria provided, single submitter",missense_variant,56354879,ENST00000568375,True
+16-56354882-A-T,962184,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354882,ENST00000262493,True
+16-56354885-C-T,706511,Likely benign,1,"criteria provided, single submitter",missense_variant,56354885,ENST00000568375,True
+16-56354891-C-T,1160705,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56354891,ENST00000568375,True
+16-56354892-G-A,1162311,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56354892,ENST00000262493,False
+16-56354897-C-T,1122196,Likely benign,1,"criteria provided, single submitter",missense_variant,56354897,ENST00000568375,True
+16-56354899-T-A,2103719,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354899,ENST00000262493,False
+16-56354900-C-T,4736762,Likely benign,1,"criteria provided, single submitter",missense_variant,56354900,ENST00000568375,False
+16-56354902-A-G,1993360,Likely benign,1,"criteria provided, single submitter",missense_variant,56354902,ENST00000262493,False
+16-56354909-A-G,415874,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56354909,ENST00000568375,True
+16-56354911-T-C,4930039,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354911,ENST00000262493,False
+16-56354917-G-A,3370912,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354917,ENST00000262493,False
+16-56354924-C-T,1555372,Likely benign,1,"criteria provided, single submitter",missense_variant,56354924,ENST00000568375,True
+16-56354926-G-A,1052392,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354926,ENST00000262493,False
+16-56354927-C-T,1694797,Likely benign,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56354927,ENST00000568375,True
+16-56354932-C-T,2009262,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354932,ENST00000262493,True
+16-56354932-CCAACAAAGAA-C,3062186,Uncertain significance,1,"criteria provided, single submitter",frameshift_variant,56354932,ENST00000262493,False
+16-56354943-A-G,5005599,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354943,ENST00000262493,False
+16-56354945-A-G,2874158,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354945,ENST00000262493,True
+16-56354945-A-T,4930040,Likely benign,1,"criteria provided, single submitter",missense_variant,56354945,ENST00000568375,False
+16-56354948-T-C,2196864,Likely benign,1,"criteria provided, single submitter",missense_variant,56354948,ENST00000568375,True
+16-56354961-T-G,975404,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56354961,ENST00000262493,False
+16-56354964-G-A,4292315,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354964,ENST00000262493,False
+16-56354970-G-T,1708498,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56354970,ENST00000262493,False
+16-56354971-A-G,235488,Likely pathogenic,1,"criteria provided, single submitter",missense_variant,56354971,ENST00000262493,False
+16-56354974-C-T,2444689,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354974,ENST00000262493,False
+16-56354975-G-A,699757,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56354975,ENST00000262493,True
+16-56354975-GAAT-G,2802914,Uncertain significance,1,"criteria provided, single submitter",inframe_deletion,56354975,ENST00000262493,False
+16-56354978-TAACATCCAGGTG-T,3647806,Uncertain significance,1,"criteria provided, single submitter",splice_donor_variant,56354978,ENST00000564727,False
+16-56354981-C-T,241368,Benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56354981,ENST00000262493,True
+16-56354994-T-G,4292756,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354994,ENST00000262493,False
+16-56354995-TC-T,1712089,Likely pathogenic,1,"criteria provided, single submitter",frameshift_variant,56354995,ENST00000262493,False
+16-56354996-C-T,1079418,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56354996,ENST00000262493,True
+16-56354997-G-A,2903707,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354997,ENST00000262493,True
+16-56354997-G-T,4930041,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56354997,ENST00000262493,False
+16-56354999-C-T,1594908,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56354999,ENST00000262493,True
+16-56355000-G-A,3677681,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56355000,ENST00000262493,True
+16-56355002-C-A,3663156,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56355002,ENST00000262493,True
+16-56355002-C-T,589044,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56355002,ENST00000262493,True
+16-56355003-G-A,1308920,Uncertain significance,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56355003,ENST00000262493,True
+16-56355005-C-A,530558,Benign/Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56355005,ENST00000262493,True
+16-56355007-CCGA-C,1805317,Likely pathogenic,1,"criteria provided, single submitter",inframe_deletion,56355007,ENST00000262493,False
+16-56355008-C-T,697320,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56355008,ENST00000262493,True
+16-56355009-G-A,2053763,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56355009,ENST00000262493,True
+16-56355010-ACAT-A,1469197,Pathogenic,2,"criteria provided, multiple submitters, no conflicts",inframe_deletion,56355010,ENST00000262493,False
+16-56355017-CATT-C,985652,Likely pathogenic,1,"criteria provided, single submitter",inframe_deletion,56355017,ENST00000262493,False
+16-56355021-G-T,3719401,Likely benign,1,"criteria provided, single submitter",missense_variant,56355021,ENST00000262493,False
+16-56355023-C-T,3336392,Likely benign,2,"criteria provided, multiple submitters, no conflicts",synonymous_variant,56355023,ENST00000262493,False
+16-56355032-C-G,2882779,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56355032,ENST00000262493,True
+16-56355033-C-T,1358460,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56355033,ENST00000262493,False
+16-56355034-G-A,2580778,Conflicting classifications of pathogenicity,1,"criteria provided, conflicting classifications",missense_variant,56355034,ENST00000262493,True
+16-56355040-G-A,4745994,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56355040,ENST00000262493,False
+16-56355041-C-T,2740703,Likely benign,1,"criteria provided, single submitter",synonymous_variant,56355041,ENST00000262493,True
+16-56355042-G-A,3235074,Pathogenic/Likely pathogenic,2,"criteria provided, multiple submitters, no conflicts",missense_variant,56355042,ENST00000262493,False
+16-56355043-G-A,4745995,Uncertain significance,1,"criteria provided, single submitter",missense_variant,56355043,ENST00000262493,False
+16-56355066-T-C,4930042,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355066,ENST00000262493,True
+16-56355082-G-T,4891434,Uncertain significance,1,"criteria provided, single submitter",splice_donor_variant,56355082,ENST00000262493,False
+16-56355125-T-TAC,1286981,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355125,ENST00000568375,True
+16-56355125-T-TACAC,1282264,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355125,ENST00000568375,True
+16-56355125-T-TACACACAC,1177867,Likely benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355125,ENST00000568375,True
+16-56355125-T-TACACACACAC,1234927,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355125,ENST00000568375,True
+16-56355125-T-TACACACACACAC,1270056,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355125,ENST00000568375,True
+16-56355125-TAC-T,1231675,Benign,1,"criteria provided, single submitter",3_prime_UTR_variant,56355125,ENST00000568375,True

@@ -1,0 +1,92 @@
+pdb_id,title,method,res_A,released,n_prot_entities,nonpolymer,ligands,mw_kda,pmid,doi,year
+9BSB,Global reconstruction of DRD2 bound to LSD in complex with a mini-GoA and scFv16 obta,ELECTRON MICROSCOPY,2.32,2025-09-17,5,1,,182.46,40683247.0,10.1016/j.neuron.2025.06.012,2025.0
+9VJE,Cryo-EM structure of 5-HT1AR-GoA in complex with buspirone,ELECTRON MICROSCOPY,2.47,2025-11-12,5,3,,177.07,41232528.0,10.1016/j.cell.2025.10.022,2025.0
+9K20,Cryo-EM structure of ATP-bound P2Y purinoceptor 2-miniGo-scFv16 complex,ELECTRON MICROSCOPY,2.65,2025-06-11,5,1,,150.87,40360475.0,10.1038/s41421-025-00797-x,2025.0
+9VJ5,Cryo-EM structure of 5-HT1AR-GoA in complex with gepirone,ELECTRON MICROSCOPY,2.69,2025-11-12,5,3,,177.05,41232528.0,10.1016/j.cell.2025.10.022,2025.0
+8E9X,CryoEM structure of miniGo-coupled hM4Di in complex with DCZ,ELECTRON MICROSCOPY,2.7,2022-11-30,5,1,,136.5,36450989.0,10.1038/s41586-022-05489-0,2022.0
+9T88,Cryo-EM structure of ESG-2-37-bound D3 dopamine receptor with mini-Go,ELECTRON MICROSCOPY,2.74,2026-09-09,5,1,,163.44,42664351.0,10.1126/sciadv.aef7411,2026.0
+9VNF,Cryo-EM structure of 5-HT1AR-GoA in complex with (S)-pindolol,ELECTRON MICROSCOPY,2.74,2025-11-12,5,3,,176.94,41232528.0,10.1016/j.cell.2025.10.022,2025.0
+8YN8,Cryo-EM structure of histamine H3 receptor in complex with proxyfan and miniGo,ELECTRON MICROSCOPY,2.77,2024-10-16,5,2,,176.09,39333117.0,10.1038/s41467-024-52585-y,2024.0
+8YN7,Cryo-EM structure of histamine H3 receptor in complex with immethridine and miniGo,ELECTRON MICROSCOPY,2.77,2024-10-16,5,2,,175.97,39333117.0,10.1038/s41467-024-52585-y,2024.0
+9KVP,Structure of SB290157 bound to human C3aR in complex with Go (Full map),ELECTRON MICROSCOPY,2.79,2025-11-26,5,1,,161.28,40501890.0,10.1101/2025.05.26.656101,2025.0
+9PLO,"Structure of alpha2a adrenergic receptor in complex with Go heterotrimer, scFv16, and",ELECTRON MICROSCOPY,2.8,2025-07-30,5,1,,172.41,42749805.0,10.1038/s41586-026-11013-5,2026.0
+7W2Z,Cryo-EM structure of the ghrelin-bound human ghrelin receptor-Go complex,ELECTRON MICROSCOPY,2.8,2022-01-19,6,1,,142.35,35027551.0,10.1038/s41467-022-27975-9,2022.0
+8XXH,Structure of CXCR2 bound to CXCL2 (CXCR2-CXCL2-Go Full map),ELECTRON MICROSCOPY,2.8,2025-01-15,6,0,,162.4,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+8DZQ,momSalB bound Kappa Opioid Receptor in complex with GoA,ELECTRON MICROSCOPY,2.82,2023-05-03,5,1,,147.27,37138078.0,10.1038/s41586-023-06030-7,2023.0
+9T7P,Cryo-EM structure of ESG-2-36-bound D3 dopamine receptor with mini-Go,ELECTRON MICROSCOPY,2.85,2026-09-09,5,1,,167.71,42664351.0,10.1126/sciadv.aef7411,2026.0
+9VMY,Cryo-EM structure of 5-HT1AR-GoA in complex with TMU4142,ELECTRON MICROSCOPY,2.86,2025-11-12,5,3,,177.1,41232528.0,10.1016/j.cell.2025.10.022,2025.0
+8I95,Structure of EP54-C3aR-Go complex,ELECTRON MICROSCOPY,2.88,2023-10-18,6,0,,162.08,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+8FN1,CryoEM structure of Go-coupled NTSR1,ELECTRON MICROSCOPY,2.88,2023-03-29,6,0,,148.06,36917754.0,10.1021/acs.biochem.3c00029,2023.0
+9KV6,Structure of mouse TLQP21 bound to mouse C3aR in complex with Go,ELECTRON MICROSCOPY,2.88,2025-11-26,6,0,,163.02,40501890.0,10.1101/2025.05.26.656101,2025.0
+9DYE,Buspirone-bound serotonin 1A (5-HT1A) receptor-Goa protein complex,ELECTRON MICROSCOPY,2.9,2025-08-13,4,3,,151.41,40749070.0,10.1126/sciadv.adu9851,2025.0
+7D77,Cryo-EM structure of the cortisol-bound adhesion receptor GPR97-Go complex,ELECTRON MICROSCOPY,2.9,2021-02-03,5,4,PLM,163.16,33408414.0,10.1038/s41586-020-03083-w,2021.0
+6K41,cryo-EM structure of alpha2BAR-GoA complex,ELECTRON MICROSCOPY,2.9,2020-04-15,5,1,,177.62,32152538.0,10.1038/s41589-020-0492-2,2020.0
+9T8C,Cryo-EM structure of cariprazine-bound D3 dopamine receptor with mini-Go,ELECTRON MICROSCOPY,2.9,2026-09-16,5,1,,163.44,42664351.0,10.1126/sciadv.aef7411,2026.0
+9VAU,Cryo-EM structure of human Neurotensin Receptor 1 (hNTSR1)-Go complex in nucleotide-f,ELECTRON MICROSCOPY,2.95,2026-06-03,6,0,,164.46,41813902.0,10.1038/s41586-026-10228-w,2026.0
+9DYD,Asenapine-bound serotonin 1A (5-HT1A) receptor-Goa protein complex,ELECTRON MICROSCOPY,2.96,2025-08-13,4,3,,151.7,40749070.0,10.1126/sciadv.adu9851,2025.0
+9VAV,Cryo-EM structure of human Neurotensin Receptor 1 (hNTSR1)-Go complex in nucleotide-f,ELECTRON MICROSCOPY,2.99,2026-06-03,6,0,,164.46,41813902.0,10.1038/s41586-026-10228-w,2026.0
+8XX6,Structure of CXCR2 bound to CXCL8 (CXCR2-CXCL8-Go Full map),ELECTRON MICROSCOPY,2.99,2025-01-15,6,0,,164.84,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+7EJ8,Structure of the alpha2A-adrenergic receptor GoA signaling complex bound to brimonidi,ELECTRON MICROSCOPY,3.0,2022-04-13,5,1,,170.26,35245122.0,10.1126/sciadv.abj5347,2022.0
+8XYK,Structure of CXCR3 in complex with VUF10661 and Go (Full map),ELECTRON MICROSCOPY,3.03,2025-02-26,5,1,,147.13,40155369.0,10.1038/s41467-025-58264-w,2025.0
+9T7Q,Cryo-EM structure of EA-Ri-112-bound D3 dopamine receptor with mini-Go,ELECTRON MICROSCOPY,3.03,2026-09-09,5,1,,163.47,42664351.0,10.1126/sciadv.aef7411,2026.0
+9F33,Cryo-EM structure of Dopamine 3 Receptor:Go complex bound to bitopic FOB02-04A - Conf,ELECTRON MICROSCOPY,3.05,2024-09-18,5,1,,191.43,39237617.0,10.1038/s41467-024-51993-4,2024.0
+8XWV,Structure of CXCR2 bound to CXCL1 (CXCR2-CXCL1-Go Full map),ELECTRON MICROSCOPY,3.07,2025-01-22,6,0,,161.51,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+9KUG,Structure of EP67 bound to human C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.07,2025-11-26,6,0,,147.57,42418494.0,10.1073/pnas.2614459123,2026.0
+8Y0N,Structure of CXCR3 in complex with VUF11418 and Go (Full map),ELECTRON MICROSCOPY,3.07,2025-02-26,5,1,,146.96,40155369.0,10.1038/s41467-025-58264-w,2025.0
+9F34,Cryo-EM structure of Dopamine 3 receptor:Go complex bound to bitopic FOB02-04A - Conf,ELECTRON MICROSCOPY,3.09,2024-09-18,5,1,,190.11,39237617.0,10.1038/s41467-024-51993-4,2024.0
+7D76,Cryo-EM structure of the beclomethasone-bound adhesion receptor GPR97-Go complex,ELECTRON MICROSCOPY,3.1,2021-02-03,4,4,PLM,136.6,33408414.0,10.1038/s41586-020-03083-w,2021.0
+8J6D,Structure of EP141-C3aR-Go complex,ELECTRON MICROSCOPY,3.1,2023-10-18,6,0,,162.69,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+9KX6,Structure of human C5a-desArg bound mouse C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.11,2025-11-26,6,0,,153.85,40501890.0,10.1101/2025.05.26.656101,2025.0
+6FUF,Crystal structure of the rhodopsin-mini-Go complex,X-RAY DIFFRACTION,3.117,2018-10-03,2,2,"NAG,RET",60.62,30255144.0,10.1126/sciadv.aat7052,2018.0
+9KWX,Structure of mouse C5a-desArg bound mouse C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.13,2025-11-26,6,0,,154.61,40501890.0,10.1101/2025.05.26.656101,2025.0
+21AG,LY334370-bound serotonin 1F (5-HT1F) receptor-miniGoA protein complex,ELECTRON MICROSCOPY,3.13,2026-04-08,5,1,,143.5,41619505.0,10.1016/j.bbrc.2026.153313,2026.0
+9KWG,Structure of mouse C5a bound mouse C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.15,2025-11-26,6,0,,155.06,40501890.0,10.1101/2025.05.26.656101,2025.0
+9UMR,Structure of C5a-pep bound human C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.15,2025-11-26,6,0,,147.2,40501890.0,10.1101/2025.05.26.656101,2025.0
+7T94,Cryo-EM structure of S1 state ACh-bound M2R-Go signaling complex with a PAM,ELECTRON MICROSCOPY,3.16,2023-01-25,5,2,,153.35,36690613.0,10.1038/s41467-022-35726-z,2023.0
+8XXR,Structure of CXCR2 bound to CXCL6 (CXCR2-CXCL6-Go Full map),ELECTRON MICROSCOPY,3.17,2025-01-15,5,0,,146.59,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+8XXX,Structure of CXCR2 bound to CXCL6 (Composite map),ELECTRON MICROSCOPY,3.17,2025-01-15,6,0,,154.92,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+9KV8,Structure of human TLQP21 bound to mouse C3aR in complex with Go,ELECTRON MICROSCOPY,3.17,2025-11-26,6,0,,163.08,40501890.0,10.1101/2025.05.26.656101,2025.0
+8I9L,Structure of C3a-C3aR-Go complex (Composite map),ELECTRON MICROSCOPY,3.18,2023-10-18,6,0,,169.98,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+8IEC,Cryo-EM structure of miniGo-scFv16 of GPR156-miniGo-scFv16 complex (local refine),ELECTRON MICROSCOPY,3.18,2024-02-14,4,0,,100.68,38332368.0,10.1038/s41594-024-01224-7,2024.0
+8I97,Structure of Apo-C3aR-Go complex (Glacios),ELECTRON MICROSCOPY,3.19,2023-10-18,5,0,,160.86,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+8TZQ,"CryoEM structure of D2 dopamine receptor in complex with GoA KE Mutant, scFv16, and d",ELECTRON MICROSCOPY,3.2,2024-08-21,5,1,,166.89,39103320.0,10.1038/s41467-024-50964-z,2024.0
+7EJ0,Structure of the alpha2A-adrenergic receptor GoA signaling complex,ELECTRON MICROSCOPY,3.2,2022-04-13,5,1,,170.14,35245122.0,10.1126/sciadv.abj5347,2022.0
+9UMX,Structure of EP54 bound human C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.2,2025-11-26,6,0,,147.54,40501890.0,10.1101/2025.05.26.656101,2025.0
+7T8X,Cryo-EM structure of ACh-bound M2R-Go signaling complex in S1 state,ELECTRON MICROSCOPY,3.21,2023-01-25,5,1,,152.91,36690613.0,10.1038/s41467-022-35726-z,2023.0
+8IA2,Structure of C5a bound human C5aR1 in complex with Go (Composite map),ELECTRON MICROSCOPY,3.21,2023-10-18,6,0,,154.62,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+7T96,Cryo-EM structure of S2 state ACh-bound M2R-Go signaling complex with a PAM,ELECTRON MICROSCOPY,3.22,2023-01-25,5,2,,153.35,36690613.0,10.1038/s41467-022-35726-z,2023.0
+7QVM,Human Oxytocin receptor (OTR) oxytocin Gq chimera (mGoqi) complex,ELECTRON MICROSCOPY,3.25,2022-08-10,6,0,,140.06,35851571.0,10.1038/s41467-022-31325-0,2022.0
+7Y24,Cryo-EM structure of the octreotide-bound SSTR2-miniGo-scFv16 complex,ELECTRON MICROSCOPY,3.25,2022-10-19,6,0,,132.41,36138141.0,10.1038/s41589-022-01130-3,2023.0
+8I9S,Structure of Apo-C3aR-Go complex (Titan),ELECTRON MICROSCOPY,3.26,2023-10-18,5,0,,160.86,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+8U02,CryoEM structure of D2 dopamine receptor in complex with GoA KE mutant and dopamine,ELECTRON MICROSCOPY,3.28,2024-08-21,4,1,,138.22,39103320.0,10.1038/s41467-024-50964-z,2024.0
+9KUT,Structure of JR14a bound to human C3aR in complex with Go,ELECTRON MICROSCOPY,3.29,2025-11-26,5,1,,161.4,40501890.0,10.1101/2025.05.26.656101,2025.0
+8IYH,Structure of MK6892-GPR109A-G-protein complex,ELECTRON MICROSCOPY,3.3,2024-03-06,5,1,,148.07,38431681.0,10.1038/s41467-024-46239-2,2024.0
+8XXZ,Structure of CXCR3 in the apo-state (Full map),ELECTRON MICROSCOPY,3.3,2025-02-26,5,0,,146.48,40155369.0,10.1038/s41467-025-58264-w,2025.0
+7XJJ,Cryo-EM structure of the galanin-bound GALR1-miniGo complex,ELECTRON MICROSCOPY,3.3,2023-05-03,6,0,,144.11,35594396.0,10.1073/pnas.2121465119,2022.0
+9KZ8,Structure of EP67 bound mouse C3aR in complex with Go,ELECTRON MICROSCOPY,3.3,2025-11-26,6,0,,161.83,42418494.0,10.1073/pnas.2614459123,2026.0
+9KXS,Structure of EP67 bound mouse C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.31,2025-11-26,6,0,,146.96,42418494.0,10.1073/pnas.2614459123,2026.0
+8JZZ,Structure of human C5a-desArg bound human C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.31,2023-10-18,6,0,,153.45,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+8XX7,Structure of CXCR2 bound to CXCL5 (CXCR2-CXCL5-Go Full map),ELECTRON MICROSCOPY,3.32,2025-01-15,5,0,,256.97,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+7T90,Cryo-EM structure of ACh-bound M2R-Go signaling complex in S2 state,ELECTRON MICROSCOPY,3.32,2023-01-25,5,1,,152.91,36690613.0,10.1038/s41467-022-35726-z,2023.0
+8IED,Cryo-EM structure of GPR156-miniGo-scFv16 complex,ELECTRON MICROSCOPY,3.33,2024-02-14,5,1,,233.25,38332368.0,10.1038/s41594-024-01224-7,2024.0
+6WWZ,Cryo-EM structure of the human chemokine receptor CCR6 in complex with CCL20 and a Go,ELECTRON MICROSCOPY,3.34,2020-06-24,6,0,,173.51,32541785.0,10.1038/s41467-020-16820-6,2020.0
+9VAT,Cryo-EM structure of human Neurotensin Receptor 1 (hNTSR1)-Go complex in nucleotide-f,ELECTRON MICROSCOPY,3.37,2026-06-03,6,0,,164.46,41813902.0,10.1038/s41586-026-10228-w,2026.0
+8IY9,Structure of Niacin-GPR109A-G protein complex,ELECTRON MICROSCOPY,3.37,2024-03-06,5,1,,147.81,38431681.0,10.1038/s41467-024-46239-2,2024.0
+8XX3,Structure of CXCR2 bound to CXCL3 (CXCR2-CXCL3-Go Full map),ELECTRON MICROSCOPY,3.38,2025-01-15,6,0,,162.34,39978339.0,10.1016/j.molcel.2025.01.024,2025.0
+9UMJ,Structure of EP54 bound mouse C3aR in complex with Go,ELECTRON MICROSCOPY,3.38,2025-11-26,6,0,,160.62,40501890.0,10.1101/2025.05.26.656101,2025.0
+8HPT,Structure of C5a-pep bound mouse C5aR1 in complex with Go,ELECTRON MICROSCOPY,3.39,2023-10-18,6,0,,143.55,37852260.0,10.1016/j.cell.2023.09.020,2023.0
+7EJK,Structure of the alpha2A-adrenergic receptor GoA signaling complex bound to oxymetazo,ELECTRON MICROSCOPY,3.4,2022-04-13,5,1,,170.23,35245122.0,10.1126/sciadv.abj5347,2022.0
+7W7E,Cryo-EM structure of the alpha2A adrenergic receptor GoA signaling complex bound to a,ELECTRON MICROSCOPY,3.4,2022-09-28,5,1,,170.15,36173843.0,10.1126/science.abn7065,2022.0
+9KZ2,Structure of EP67 bound human C3aR in complex with Go,ELECTRON MICROSCOPY,3.43,2025-11-26,6,0,,162.11,42418494.0,10.1073/pnas.2614459123,2026.0
+8IYW,Structure of GSK256073-GPR109A-G-protein complex,ELECTRON MICROSCOPY,3.45,2024-03-06,5,1,,147.94,38431681.0,10.1038/s41467-024-46239-2,2024.0
+8JZP,Structure of mouse C5a-human C5aR1-Go complex,ELECTRON MICROSCOPY,3.45,2025-01-15,6,0,,157.92,,,
+8JER,Structure of Acipimox-GPR109A-G protein complex,ELECTRON MICROSCOPY,3.45,2024-03-06,5,1,,147.84,38431681.0,10.1038/s41467-024-46239-2,2024.0
+7W6P,Cryo-EM structure of the alpha2A adrenergic receptor GoA signaling complex bound to a,ELECTRON MICROSCOPY,3.47,2022-09-28,5,1,,170.19,36173843.0,10.1126/science.abn7065,2022.0
+31BG,Cryo-EM structure of Dopamine 3 receptor:Go complex bound to bitopic AB13-46A,ELECTRON MICROSCOPY,3.47,2026-08-19,4,1,,162.46,42529391.0,10.1021/jacsau.6c00654,2026.0
+9KZK,Structure of mouse C3a bound mouse C3aR in complex with Go,ELECTRON MICROSCOPY,3.54,2025-11-26,6,0,,170.01,40501890.0,10.1101/2025.05.26.656101,2025.0
+9L0H,Structure of JR14a bound mouse C3aR in complex with Go,ELECTRON MICROSCOPY,3.57,2025-11-26,5,1,,161.12,40501890.0,10.1101/2025.05.26.656101,2025.0
+6OIK,Muscarinic acetylcholine receptor 2-Go complex,ELECTRON MICROSCOPY,3.6,2019-05-08,5,2,,153.4,31073061.0,10.1126/science.aaw5188,2019.0
+7EJA,Structure of the alpha2A-adrenergic receptor GoA signaling complex bound to dexmedeto,ELECTRON MICROSCOPY,3.6,2022-04-13,5,1,,170.17,35245122.0,10.1126/sciadv.abj5347,2022.0
+8JHN,Structure of MMF-GPR109A-G protein complex,ELECTRON MICROSCOPY,3.75,2024-03-06,5,1,,147.82,38431681.0,10.1038/s41467-024-46239-2,2024.0
+6G79,Coupling specificity of heterotrimeric Go to the serotonin 5-HT1B receptor,ELECTRON MICROSCOPY,3.78,2018-06-20,4,1,,111.96,29925951.0,10.1038/s41586-018-0241-9,2018.0
+8HQC,Structure of a GPCR-G protein in complex with a natural peptide agonist,ELECTRON MICROSCOPY,3.89,2023-10-18,6,0,,154.01,37852260.0,10.1016/j.cell.2023.09.020,2023.0

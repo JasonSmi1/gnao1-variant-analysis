@@ -1,0 +1,77 @@
+variant_id,pos,ref,alt,clinsig,stars,consequence,clinvar_id,in_gnomad,note,c_pos,codon,codon_ref,codon_alt,aa_ref,aa_alt,hgvs_c,hgvs_p,aa_change,synonymous,exon,substitution,is_transition,pos_in_codon
+16-56192239-G-C,56192239,G,C,Likely pathogenic,1,missense_variant,2584381,False,,4.0,2.0,GGA,CGA,G,R,c.4G>C,p.Gly2Arg,G2R,False,1.0,G>C,False,1.0
+16-56192252-G-T,56192252,G,T,Pathogenic,0,missense_variant,1802165,False,,17.0,6.0,AGC,ATC,S,I,c.17G>T,p.Ser6Ile,S6I,False,1.0,G>T,False,2.0
+16-56192273-T-C,56192273,T,C,Likely pathogenic,1,missense_variant,493183,False,,38.0,13.0,CTC,CCC,L,P,c.38T>C,p.Leu13Pro,L13P,False,1.0,T>C,True,2.0
+16-56192292-T-G,56192292,T,G,Likely pathogenic,1,missense_variant,2500270,False,,57.0,19.0,ATT,ATG,I,M,c.57T>G,p.Ile19Met,I19M,False,1.0,T>G,False,3.0
+16-56192302-C-T,56192302,C,T,Likely pathogenic,1,missense_variant,1721121,False,,67.0,23.0,CTC,TTC,L,F,c.67C>T,p.Leu23Phe,L23F,False,1.0,C>T,True,1.0
+16-56192353-G-A,56192353,G,A,Pathogenic/Likely pathogenic,2,missense_variant,666297,True,,118.0,40.0,GGG,AGG,G,R,c.118G>A,p.Gly40Arg,G40R,False,1.0,G>A,True,1.0
+16-56192353-G-T,56192353,G,T,Pathogenic,2,missense_variant,280526,False,,118.0,40.0,GGG,TGG,G,W,c.118G>T,p.Gly40Trp,G40W,False,1.0,G>T,False,1.0
+16-56192574-G-A,56192574,G,A,Pathogenic/Likely pathogenic,2,missense_variant,280589,False,,119.0,40.0,GGG,GAG,G,E,c.119G>A,p.Gly40Glu,G40E,False,2.0,G>A,True,2.0
+16-56192574-G-C,56192574,G,C,Pathogenic,0,missense_variant,1802972,False,,119.0,40.0,GGG,GCG,G,A,c.119G>C,p.Gly40Ala,G40A,False,2.0,G>C,False,2.0
+16-56192574-G-T,56192574,G,T,Likely pathogenic,1,missense_variant,587482,False,,119.0,40.0,GGG,GTG,G,V,c.119G>T,p.Gly40Val,G40V,False,2.0,G>T,False,2.0
+16-56192579-G-A,56192579,G,A,Pathogenic,2,missense_variant,1374497,True,,124.0,42.0,GGA,AGA,G,R,c.124G>A,p.Gly42Arg,G42R,False,2.0,G>A,True,1.0
+16-56192579-G-C,56192579,G,C,Pathogenic,1,missense_variant,2499605,False,,124.0,42.0,GGA,CGA,G,R,c.124G>C,p.Gly42Arg,G42R,False,2.0,G>C,False,1.0
+16-56192585-T-C,56192585,T,C,Pathogenic,1,missense_variant,3662712,False,,130.0,44.0,TCA,CCA,S,P,c.130T>C,p.Ser44Pro,S44P,False,2.0,T>C,True,1.0
+16-56192588-G-C,56192588,G,C,Pathogenic/Likely pathogenic,2,missense_variant,225047,False,,133.0,45.0,GGA,CGA,G,R,c.133G>C,p.Gly45Arg,G45R,False,2.0,G>C,False,1.0
+16-56192591-A-G,56192591,A,G,Pathogenic,1,missense_variant,1012170,False,,136.0,46.0,AAA,GAA,K,E,c.136A>G,p.Lys46Glu,K46E,False,2.0,A>G,True,1.0
+16-56192593-A-T,56192593,A,T,Likely pathogenic,1,missense_variant,1338804,False,,138.0,46.0,AAA,AAT,K,N,c.138A>T,p.Lys46Asn,K46N,False,2.0,A>T,False,3.0
+16-56192595-G-A,56192595,G,A,Pathogenic,2,missense_variant,641655,False,,140.0,47.0,AGC,AAC,S,N,c.140G>A,p.Ser47Asn,S47N,False,2.0,G>A,True,2.0
+16-56192598-C-A,56192598,C,A,Likely pathogenic,2,missense_variant,803255,False,,143.0,48.0,ACC,AAC,T,N,c.143C>A,p.Thr48Asn,T48N,False,2.0,C>A,False,2.0
+16-56192598-C-T,56192598,C,T,Pathogenic/Likely pathogenic,2,missense_variant,435341,False,,143.0,48.0,ACC,ATC,T,I,c.143C>T,p.Thr48Ile,T48I,False,2.0,C>T,True,2.0
+16-56192610-A-C,56192610,A,C,Pathogenic,1,missense_variant,2152262,False,,155.0,52.0,CAG,CCG,Q,P,c.155A>C,p.Gln52Pro,Q52P,False,2.0,A>C,False,2.0
+16-56192610-A-G,56192610,A,G,Pathogenic,2,missense_variant,1389555,False,,155.0,52.0,CAG,CGG,Q,R,c.155A>G,p.Gln52Arg,Q52R,False,2.0,A>G,True,2.0
+16-56192611-G-C,56192611,G,C,Likely pathogenic,1,missense_variant,4291992,False,,156.0,52.0,CAG,CAC,Q,H,c.156G>C,p.Gln52His,Q52H,False,2.0,G>C,False,3.0
+16-56275989-T-G,56275989,T,G,Pathogenic,1,missense_variant,3340582,False,,220.0,74.0,TAC,GAC,Y,D,c.220T>G,p.Tyr74Asp,Y74D,False,3.0,T>G,False,1.0
+16-56328778-G-A,56328778,G,A,Likely pathogenic,2,missense_variant,803256,False,,451.0,151.0,GAC,AAC,D,N,c.451G>A,p.Asp151Asn,D151N,False,4.0,G>A,True,1.0
+16-56334734-T-C,56334734,T,C,Pathogenic/Likely pathogenic,2,missense_variant,1012172,False,,470.0,157.0,CTG,CCG,L,P,c.470T>C,p.Leu157Pro,L157P,False,5.0,T>C,True,2.0
+16-56334766-T-G,56334766,T,G,Pathogenic,1,missense_variant,3639643,False,,502.0,168.0,TAC,GAC,Y,D,c.502T>G,p.Tyr168Asp,Y168D,False,5.0,T>G,False,1.0
+16-56334773-C-G,56334773,C,G,Likely pathogenic,1,missense_variant,813742,False,,509.0,170.0,CCC,CGC,P,R,c.509C>G,p.Pro170Arg,P170R,False,5.0,C>G,False,2.0
+16-56334785-A-G,56334785,A,G,Pathogenic,1,missense_variant,66113,False,,521.0,174.0,GAC,GGC,D,G,c.521A>G,p.Asp174Gly,D174G,False,5.0,A>G,True,2.0
+16-56334809-C-T,56334809,C,T,Likely pathogenic,0,missense_variant,812779,False,,545.0,182.0,ACC,ATC,T,I,c.545C>T,p.Thr182Ile,T182I,False,5.0,C>T,True,2.0
+16-56334814-G-C,56334814,G,C,Likely pathogenic,1,missense_variant,521928,False,,550.0,184.0,GGC,CGC,G,R,c.550G>C,p.Gly184Arg,G184R,False,5.0,G>C,False,1.0
+16-56336733-T-C,56336733,T,C,Pathogenic,1,missense_variant,1459091,False,,596.0,199.0,CTG,CCG,L,P,c.596T>C,p.Leu199Pro,L199P,False,6.0,T>C,True,2.0
+16-56336738-G-T,56336738,G,T,Likely pathogenic,1,missense_variant,1751124,True,,601.0,201.0,GAC,TAC,D,Y,c.601G>T,p.Asp201Tyr,D201Y,False,6.0,G>T,False,1.0
+16-56336739-A-T,56336739,A,T,Pathogenic,1,missense_variant,1453190,False,,602.0,201.0,GAC,GTC,D,V,c.602A>T,p.Asp201Val,D201V,False,6.0,A>T,False,2.0
+16-56336744-G-A,56336744,G,A,Pathogenic,2,missense_variant,66115,False,,607.0,203.0,GGA,AGA,G,R,c.607G>A,p.Gly203Arg,G203R,False,6.0,G>A,True,1.0
+16-56336744-G-C,56336744,G,C,Pathogenic,1,missense_variant,803257,False,,607.0,203.0,GGA,CGA,G,R,c.607G>C,p.Gly203Arg,G203R,False,6.0,G>C,False,1.0
+16-56336745-G-A,56336745,G,A,Pathogenic,1,missense_variant,1319183,False,,608.0,203.0,GGA,GAA,G,E,c.608G>A,p.Gly203Glu,G203E,False,6.0,G>A,True,2.0
+16-56336747-G-C,56336747,G,C,Pathogenic,1,missense_variant,1685853,False,,610.0,204.0,GGC,CGC,G,R,c.610G>C,p.Gly204Arg,G204R,False,6.0,G>C,False,1.0
+16-56336751-A-C,56336751,A,C,Likely pathogenic,1,missense_variant,1685335,False,,614.0,205.0,CAG,CCG,Q,P,c.614A>C,p.Gln205Pro,Q205P,False,6.0,A>C,False,2.0
+16-56336753-C-G,56336753,C,G,Likely pathogenic,1,missense_variant,2687758,False,,616.0,206.0,CGA,GGA,R,G,c.616C>G,p.Arg206Gly,R206G,False,6.0,C>G,False,1.0
+16-56336754-G-T,56336754,G,T,Pathogenic/Likely pathogenic,2,missense_variant,1453470,True,,617.0,206.0,CGA,CTA,R,L,c.617G>T,p.Arg206Leu,R206L,False,6.0,G>T,False,2.0
+16-56336757-C-A,56336757,C,A,Pathogenic,1,missense_variant,373477,False,,620.0,207.0,TCT,TAT,S,Y,c.620C>A,p.Ser207Tyr,S207Y,False,6.0,C>A,False,2.0
+16-56336757-C-T,56336757,C,T,Pathogenic/Likely pathogenic,2,missense_variant,1685854,False,,620.0,207.0,TCT,TTT,S,F,c.620C>T,p.Ser207Phe,S207F,False,6.0,C>T,True,2.0
+16-56336762-C-G,56336762,C,G,Pathogenic,0,missense_variant,427726,False,,625.0,209.0,CGC,GGC,R,G,c.625C>G,p.Arg209Gly,R209G,False,6.0,C>G,False,1.0
+16-56336762-C-T,56336762,C,T,Pathogenic,2,missense_variant,265350,False,,625.0,209.0,CGC,TGC,R,C,c.625C>T,p.Arg209Cys,R209C,False,6.0,C>T,True,1.0
+16-56336763-G-A,56336763,G,A,Pathogenic,2,missense_variant,208677,False,,626.0,209.0,CGC,CAC,R,H,c.626G>A,p.Arg209His,R209H,False,6.0,G>A,True,2.0
+16-56336763-G-T,56336763,G,T,Pathogenic/Likely pathogenic,2,missense_variant,431699,False,,626.0,209.0,CGC,CTC,R,L,c.626G>T,p.Arg209Leu,R209L,False,6.0,G>T,False,2.0
+16-56336768-A-C,56336768,A,C,Pathogenic,1,missense_variant,2759489,False,,631.0,211.0,AAG,CAG,K,Q,c.631A>C,p.Lys211Gln,K211Q,False,6.0,A>C,False,1.0
+16-56336786-G-A,56336786,G,A,Pathogenic/Likely pathogenic,2,missense_variant,432130,False,,649.0,217.0,GAG,AAG,E,K,c.649G>A,p.Glu217Lys,E217K,False,6.0,G>A,True,1.0
+16-56336799-C-A,56336799,C,A,Likely pathogenic,2,missense_variant,522843,False,,662.0,221.0,GCC,GAC,A,D,c.662C>A,p.Ala221Asp,A221D,False,6.0,C>A,False,2.0
+16-56336817-C-T,56336817,C,T,Pathogenic/Likely pathogenic,2,missense_variant,211088,False,,680.0,227.0,GCG,GTG,A,V,c.680C>T,p.Ala227Val,A227V,False,6.0,C>T,True,2.0
+16-56336820-T-C,56336820,T,C,Likely pathogenic,1,missense_variant,427060,False,,683.0,228.0,CTC,CCC,L,P,c.683T>C,p.Leu228Pro,L228P,False,6.0,T>C,True,2.0
+16-56336824-C-G,56336824,C,G,Likely pathogenic,1,missense_variant,1012171,False,,687.0,229.0,AGC,AGG,S,R,c.687C>G,p.Ser229Arg,S229R,False,6.0,C>G,False,3.0
+16-56336829-A-G,56336829,A,G,Pathogenic,2,missense_variant,374381,False,,692.0,231.0,TAT,TGT,Y,C,c.692A>G,p.Tyr231Cys,Y231C,False,6.0,A>G,True,2.0
+16-56336846-G-A,56336846,G,A,Pathogenic/Likely pathogenic,2,missense_variant,420523,False,,709.0,237.0,GAA,AAA,E,K,c.709G>A,p.Glu237Lys,E237K,False,6.0,G>A,True,1.0
+16-56336848-A-C,56336848,A,C,Likely pathogenic,1,missense_variant,4858124,False,,711.0,237.0,GAA,GAC,E,D,c.711A>C,p.Glu237Asp,E237D,False,6.0,A>C,False,3.0
+16-56336850-A-G,56336850,A,G,Likely pathogenic,1,missense_variant,3906531,False,,713.0,238.0,GAC,GGC,D,G,c.713A>G,p.Asp238Gly,D238G,False,6.0,A>G,True,2.0
+16-56351385-A-C,56351385,A,C,Pathogenic,1,missense_variant,427004,False,,725.0,242.0,AAC,ACC,N,T,c.725A>C,p.Asn242Thr,N242T,False,7.0,A>C,False,2.0
+16-56351391-T-A,56351391,T,A,Likely pathogenic,1,missense_variant,870180,False,,731.0,244.0,ATG,AAG,M,K,c.731T>A,p.Met244Lys,M244K,False,7.0,T>A,False,2.0
+16-56351396-G-A,56351396,G,A,Pathogenic,2,missense_variant,208777,False,,736.0,246.0,GAG,AAG,E,K,c.736G>A,p.Glu246Lys,E246K,False,7.0,G>A,True,1.0
+16-56351396-G-C,56351396,G,C,Likely pathogenic,1,missense_variant,689763,False,,736.0,246.0,GAG,CAG,E,Q,c.736G>C,p.Glu246Gln,E246Q,False,7.0,G>C,False,1.0
+16-56351397-A-G,56351397,A,G,Pathogenic,0,missense_variant,427730,False,,737.0,246.0,GAG,GGG,E,G,c.737A>G,p.Glu246Gly,E246G,False,7.0,A>G,True,2.0
+16-56351397-A-T,56351397,A,T,Likely pathogenic,1,missense_variant,1685336,False,,737.0,246.0,GAG,GTG,E,V,c.737A>T,p.Glu246Val,E246V,False,7.0,A>T,False,2.0
+16-56351411-T-A,56351411,T,A,Likely pathogenic,1,missense_variant,1710018,False,,751.0,251.0,TTC,ATC,F,I,c.751T>A,p.Phe251Ile,F251I,False,7.0,T>A,False,1.0
+16-56351469-A-G,56351469,A,G,Likely pathogenic,1,missense_variant,4890734,False,,809.0,270.0,AAC,AGC,N,S,c.809A>G,p.Asn270Ser,N270S,False,7.0,A>G,True,2.0
+16-56351470-C-A,56351470,C,A,Pathogenic,1,missense_variant,1012173,False,,810.0,270.0,AAC,AAA,N,K,c.810C>A,p.Asn270Lys,N270K,False,7.0,C>A,False,3.0
+16-56351473-G-C,56351473,G,C,Likely pathogenic,1,missense_variant,530527,False,,813.0,271.0,AAG,AAC,K,N,c.813G>C,p.Lys271Asn,K271N,False,7.0,G>C,False,3.0
+16-56351473-G-T,56351473,G,T,Pathogenic,1,missense_variant,1432250,False,,813.0,271.0,AAG,AAT,K,N,c.813G>T,p.Lys271Asn,K271N,False,7.0,G>T,False,3.0
+16-56351477-G-T,56351477,G,T,Likely pathogenic,1,missense_variant,1012174,False,,817.0,273.0,GAT,TAT,D,Y,c.817G>T,p.Asp273Tyr,D273Y,False,7.0,G>T,False,1.0
+16-56351478-A-G,56351478,A,G,Likely pathogenic,1,missense_variant,2767766,False,,818.0,273.0,GAT,GGT,D,G,c.818A>G,p.Asp273Gly,D273G,False,7.0,A>G,True,2.0
+16-56351496-T-A,56351496,T,A,Pathogenic,0,missense_variant,66112,False,,836.0,279.0,ATC,AAC,I,N,c.836T>A,p.Ile279Asn,I279N,False,7.0,T>A,False,2.0
+16-56351504-T-C,56351504,T,C,Likely pathogenic,1,missense_variant,1299575,False,,844.0,282.0,TCA,CCA,S,P,c.844T>C,p.Ser282Pro,S282P,False,7.0,T>C,True,1.0
+16-56351511-T-C,56351511,T,C,Pathogenic,1,missense_variant,496687,False,,851.0,284.0,TTG,TCG,L,S,c.851T>C,p.Leu284Ser,L284S,False,7.0,T>C,True,2.0
+16-56351531-T-A,56351531,T,A,Pathogenic/Likely pathogenic,2,missense_variant,421826,False,,871.0,291.0,TAC,AAC,Y,N,c.871T>A,p.Tyr291Asn,Y291N,False,7.0,T>A,False,1.0
+16-56354970-G-T,56354970,G,T,Likely pathogenic,1,missense_variant,1708498,False,,982.0,328.0,GAC,TAC,D,Y,c.982G>T,p.Asp328Tyr,D328Y,False,8.0,G>T,False,1.0
+16-56354971-A-G,56354971,A,G,Likely pathogenic,1,missense_variant,235488,False,,983.0,328.0,GAC,GGC,D,G,c.983A>G,p.Asp328Gly,D328G,False,8.0,A>G,True,2.0
+16-56355042-G-A,56355042,G,A,Pathogenic/Likely pathogenic,2,missense_variant,3235074,False,,1054.0,352.0,GGC,AGC,G,S,c.1054G>A,p.Gly352Ser,G352S,False,8.0,G>A,True,1.0

@@ -1,0 +1,10 @@
+# Reference downloads - large and re-fetchable, see README
+*.2bit
+refGene.txt.gz
+data/reference/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

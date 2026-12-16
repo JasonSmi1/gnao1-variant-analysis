@@ -1,0 +1,77 @@
+HGVS c.,Protein,Residue,Exon,Motif,ClinVar,Review stars,Change,Correction route,Best nuclease,PAM,Guide (matches mutant allele),Target position in window,Bystanders in window 4-8,Protein if whole window edited,Clean single-base reversion,Mutant-only NGG PAM (allele-selective cut)
+c.4G>C,p.Gly2Arg,2,1,—,Likely pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,no
+c.17G>T,p.Ser6Ile,6,1,—,Pathogenic,0,G>T,prime editing only,—,—,—,,,—,—,no
+c.38T>C,p.Leu13Pro,13,1,—,Likely pathogenic,1,T>C,cytosine base editor,SpRY(NYN),ATT,CCCCCGAGCGGAGCAAGGCG,4,1,wild-type,yes,yes
+c.57T>G,p.Ile19Met,19,1,—,Likely pathogenic,1,T>G,prime editing only,—,—,—,,,—,—,yes
+c.67C>T,p.Leu23Phe,23,1,—,Likely pathogenic,1,C>T,adenine base editor,SpRY(NYN),TTG,TGAAGTTTTTCTCAATCGCC,4,0,wild-type,yes,no
+c.118G>A,p.Gly40Arg,40,1,P-loop,Pathogenic/Likely pathogenic,2,G>A,adenine base editor,SpCas9-NG,TG,TGCTCAGTAAGGACCGCCGC,6,0,wild-type,yes,no
+c.118G>T,p.Gly40Trp,40,1,P-loop,Pathogenic,2,G>T,prime editing only,—,—,—,,,—,—,no
+c.119G>A,p.Gly40Glu,40,2,P-loop,Pathogenic/Likely pathogenic,2,G>A,adenine base editor,SpRY(NRN),AAA,CAGAGGCTGGAGAATCAGGA,4,0,wild-type,yes,no
+c.119G>C,p.Gly40Ala,40,2,P-loop,Pathogenic,0,G>C,prime editing only,—,—,—,,,—,—,no
+c.119G>T,p.Gly40Val,40,2,P-loop,Likely pathogenic,1,G>T,prime editing only,—,—,—,,,—,—,no
+c.124G>A,p.Gly42Arg,42,2,P-loop,Pathogenic,2,G>A,adenine base editor,SpRY(NRN),AAG,GGGGCTAGAGAATCAGGAAA,7,0,wild-type,yes,no
+c.124G>C,p.Gly42Arg,42,2,P-loop,Pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,no
+c.130T>C,p.Ser44Pro,44,2,P-loop,Pathogenic,1,T>C,cytosine base editor,SpRY(NYN),CCA,TGGAGAACCAGGAAAAAGCA,8,0,wild-type,yes,yes
+c.133G>C,p.Gly45Arg,45,2,P-loop,Pathogenic/Likely pathogenic,2,G>C,prime editing only,—,—,—,,,—,—,no
+c.136A>G,p.Lys46Glu,46,2,P-loop,Pathogenic,1,A>G,cytosine base editor,SpRY(NYN),GCC,TGCTTTCTCCTGATTCTCCA,7,0,wild-type,yes,no
+c.138A>T,p.Lys46Asn,46,2,P-loop,Likely pathogenic,1,A>T,prime editing only,—,—,—,,,—,—,no
+c.140G>A,p.Ser47Asn,47,2,P-loop,Pathogenic,2,G>A,adenine base editor,SpRY(NYN),ATG,AAAACACCATTGTGAAGCAG,4,1,Thr48Ala,no,no
+c.143C>A,p.Thr48Asn,48,2,P-loop,Likely pathogenic,2,C>A,prime editing only,—,—,—,,,—,—,no
+c.143C>T,p.Thr48Ile,48,2,P-loop,Pathogenic/Likely pathogenic,2,C>T,adenine base editor,SpRY(NYN),TCC,ATGATGCTTTTTCCTGATTC,4,0,wild-type,yes,no
+c.155A>C,p.Gln52Pro,52,2,—,Pathogenic,1,A>C,prime editing only,—,—,—,,,—,—,yes
+c.155A>G,p.Gln52Arg,52,2,—,Pathogenic,2,A>G,cytosine base editor,SpRY(NYN),TTT,ATCCGCTTCACAATGGTGCT,4,1,wild-type,yes,yes
+c.156G>C,p.Gln52His,52,2,—,Likely pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,no
+c.220T>G,p.Tyr74Asp,74,3,—,Pathogenic,1,T>G,prime editing only,—,—,—,,,—,—,no
+c.451G>A,p.Asp151Asn,151,4,—,Likely pathogenic,2,G>A,adenine base editor,SpCas9-NG,AG,AACAACTCTGCCAAATAGTG,4,1,Asp151Gly,no,no
+c.470T>C,p.Leu157Pro,157,5,—,Pathogenic/Likely pathogenic,2,T>C,cytosine base editor,SpRY(NRN),GAT,TACCCGGACAGCCTGGATCG,5,1,wild-type,yes,yes
+c.502T>G,p.Tyr168Asp,168,5,—,Pathogenic,1,T>G,prime editing only,—,—,—,,,—,—,no
+c.509C>G,p.Pro170Arg,170,5,—,Likely pathogenic,1,C>G,prime editing only,—,—,—,,,—,—,no
+c.521A>G,p.Asp174Gly,174,5,—,Pathogenic,1,A>G,cytosine base editor,SpRY(NYN),GCT,GAGGATGCCCTGCTCGGTGG,8,0,wild-type,yes,yes
+c.545C>T,p.Thr182Ile,182,5,Switch I,Likely pathogenic,0,C>T,adenine base editor,SpCas9,CGG,CAGTGATTTTGACCCTGGTT,6,0,wild-type,yes,no
+c.550G>C,p.Gly184Arg,184,5,Switch I,Likely pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,no
+c.596T>C,p.Leu199Pro,199,6,—,Pathogenic,1,T>C,cytosine base editor,SpRY(NRN),CAG,GGCCGTTTGACGTCGGAGGC,4,0,wild-type,yes,yes
+c.601G>T,p.Asp201Tyr,201,6,Switch II,Likely pathogenic,1,G>T,prime editing only,—,—,—,,,—,—,no
+c.602A>T,p.Asp201Val,201,6,Switch II,Pathogenic,1,A>T,prime editing only,—,—,—,,,—,—,no
+c.607G>A,p.Gly203Arg,203,6,Switch II,Pathogenic,2,G>A,adenine base editor,SpCas9-NG,TG,GACGTCAGAGGCCAGCGATC,7,0,wild-type,yes,no
+c.607G>C,p.Gly203Arg,203,6,Switch II,Pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,yes
+c.608G>A,p.Gly203Glu,203,6,Switch II,Pathogenic,1,G>A,adenine base editor,SpCas9-NG,TG,GACGTCGAAGGCCAGCGATC,8,0,wild-type,yes,no
+c.610G>C,p.Gly204Arg,204,6,Switch II,Pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,no
+c.614A>C,p.Gln205Pro,205,6,Switch II,Likely pathogenic,1,A>C,prime editing only,—,—,—,,,—,—,yes
+c.616C>G,p.Arg206Gly,206,6,Switch II,Likely pathogenic,1,C>G,prime editing only,—,—,—,,,—,—,yes
+c.617G>T,p.Arg206Leu,206,6,Switch II,Pathogenic/Likely pathogenic,2,G>T,prime editing only,—,—,—,,,—,—,no
+c.620C>A,p.Ser207Tyr,207,6,Switch II,Pathogenic,1,C>A,prime editing only,—,—,—,,,—,—,no
+c.620C>T,p.Ser207Phe,207,6,Switch II,Pathogenic/Likely pathogenic,2,C>T,adenine base editor,SpCas9-NG,CG,GCGTTCAAATCGCTGGCCTC,8,1,wild-type,yes,no
+c.625C>G,p.Arg209Gly,209,6,Switch II,Pathogenic,0,C>G,prime editing only,—,—,—,,,—,—,yes
+c.625C>T,p.Arg209Cys,209,6,Switch II,Pathogenic,2,C>T,adenine base editor,SpRY(NYN),TCC,TTGCATTCAGATCGCTGGCC,5,0,wild-type,yes,no
+c.626G>A,p.Arg209His,209,6,Switch II,Pathogenic,2,G>A,adenine base editor,SpCas9-NG,TG,AACACAAGAAGTGGATCCAT,4,2,Lys210Gly,no,no
+c.626G>T,p.Arg209Leu,209,6,Switch II,Pathogenic/Likely pathogenic,2,G>T,prime editing only,—,—,—,,,—,—,no
+c.631A>C,p.Lys211Gln,211,6,Switch II,Pathogenic,1,A>C,prime editing only,—,—,—,,,—,—,no
+c.649G>A,p.Glu217Lys,217,6,Switch II,Pathogenic/Likely pathogenic,2,G>A,adenine base editor,SpRY(NYN),CCA,TTGCTTCAAGGACGTCACGG,8,0,wild-type,yes,no
+c.662C>A,p.Ala221Asp,221,6,—,Likely pathogenic,2,C>A,prime editing only,—,—,—,,,—,—,no
+c.680C>T,p.Ala227Val,227,6,—,Pathogenic/Likely pathogenic,2,C>T,adenine base editor,SpRY(NYN),ATG,TGAGCACGACACAGAAAATG,6,0,wild-type,yes,no
+c.683T>C,p.Leu228Pro,228,6,—,Likely pathogenic,1,T>C,cytosine base editor,SpCas9,AGG,CGCGCCCAGCGGCTATGACC,6,2,Leu228Phe,no,yes
+c.687C>G,p.Ser229Arg,229,6,—,Likely pathogenic,1,C>G,prime editing only,—,—,—,,,—,—,yes
+c.692A>G,p.Tyr231Cys,231,6,—,Pathogenic,2,A>G,cytosine base editor,SpCas9-NG,CG,CTGGTCACAGCCGCTGAGCG,8,1,Asp232Asn,no,no
+c.709G>A,p.Glu237Lys,237,6,Switch III,Pathogenic/Likely pathogenic,2,G>A,adenine base editor,SpCas9,CGG,GCTCCACAAAGACGAAACCA,8,1,His236Arg,no,no
+c.711A>C,p.Glu237Asp,237,6,Switch III,Likely pathogenic,1,A>C,prime editing only,—,—,—,,,—,—,no
+c.713A>G,p.Asp238Gly,238,6,Switch III,Likely pathogenic,1,A>G,cytosine base editor,SpCas9-NG,GG,TTCGCCTTCGTGGAGCACCT,5,1,Asp238Asn,no,yes
+c.725A>C,p.Asn242Thr,242,7,Switch III,Pathogenic,1,A>C,prime editing only,—,—,—,,,—,—,yes
+c.731T>A,p.Met244Lys,244,7,Switch III,Likely pathogenic,1,T>A,prime editing only,—,—,—,,,—,—,no
+c.736G>A,p.Glu246Lys,246,7,—,Pathogenic,2,G>A,adenine base editor,SpCas9-NG,CG,CACAAGTCTCTCATGCTCTT,4,1,Glu246Gly,no,no
+c.736G>C,p.Glu246Gln,246,7,—,Likely pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,yes
+c.737A>G,p.Glu246Gly,246,7,—,Pathogenic,0,A>G,cytosine base editor,SpCas9,CGG,GACCCGTGCATGCGGTTCTG,4,1,Glu246Lys,no,yes
+c.737A>T,p.Glu246Val,246,7,—,Likely pathogenic,1,A>T,prime editing only,—,—,—,,,—,—,no
+c.751T>A,p.Phe251Ile,251,7,—,Likely pathogenic,1,T>A,prime editing only,—,—,—,,,—,—,no
+c.809A>G,p.Asn270Ser,270,7,NKxD,Likely pathogenic,1,A>G,cytosine base editor,SpCas9,TGG,CTTGCTGAGGAAGAGAATGA,5,0,wild-type,yes,no
+c.810C>A,p.Asn270Lys,270,7,NKxD,Pathogenic,1,C>A,prime editing only,—,—,—,,,—,—,no
+c.813G>C,p.Lys271Asn,271,7,NKxD,Likely pathogenic,1,G>C,prime editing only,—,—,—,,,—,—,no
+c.813G>T,p.Lys271Asn,271,7,NKxD,Pathogenic,1,G>T,prime editing only,—,—,—,,,—,—,no
+c.817G>T,p.Asp273Tyr,273,7,NKxD,Likely pathogenic,1,G>T,prime editing only,—,—,—,,,—,—,no
+c.818A>G,p.Asp273Gly,273,7,NKxD,Likely pathogenic,1,A>G,cytosine base editor,SpCas9-NG,GG,AAAGAGACCTTTCTTGTTGA,8,0,wild-type,yes,yes
+c.836T>A,p.Ile279Asn,279,7,—,Pathogenic,0,T>A,prime editing only,—,—,—,,,—,—,no
+c.844T>C,p.Ser282Pro,282,7,—,Likely pathogenic,1,T>C,cytosine base editor,SpRY(NYN),TCT,CAAGAAGCCACCTTTGACCA,8,0,wild-type,yes,yes
+c.851T>C,p.Leu284Ser,284,7,—,Pathogenic,1,T>C,cytosine base editor,SpRY(NYN),CTG,ACCTTCGACCATCTGCTTTC,6,0,wild-type,yes,no
+c.871T>A,p.Tyr291Asn,291,7,—,Pathogenic/Likely pathogenic,2,T>A,prime editing only,—,—,—,,,—,—,no
+c.982G>T,p.Asp328Tyr,328,8,—,Likely pathogenic,1,G>T,prime editing only,—,—,—,,,—,—,no
+c.983A>G,p.Asp328Gly,328,8,—,Likely pathogenic,1,A>G,cytosine base editor,SpCas9-NG,TG,CGTGCCTGTGGCACAAGTCA,5,1,Asp328Asn,no,yes
+c.1054G>A,p.Gly352Ser,352,8,alpha-5,Pathogenic/Likely pathogenic,2,G>A,adenine base editor,SpCas9-NG,TG,TGCAGCTTGTACTGACCTCT,4,0,wild-type,yes,no
