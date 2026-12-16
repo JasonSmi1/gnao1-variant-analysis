@@ -1,7 +1,7 @@
 # GNAO1: can you fix a disease by changing one letter?
 
 **An undergraduate bioinformatics study — BSC 2901 Directed Studies in Biology, Spring 2026**
-Student: Jason Smith · Faculty mentor: Prof. Amee Mehta
+Student: Jason S.
 Research pathway: [CODE — Characterizing Our DNA Exceptions](https://www.hudsonalphacode.org/), HudsonAlpha Institute for Biotechnology
 
 > **Everything here is a computer prediction. Nothing has been tested in a living cell.
