@@ -1,6 +1,6 @@
 # GNAO1: can you fix a disease by changing one letter?
 
-**An undergraduate bioinformatics study — BSC 2901 Directed Studies in Biology, Spring 2026**
+**An undergraduate bioinformatics study**
 Student: Jason S.
 Research pathway: [CODE — Characterizing Our DNA Exceptions](https://www.hudsonalphacode.org/), HudsonAlpha Institute for Biotechnology
 
