@@ -5,7 +5,7 @@
 
 > AI Agent: Claude Opus 5
 
-> This entire project was written by Claude and made mostly for fun because I have too much time. 
+> This entire project was written by Claude and cross-checked by myself, mostly for fun because I have too much time. None will be used or attempted to be published.
 
 > Research pathway: [CODE — Characterizing Our DNA Exceptions](https://www.hudsonalphacode.org/), HudsonAlpha Institute for Biotechnology
 
