@@ -3,8 +3,8 @@
 ## This repository
 
 > Smith, J. (2026). *GNAO1 variant analysis: base-, prime- and RNA-editing routes for pathogenic
-> missense variants.* BSC 2901 Directed Studies in Biology, Spring 2026. Faculty mentor:
-> Prof. Amee Mehta. Research pathway: CODE (Characterizing Our DNA Exceptions), HudsonAlpha
+> missense variants.* BSC 2901 Directed Studies in Biology, Spring 2026.
+> Research pathway: CODE (Characterizing Our DNA Exceptions), HudsonAlpha
 > Institute for Biotechnology.
 
 ## Data sources and their attribution
