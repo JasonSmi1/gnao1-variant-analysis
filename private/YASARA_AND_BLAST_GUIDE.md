@@ -1,6 +1,4 @@
-# Private working guide — YASARA and BLASTP
-
-**For Jason. Not part of the public write-up.**
+# YASARA and BLASTP
 
 This is the hands-on part of the proposal that I could not do from a keyboard, written up so
 you can walk straight into it. It also tells you exactly which of my numbers to check, because
