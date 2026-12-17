@@ -2,7 +2,9 @@
 
 > **An undergraduate bioinformatics study**
 > Student: Jason S.
+
 > AI Agent: Claude Opus 5
+
 > This entire project was written by Claude and made mostly for fun because I have too much time. 
 
 > Research pathway: [CODE — Characterizing Our DNA Exceptions](https://www.hudsonalphacode.org/), HudsonAlpha Institute for Biotechnology
