@@ -281,9 +281,9 @@ RNA-editing approach would have at each of the 12 candidate sites.*
 | Tool | Variants it could reach |
 |---|---|
 | Base editor, cleanly | **24** of 76 |
-| Base editor, with a damaging bystander | 10 — all of which prime editing also reaches without a bystander (all require an NG PAM) |
+| Base editor, with a damaging bystander | 10 — prime editing reaches all ten without a bystander; 8 of the 10 meet all five published design criteria, and all ten require an NG PAM |
 | Prime editor only | the other 42 |
-| ADAR / RNA editing | 12 — all are G>A transitions, so all are also base-editable |
+| ADAR / RNA editing | 12 — all are G>A transitions, so all are also base-editable. Seven are in the clean 24; five (S47N, D151N, R209H, E237K, E246K) are in the messy 10, where ADAR carries 9–17 exonic adenosines in reach rather than one bystander |
 | **Reachable by nothing** | **0** |
 
 Prime editing therefore covers **52 of 76**, not 42. For the ten in the second row there is a

@@ -1,7 +1,7 @@
 # Literature
 
 Every DOI below was resolved against Crossref and checked for retraction notices.
-**30 of 30 resolve; none is retracted.** The NCBI ID converter fails on 16 of the
+**31 of 31 resolve; none is retracted.** The NCBI ID converter fails on 16 of the
 repository's DOIs; a direct `[AID]` PubMed search resolves every one, and an audit must use
 `[AID]` search as its fallback. See `VERIFICATION.md` section K.
 
@@ -109,6 +109,14 @@ Literature records retrieved via PubMed. Papers read as abstracts only are marke
 
 ## Added 28 December 2026
 
+- **Søndergaard et al. 2026** — mother–daughter pair with a partial *GNAO1* deletion, plus a
+  review of 16 individuals with suspected or confirmed haploinsufficiency. The phenotype appears
+  **fully penetrant** across those reviewed, with epilepsy, mild intellectual disability or
+  learning difficulties, and dystonia most common; urinary incontinence and facial dysmorphism
+  proposed as previously unrecognised features. *Abstract read.* **This paper corrected the
+  README and report-outline wording "mild problems late in life" — see CHANGELOG entry 17.**
+  PMID 43040882. https://doi.org/10.1002/ajmg.a.70332
+
 - **Patterson et al. 2026** — pooled screen of ~12,000 barcoded pegRNAs; five PE2 design
   parameters, with edit-to-nick distance identified in the Discussion as the most significant
   determinant in their dataset. *Full-text verified. Caveat: dataset-specific; contradicts
@@ -137,7 +145,7 @@ Human Protein Atlas, ClinicalTrials.gov. Full attribution in `CITATION.md`.
 
 ## A note on reading depth
 
-Of the 30 sources, several were read in full, several were read as abstracts with specific figures
+Of the 31 sources, several were read in full, several were read as abstracts with specific figures
 or values checked, and the remainder were read as abstracts only and are marked above. Where a
 number in this project comes from a paper rather than from computation, it comes from a source
 marked as read beyond the abstract.

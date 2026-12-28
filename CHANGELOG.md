@@ -292,8 +292,9 @@ different standards.
 *28 December 2026.*
 
 **Corrected**
-- `docs/OPEN_QUESTIONS.md` line 19: a conditional G203R knock-in mouse exists (Brunori et al.
-  2026, PMID 41902602). The claim that none existed was false.
+- `docs/OPEN_QUESTIONS.md`, under *"Does correcting the gene after infancy help?"*: the claim
+  "no G203R knock-in mouse exists" was false. A conditional knock-in exists (Brunori et al. 2026,
+  PMID 41902602).
 - `README.md` routes table: base editing cleanly solves **24** of 76, not 34. Ten are reachable
   but carry a damaging bystander. Prime editing covers 52 of 76, not 42.
 - `README.md` / `docs/report_outline.md` haploinsufficiency wording: "mild problems late in life"
@@ -310,6 +311,17 @@ different standards.
   in that paper.** The two are characterised on different axes.
 - An audit reported 8 of 59 citations as non-PubMed. All 59 are indexed; the NCBI ID converter
   fails on 16, and `[AID]` search finds them all.
+
+**Lesson: a line number is not a citation.** This entry first cited `docs/OPEN_QUESTIONS.md`
+"line 19". The very correction it describes deleted the sentence on that line and put twelve
+lines in its place, so the reference outlived its target by minutes — and worse, line 19 now
+holds the *replacement* text, so the citation still appears to resolve. It fails silently by
+landing on whatever moved into its place. An external review of this repository made the same
+mistake at larger scale: its findings were sound, but every line reference in it was wrong by
+100 to 200 lines, because it had been written against a copy that was not the file in the
+repository. A line number looks like precision and is the first thing an edit destroys. Cite the
+heading and quote the text — both survive editing, and both fail loudly when they stop
+matching.
 
 **Added**
 - `docs/ROUTE_TRADEOFFS.md` — the three-route comparison, cohort severity data for three of the

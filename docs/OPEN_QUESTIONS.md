@@ -15,9 +15,10 @@ worse, and the field has not resolved this per variant.
 
 **Does correcting the gene after infancy help?**
 The disease presents in the first months of life. By diagnosis, much of the affected
-neurodevelopment has happened. Mouse rescues at R209H and C215Y are encouraging, but they are mice. A conditional G203R
-knock-in now exists ([Brunori et al. 2026, *Movement Disorders*](https://doi.org/10.1002/mds.70276),
-PMID 41902602), and its results are circuit-dependent in a way that complicates any single-target
+neurodevelopment has happened. Mouse rescues at R209H and C215Y are encouraging, but they are
+mice. A conditional G203R knock-in now exists
+([Brunori et al. 2026, *Movement Disorders*](https://doi.org/10.1002/mds.70276), PMID 41902602),
+and its results are circuit-dependent in a way that complicates any single-target
 framing: pan-neuronal expression is embryonically lethal; forebrain induction raises seizure
 susceptibility with under 20% surviving past 12 weeks; striatal induction gives motor deficits
 that caffeine improves — while the same dose worsens the forebrain animals. The model shows no
