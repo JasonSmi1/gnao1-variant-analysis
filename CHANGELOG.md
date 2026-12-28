@@ -401,3 +401,46 @@ is now the cheapest open item in the repository.
 
 **Added:** `docs/POSITION_203_NUCLEOTIDE.md`, `src/position_203_nucleotide.py`,
 `structures/1GIA.cif`.
+
+---
+
+## 19. The steric explanation is real, relocated, and not unique to 203
+
+*28 December 2026. Follows directly from entry 18.*
+
+Entry 18 left one question: a Cβ at 203 clears the nucleotide by 4.36 Å, and an arginine
+reaches 6–7 Å beyond Cβ, so does it clash? All 124,416 arginine rotamers on a 30° χ grid were
+built on the Gαo-Gly203 equivalent in 1GIA and scored against the protein and the nucleotide.
+
+**None fits.** The least-clashing overlaps by 0.85 Å, where no real arginine in that structure
+intrudes on the same limits by more than 0.09 Å.
+
+**But the collision is not with the nucleotide.** It is Cβ against **Thr181 O**, a backbone
+carbonyl, at 2.25 Å — switch I packing against switch II. The virtual Cβ is 4.34 Å from the
+nearest nucleotide atom. And because Cβ's position does not depend on χ, the exclusion covers
+**any** residue other than glycine, not arginine specifically.
+
+**And 203 is not exceptional.** Ranked by virtual-Cβ overlap, Gly203 is **fourth of fifteen**
+glycines in the chain, and nine of the fifteen cannot take a Cβ. Gly135, Gly96 and Gly45 are
+more constrained.
+
+**What this corrects.** Three readings have now been wrong in sequence: that the site around
+Gly203 is unusually roomy (measured in the wrong structure — entry 18); that the γ-phosphate is
+what fills it (the backbone does contact the phosphate, but a Cβ does not); and, implicitly,
+that crowding is what makes 203 a hotspot (it excludes side chains at eight other glycines
+too). CpG recurrence, conservation and effector coupling remain the better explanations for why
+this residue and not another.
+
+**Also answered:** `OPEN_QUESTIONS.md` question 4. Gly203 and Gly204 overlap by exactly 0.85 Å
+each, against different partners. By this measure they fail identically.
+
+**Not answered, and now known to be unanswerable this way:** the charge hypothesis. With no
+sterically allowed rotamer there is no guanidinium position from which to measure a distance to
+Lys46. It needs a relaxed backbone.
+
+**How it was caught.** By calibrating the clash rule against real arginines in the same
+structure before trusting a count of zero, and by ranking the target against every other
+glycine instead of reporting it alone.
+
+**Added:** `docs/ROTAMER_SCAN_203.md`, `src/rotamer_scan_203.py`.
+Corrected in passing: `README.md` said 25 DOIs resolve; the bibliography is at 32.

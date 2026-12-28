@@ -62,10 +62,15 @@ The "second roomiest glycine" measurement — 14 atoms within 6 Å against a med
 of 21 — was taken in an empty, half-absent site. In the bound state the space is
 occupied. So that measurement does not support the conclusion it was offered for.
 
-This does **not** restore the steric explanation. "An Arg likely reaches the
-γ-phosphate" is not "an Arg clashes with it." Settling that is rotamer sampling
-against the nucleotide: minutes of CPU, no MD, no GPU. It is now the cheapest
-open item in this repository — `OPEN_QUESTIONS.md` Part 2 question 2.
+This does **not** restore the steric explanation as originally stated. "An Arg
+likely reaches the γ-phosphate" is not "an Arg clashes with it."
+
+**Followed up the same day** in [`ROTAMER_SCAN_203.md`](ROTAMER_SCAN_203.md), which
+changes the reading again: no arginine rotamer fits at all, but what it collides
+with is **Thr181's backbone carbonyl, not the nucleotide**. A virtual Cβ sits
+4.34 Å from the nearest nucleotide atom and clashes with nothing there. So the
+3.59 Å backbone contact recorded above is real and the pocket is genuinely
+occupied — but it is not what excludes a side chain at this position.
 
 ## Caveats
 

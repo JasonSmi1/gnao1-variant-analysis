@@ -85,10 +85,17 @@ guanidinium group reaches Lys46 (3.69 Å from the start point) or swings into op
 If the two positive groups end up within ~4 Å, that is electrostatic repulsion in the active
 site. **The direct test of the replacement hypothesis.**
 
-**Promoted to first, 28 December 2026.** Question 1 narrowed this to a single decidable point:
-a Cβ at 203 clears the nucleotide by 4.36 Å, and an arginine extends roughly 6–7 Å beyond Cβ —
-far enough to reach the γ-phosphate, which is not the same as showing that it does. Rotamer
-sampling against the nucleotide settles it, costs minutes, and needs no MD and no GPU.
+**Answered, 28 December 2026 — and the answer is "nowhere".** All 124,416 arginine rotamers on
+a 30° χ grid clash in the active conformation; the least-clashing overlaps by 0.85 Å against
+**Thr181 O**, a protein backbone carbonyl, where no real arginine in the structure intrudes by
+more than 0.09 Å. **Cβ clashes in 100% of rotamers**, and Cβ does not move with χ — so the
+exclusion applies to any residue other than glycine, not to arginine in particular, and it is
+the switch I / switch II packing that does the excluding, not the nucleotide (virtual Cβ is
+4.34 Å from the nearest nucleotide atom).
+
+The charge hypothesis above **cannot be tested this way**: with no sterically allowed
+conformation there is no distance to Lys46 to measure. It needs a method that lets the backbone
+relax. Full numbers in [`ROTAMER_SCAN_203.md`](ROTAMER_SCAN_203.md).
 
 ### 3. Does switch II move differently in the mutant?
 
@@ -100,6 +107,11 @@ its motion between wild-type and mutant over a short simulation is exactly what 
 `DVGG` has **two** glycines. Both carry pathogenic variants. Gly204 sits in a *more* crowded
 spot (20 atoms within 6 Å, against 14). Nobody in this project asked whether they fail by the
 same mechanism.
+
+**Answered, 28 December 2026 — by this measure, identically.** A virtual Cβ at either position
+overlaps its surroundings by exactly 0.85 Å: Gly203 against Thr181 O, Gly204 against Gly40 O.
+Different partners, same severity. Both are among the nine of fifteen glycines in the chain
+that cannot take a Cβ at all. See [`ROTAMER_SCAN_203.md`](ROTAMER_SCAN_203.md).
 
 ### 5. Does the Arg209–Glu246 salt bridge close when the nucleotide binds?
 

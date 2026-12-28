@@ -494,7 +494,7 @@ The last two checks need the human genome file (835 MB), which is too large to s
 
 Full citations with checked links are in [`docs/literature.md`](docs/literature.md). Every DOI
 cited anywhere in this repository was resolved against Crossref and checked for retraction
-notices; all 25 resolve and none is retracted.
+notices; all 32 resolve and none is retracted.
 
 Data from Ensembl, UniProt, gnomAD, ClinVar, ClinGen, the RCSB Protein Data Bank, AlphaFold DB,
 the UCSC Genome Browser, Ensembl Compara, the Human Protein Atlas, ClinicalTrials.gov, PubMed and

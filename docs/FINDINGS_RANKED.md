@@ -107,11 +107,12 @@ discovery. The surprising things are above it.
 
 In the order a next student should take them.
 
-**1. Sample an arginine rotamer at 203 against the nucleotide.** Modelling the site with the
-nucleotide present is done (`POSITION_203_NUCLEOTIDE.md`): the backbone there is in van der
-Waals contact with the γ-phosphate, a modelled Cβ does not clash, and an Arg likely reaches it.
-Whether it *does* clash is a rotamer question — minutes of CPU, no MD, no GPU. It is the
-cheapest open item in the repository and it directly tests the failed steric hypothesis. See
+**1. Let the backbone relax at 203.** The rigid-backbone work is done
+(`POSITION_203_NUCLEOTIDE.md`, `ROTAMER_SCAN_203.md`): no arginine rotamer fits, Cβ collides
+with Thr181's backbone carbonyl in 100% of conformations, and the nucleotide is not what
+excludes it. What that cannot say is how the protein accommodates the substitution in reality,
+or whether the charge hypothesis holds — both need a relaxed backbone, which means
+minimisation or MD. This is the first thing that genuinely requires a GPU. See
 `private/YASARA_AND_BLAST_GUIDE.md`.
 
 **2. Measure ADAR2 in the specific neurons that matter.** Tissue-level data says it's present
