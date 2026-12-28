@@ -32,7 +32,13 @@ just observing it. That is a mechanism, not a correlation, and it generalises to
 
 ### 3. Three things I claimed were wrong, and the data said so
 
-The mechanism for why glycine matters at 203 failed two independent tests. The RNA-editing
+The mechanism for why glycine matters at 203 failed two independent tests — then one of those
+tests turned out to have been run against the wrong structure (28 December 2026; see
+`POSITION_203_NUCLEOTIDE.md`). The crowding measurement came from a receptor-opened,
+nucleotide-free complex missing its whole helical domain. In a nucleotide-bound Gα the backbone
+at this position is in van der Waals contact with the γ-phosphate. The steric explanation is
+not restored — whether an arginine clashes is still untested — but the evidence against it was
+weaker than reported. The RNA-editing
 proposal turned out to serve fewer patients than base editing. "No therapy has reached patients"
 was false by three months.
 
@@ -101,8 +107,11 @@ discovery. The surprising things are above it.
 
 In the order a next student should take them.
 
-**1. Model the site with the nucleotide present.** The one structural question that is both open
-and answerable with the tools at hand. Directly tests the failed steric hypothesis. See
+**1. Sample an arginine rotamer at 203 against the nucleotide.** Modelling the site with the
+nucleotide present is done (`POSITION_203_NUCLEOTIDE.md`): the backbone there is in van der
+Waals contact with the γ-phosphate, a modelled Cβ does not clash, and an Arg likely reaches it.
+Whether it *does* clash is a rotamer question — minutes of CPU, no MD, no GPU. It is the
+cheapest open item in the repository and it directly tests the failed steric hypothesis. See
 `private/YASARA_AND_BLAST_GUIDE.md`.
 
 **2. Measure ADAR2 in the specific neurons that matter.** Tissue-level data says it's present

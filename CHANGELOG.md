@@ -62,6 +62,12 @@ labelled a **hypothesis**, not a finding.
 this motif exists to sense is absent from the structure, so the crowding measurement may
 understate the real situation.
 
+**Strengthened 28 December 2026 — the caveat was too weak.** 6K41 is a receptor-opened,
+nucleotide-free complex whose entire helical domain (60–180, 121 residues) is unmodelled. The
+pocket is not merely missing its ligand; one wall of it is missing too. Measured instead inside
+a nucleotide-bound Gα, the backbone at this position is in van der Waals contact with the
+γ-phosphate (3.59 Å). See entry 18 and `docs/POSITION_203_NUCLEOTIDE.md`.
+
 **How it was caught:** by testing a mechanism that had been asserted rather than measured, and
 by comparing Gly203 against every other glycine in the same protein instead of against
 intuition.
@@ -355,3 +361,43 @@ matching.
 - Audit note: the NCBI ID converter fails on 16 of the repository's 59 DOIs, all 16 of which
   a direct [AID] PubMed search resolves. Any future citation audit must use [AID] search as
   the fallback; the converter alone produced the spurious "8 non-PubMed citations" finding.
+
+---
+
+## 18. The structural evidence for Gly203 was measured in the wrong structure
+
+*28 December 2026.*
+
+**Wrong.** Every structural measurement in this project came from `6K41`, described
+throughout as "nucleotide-free". That understated it. `6K41` is a receptor–Go complex in the
+receptor-opened state: chain A carries no het group **and its entire helical domain —
+121 residues, 60–180 — is unmodelled**, along with 55–59, 236–240 and 280–283. The nucleotide
+pocket is not merely missing its ligand; one wall of it is missing too.
+
+So the headline crowding result — Gly203 has 14 atoms within 6 Å against a median of 21, the
+"second roomiest glycine in the protein" — was measured in an empty, half-absent site.
+
+**What replaced it.** Measured inside `1GIA` (Gαi1 + GTPγS, Coleman et al. 1994, PMID 8073283)
+with no superposition: in the nucleotide-bound state, the backbone at this position is in van
+der Waals contact with the γ-phosphate; a modelled Cβ does not clash, but an Arg likely reaches
+it. Gly202, the Gαo Gly203 equivalent, sits 3.59 Å from O3G, a γ-phosphate oxygen.
+
+**A second error, in the proposed fix.** `OPEN_QUESTIONS.md` had said to superpose a
+nucleotide-bound relative onto 6K41, on the grounds that "Gαi1 is identical to Gαo across
+`FDVGGQRSERKK` (residues 200–211), so superposition over the motif is sound." Both halves were
+wrong. The motif is at 199–210 in Gαi1, and the Gαo→Gαi1 offset is not a uniform −1 — it is 0
+for 1–118, −1 for 120–312, 0 for 313–354, so S47 maps 1:1 while G203 maps to G202. More
+importantly the superposition is unusable against 6K41 at any quality: fitted at 2.58 Å RMSD
+over 173 Cα pairs, or 1.95 Å over 141 excluding the switch regions, 6K41's Gln205 lands
+13.4–14.6 Å from the γ-phosphate against 6.05 Å measured inside Gαi1 itself. A tighter fit
+would only make a meaningless number more precise, so none was attempted.
+
+**How it was caught.** By running the superposition the repository had itself proposed, and
+checking a control distance that should have been short and was not.
+
+**What it does not do.** It does not restore the steric explanation. "An Arg likely reaches the
+γ-phosphate" is not "an Arg clashes with it." Rotamer sampling settles that, costs minutes, and
+is now the cheapest open item in the repository.
+
+**Added:** `docs/POSITION_203_NUCLEOTIDE.md`, `src/position_203_nucleotide.py`,
+`structures/1GIA.cif`.

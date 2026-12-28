@@ -35,8 +35,20 @@ non-protein component in the entire file is `CZX`, a ligand bound to the recepto
 chain. The GTP that this motif exists to sense **is not there.**
 
 So my crowding measurement was taken in an empty active site. It may badly understate the real
-situation. **Modelling it with the nucleotide present is a genuine open question, and you are
-the one positioned to answer it.**
+situation.
+
+**Update, 28 December 2026 — read this before you start.** It is worse than nucleotide-free:
+6K41's entire helical domain (60–180) is unmodelled, so one wall of the pocket is absent, and
+the complex is in the receptor-opened state. **Do not superpose a nucleotide-bound relative onto
+6K41 and measure from that** — it was tried, and 6K41's Gln205 lands 13.4–14.6 Å from the
+γ-phosphate against 6.05 Å measured inside Gαi1 itself. A better fit does not help.
+
+Two things to carry into YASARA instead. First, the Gαo→Gαi1 mapping is **not** a uniform −1:
+it is 0 for 1–118, −1 for 120–312, 0 for 313–354, so Gly203 → Gly202 but Ser47 → Ser47. Second,
+the open question is no longer "does the nucleotide fill the space" — it does; the backbone
+there is 3.59 Å from a γ-phosphate oxygen. **The question left for you is where an arginine
+rotamer at 203 actually points, and whether it clashes.** That is the cheapest open item in the
+project, and you are the one positioned to answer it.
 
 ---
 

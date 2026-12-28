@@ -1,7 +1,7 @@
 # Literature
 
 Every DOI below was resolved against Crossref and checked for retraction notices.
-**31 of 31 resolve; none is retracted.** The NCBI ID converter fails on 16 of the
+**32 of 32 resolve; none is retracted.** The NCBI ID converter fails on 16 of the
 repository's DOIs; a direct `[AID]` PubMed search resolves every one, and an audit must use
 `[AID]` search as its fallback. See `VERIFICATION.md` section K.
 
@@ -32,8 +32,17 @@ Literature records retrieved via PubMed. Papers read as abstracts only are marke
 ## Structure
 
 - **Yuan et al. 2020** — cryo-EM structure of the α2B-adrenoceptor–Go complex, **PDB 6K41**,
-  2.9 Å. The source of every structural measurement in this project.
+  2.9 Å. The source of every structural measurement in this project **taken before 28 December
+  2026**. Note that it is a receptor-opened, nucleotide-free complex whose helical domain
+  (60–180) is unmodelled — see `POSITION_203_NUCLEOTIDE.md`.
   https://doi.org/10.1038/s41589-020-0492-2
+
+- **Coleman et al. 1994** — X-ray structures of Gαi1 in its GTPγS and GDP·AlF4⁻ states, **PDB
+  1GIA**. Source of the nucleotide-bound geometry used for the position-203 measurement. The
+  paper establishes that Gln204 orients the hydrolytic water in the transition state rather
+  than contacting the γ-phosphate in the ground state, which is why its ground-state distance
+  is 6.05 Å. *Abstract read; structure parsed directly.*
+  PMID 8073283. https://doi.org/10.1126/science.8073283
 
 ## Disease models
 
@@ -145,7 +154,7 @@ Human Protein Atlas, ClinicalTrials.gov. Full attribution in `CITATION.md`.
 
 ## A note on reading depth
 
-Of the 31 sources, several were read in full, several were read as abstracts with specific figures
+Of the 32 sources, several were read in full, several were read as abstracts with specific figures
 or values checked, and the remainder were read as abstracts only and are marked above. Where a
 number in this project comes from a paper rather than from computation, it comes from a source
 marked as read beyond the abstract.

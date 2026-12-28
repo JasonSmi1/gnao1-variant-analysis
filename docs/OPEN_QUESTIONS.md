@@ -48,15 +48,35 @@ Ranked by value. Full working instructions in `private/YASARA_AND_BLAST_GUIDE.md
 **The finding this comes from:** Gly203 has 14 atoms within 6 Å against a median of 21 — it is
 the second *roomiest* glycine in the protein, which contradicts the textbook steric explanation.
 
-**The catch:** PDB 6K41 contains no nucleotide. The GTP this motif exists to sense is absent.
+**The catch, and it is worse than "no nucleotide":** 6K41 is a receptor–Go complex in the
+receptor-opened, nucleotide-free state. Chain A carries no het group **and all 121 residues of
+the helical domain (60–180) are unmodelled**, along with 55–59, 236–240 and 280–283 — 137
+missing residues. The pocket is not merely empty; one wall of it is absent.
 
-**How to answer it:** superpose a nucleotide-bound relative onto 6K41 chain A and measure where
-the phosphates fall relative to position 203. Gαi1 is identical to Gαo across `FDVGGQRSERKK`
-(residues 200–211), so superposition over the motif is sound.
+**Answered, 28 December 2026 — but not by the method stated here.** This section previously
+said: *"superpose a nucleotide-bound relative onto 6K41 chain A … Gαi1 is identical to Gαo
+across `FDVGGQRSERKK` (residues 200–211), so superposition over the motif is sound."* Both
+halves are wrong.
 
-**What either answer means:** if the nucleotide fills the pocket, the steric explanation is
-rescued and my measurement was an artifact of an empty site. If it doesn't, the charge
-hypothesis strengthens. **Both outcomes are publishable in a student report.**
+- The motif sits at **199–210 in Gαi1**, not 200–211. Gαo→Gαi1 is **not** a uniform −1: the
+  offset is 0 for 1–118, −1 for 120–312, 0 for 313–354. It covers G203, Q205, R209, E237 and
+  E246 — but **not S47**, which maps 1:1.
+- The superposition is not sound against 6K41 in any case. Fitted on all 173 aligned Cα pairs
+  (2.58 Å RMSD) or on 141 excluding the switch regions (1.95 Å), 6K41's Gln205 lands 13.4–14.6 Å
+  from the γ-phosphate against 6.05 Å measured inside Gαi1 itself. The receptor-bound switch II
+  is not the active conformation, so the result describes neither state. **A tighter fit would
+  only make the meaningless number more precise.**
+
+**The answer, measured inside 1GIA alone with no superposition:** in the nucleotide-bound state,
+the backbone at this position is in van der Waals contact with the γ-phosphate; a modelled Cβ
+does not clash, but an Arg likely reaches it. Gly202 (= Gαo Gly203) sits 3.59 Å from the nearest
+GTPγS atom, O3G, a γ-phosphate oxygen. Full method, numbers and caveats in
+[`POSITION_203_NUCLEOTIDE.md`](POSITION_203_NUCLEOTIDE.md).
+
+**What it means:** the space is not empty in the bound state, so the "second roomiest glycine"
+measurement was an artifact of an empty, half-absent site. The steric explanation is not
+rescued outright either — whether an arginine actually clashes is question 2 below, which is
+now the cheapest open item in this repository.
 
 ### 2. Where does an arginine side chain at 203 actually point?
 
@@ -64,6 +84,11 @@ I could only place a virtual starting point. A real rotamer, minimised, shows wh
 guanidinium group reaches Lys46 (3.69 Å from the start point) or swings into open solvent.
 If the two positive groups end up within ~4 Å, that is electrostatic repulsion in the active
 site. **The direct test of the replacement hypothesis.**
+
+**Promoted to first, 28 December 2026.** Question 1 narrowed this to a single decidable point:
+a Cβ at 203 clears the nucleotide by 4.36 Å, and an arginine extends roughly 6–7 Å beyond Cβ —
+far enough to reach the γ-phosphate, which is not the same as showing that it does. Rotamer
+sampling against the nucleotide settles it, costs minutes, and needs no MD and no GPU.
 
 ### 3. Does switch II move differently in the mutant?
 
@@ -80,6 +105,10 @@ same mechanism.
 
 In 6K41 they are 8.3 Å apart — too far to be bonded, in a nucleotide-free structure. Both are
 mutation hotspots. Does the bridge form in the bound state?
+
+**Caveat added 28 December 2026.** Arg209 lies inside switch II (201–219), so that 8.3 Å was
+measured in the same receptor-opened conformation that invalidated question 1's superposition.
+Treat it as a number from a non-active state, not as the resting geometry of the salt bridge.
 
 ---
 
