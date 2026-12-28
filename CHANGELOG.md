@@ -284,3 +284,62 @@ flagged in both places as a mechanistic prediction rather than a measured result
 **Lesson:** the citation was accurate from the abstract. It was also costing the project its best
 available argument, which was two paragraphs into the full text. "Accurate" and "sufficient" are
 different standards.
+
+---
+
+## 17. Route assignment, the haploinsufficiency phenotype, and four claims caught before publication
+
+*28 December 2026.*
+
+**Corrected**
+- `docs/OPEN_QUESTIONS.md` line 19: a conditional G203R knock-in mouse exists (Brunori et al.
+  2026, PMID 41902602). The claim that none existed was false.
+- `README.md` routes table: base editing cleanly solves **24** of 76, not 34. Ten are reachable
+  but carry a damaging bystander. Prime editing covers 52 of 76, not 42.
+- `README.md` / `docs/report_outline.md` haploinsufficiency wording: "mild problems late in life"
+  is contradicted by PMID 43040882 (fully penetrant, childhood onset). The asymmetry argument
+  stands; "mild" and "late" do not.
+
+**Corrected in this analysis, before it reached the repository**
+- A first set of pegRNA designs for the ten messy transitions met **0 of 4** published design
+  criteria; the designer had optimised for PAM purity over edit-to-nick geometry. Re-optimised:
+  **8 of 10** on all five. The claim "10 of 10 compliant" appeared in an interim draft and is wrong.
+- E246G was described as having weak evidence on the basis of a 0-star ClinVar rating. It has
+  functional evidence (Momplaisir et al. 2025); the rating reflects unapplied assertion criteria.
+- An interim draft asserted E246K and E246G both disrupt Rap1GAP1a binding. **E246K was not tested
+  in that paper.** The two are characterised on different axes.
+- An audit reported 8 of 59 citations as non-PubMed. All 59 are indexed; the NCBI ID converter
+  fails on 16, and `[AID]` search finds them all.
+
+**Added**
+- `docs/ROUTE_TRADEOFFS.md` — the three-route comparison, cohort severity data for three of the
+  ten, and the conditional conclusion.
+- CHD3 retraction note in `docs/EDITING_LANDSCAPE.md`: bystander-frequency figures at the target
+  and a candidate off-target site were confirmed erroneous; *Nature* retracted the study on
+  15 December 2026.
+- Patterson et al. 2026 ranking claim marked full-text verified, with the Kim et al. caveat.
+
+**Also corrected**
+
+- CORRECTED README.md:59 and docs/report_outline.md:23. "Losing a copy is mild" /
+  "mild problems late in life" contradicted by Søndergaard et al., Am J Med Genet A,
+  16 Nov 2026 (PMID 43040882, doi:10.1002/ajmg.a.70332): across 16 reviewed individuals
+  the haploinsufficiency phenotype appears fully penetrant, with childhood-onset
+  epilepsy, mild intellectual disability and dystonia. The dominant-negative asymmetry
+  survives as a difference of degree; the programming analogy was narrowed to match.
+  ClinGen's little-evidence haploinsufficiency rating is retained as reported, with a
+  note that it predates this paper.
+- CORRECTED docs/EXPLAINER.md:113. Carried the same uncorrected "34 of 76" figure as the
+  README routes table; found by a pre-commit grep for stale phrases, not by review.
+- ADDED to docs/ROUTE_TRADEOFFS.md: five of the ten messy transitions (S47N, D151N, R209H,
+  E237K, E246K) are also ADAR-addressable, but each has 9-17 exonic adenosines in reach,
+  9-12 of them at protein-changing positions, nearest 1-2 nt away. RNA editing is a third
+  route for half the ten, not a clean one. Candidate-site counts are not edit-rate
+  predictions and are stated as such. R209H's target is base-paired in the mature mRNA
+  (p_unpaired 0.068) and accessible only in pre-mRNA.
+- data/tables/gnao1_pegrna_messy_transitions.csv: added column old_pbs_len, recomputed
+  deterministically from the first-pass designer, so the "first-pass PBS >= 12 nt was 4 of
+  10" claim is auditable from the shipped file rather than asserted in prose. Confirmed 4.
+- Audit note: the NCBI ID converter fails on 16 of the repository's 59 DOIs, all 16 of which
+  a direct [AID] PubMed search resolves. Any future citation audit must use [AID] search as
+  the fallback; the converter alone produced the spurious "8 non-PubMed citations" finding.

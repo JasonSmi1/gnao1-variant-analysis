@@ -1,0 +1,11 @@
+hgvs_c,hgvs_p,aa,codon,sub,pam_class,pam,strand,nick_to_edit_nt,spacer_patient_allele,pbs_len,rtt_len,pegRNA_3prime_extension,edit_in_spacer,edit_in_pam,design_criteria_met_of_4,old_pbs_len,old_nick,old_rtt,old_score,verified_restores_reference,design_rules_source
+c.140G>A,p.Ser47Asn,S47N,47,G>A,NG,TG,-,6,CTTCATCTGCTTCACAATGG,12,19,GAATCAGGAAAAAGCACCATTGTGAAGCAGA,False,False,3,13,9,22,3,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.451G>A,p.Asp151Asn,D151N,151,G>A,NG,TG,-,1,TCACTATTTGGCAGAGTTGT,12,14,GTATCAGCTCAACGACTCTGCCAAAT,True,False,4,13,13,26,3,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.626G>A,p.Arg209His,R209H,209,G>A,NG,AG,+,1,AGGCCAGCGATCTGAACACA,12,14,GATCCACTTCTTGCGTTCAGATCGCT,True,False,4,11,19,32,1,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.683T>C,p.Leu228Pro,L228P,228,T>C,NG,AG,+,2,TCATTTTCTGTGTCGCGCCC,12,15,GTCATAGCCGCTGAGCGCGACACAGAA,True,False,4,11,5,18,3,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.692A>G,p.Tyr231Cys,Y231C,231,A>G,NG,TG,+,3,TGTGTCGCGCTCAGCGGCTG,12,16,GAGCACCTGGTCATAGCCGCTGAGCGCG,True,False,4,11,9,22,2,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.709G>A,p.Glu237Lys,E237K,237,G>A,NG,AG,+,2,TATGACCAGGTGCTCCACAA,12,15,GTGGTTTCGTCTTCGTGGAGCACCTGG,True,False,4,13,2,15,3,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.713A>G,p.Asp238Gly,D238G,238,A>G,NG,CG,+,3,GACCAGGTGCTCCACGAAGG,12,16,CACCGTGGTTTCGTCTTCGTGGAGCACC,True,False,3,11,6,19,1,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.736G>A,p.Glu246Lys,E246K,246,G>A,NG,TG,-,2,CGAAGAGCATGAGAGACTTG,12,15,GAACCGCATGCACGAGTCTCTCATGCT,True,False,4,11,25,38,2,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.737A>G,p.Glu246Gly,E246G,246,A>G,NG,TG,-,1,CGAAGAGCATGAGAGACCCG,12,14,AACCGCATGCACGAGTCTCTCATGCT,True,False,4,11,5,18,3,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)
+c.983A>G,p.Asp328Gly,D328G,328,A>G,NG,CG,+,1,CATGACTTGTGCCACAGGCA,12,14,GATGTTATTCGTGTCTGTGGCACAAG,True,False,4,13,6,19,3,True,Patterson et al. 2026 Ophthalmic Genet (PMID 41208252)

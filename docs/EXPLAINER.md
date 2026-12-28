@@ -110,12 +110,16 @@ crowded of twelve. You cannot argue with your own control.
 
 Three different tools, three different reaches:
 
-- **Base editing** — 34 of 76. Simple, but limited to one class of change.
-- **Prime editing** — the other 42. More complex machinery, far more flexible. I designed a
+- **Base editing** — 34 of 76 are chemically in range, but only **24** come out with no other
+  change to the protein. The other 10 carry a bystander edit.
+- **Prime editing** — all 42 that base editing can't touch, **and** the 10 messy ones, so 52
+  of 76. More complex machinery, far more flexible, and no bystanders by design. I designed a
   guide for every one and verified each by simulating the edit.
 - **RNA editing** — 12. Doesn't touch DNA at all; recruits an enzyme you already have to fix
   the working copy instead of the master copy. Reversible, which is a safety feature. But its
-  12 are a subset of base editing's 34, so it reaches nobody new.
+  12 are a subset of base editing's 34, so it reaches nobody new — 7 of the 12 sit in the
+  clean 24 and 5 in the messy 10, and at those 5 its own candidate-bystander burden is larger,
+  not smaller. See `ROUTE_TRADEOFFS.md`.
 
 ## 8. What "verified" means here, and what it doesn't
 

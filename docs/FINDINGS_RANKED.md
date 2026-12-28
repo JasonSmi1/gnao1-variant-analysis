@@ -43,6 +43,16 @@ the only part of the project that cannot be obtained by running more code.
 
 ---
 
+### 3b. Base editing is clean for 24, not 34
+
+**Base editing cleanly solves 24 variants, not 34.** Ten of the 34 carry a damaging bystander in
+the editing window; for c.736G>A the product E246G is itself pathogenic with published functional
+evidence (loss of Rap1GAP1a binding). pegRNAs now exist for all ten and are verified in
+simulation. **Eight of the ten comply on all five published design parameters**; S47N fails the
+geometry criterion (nick 6 nt, no closer PAM) and D238G fails the initial-templating-cytosine
+criterion. All ten require an NG PAM. The trade-off relocates from bystander risk to nuclease
+promiscuity; it does not resolve. See `docs/ROUTE_TRADEOFFS.md`.
+
 ## Tier 2 — strong supporting results
 
 ### 4. Evolution has never permitted a change at position 203

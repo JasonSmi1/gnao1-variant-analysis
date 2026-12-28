@@ -20,7 +20,10 @@ Ranked findings are in `docs/FINDINGS_RANKED.md`. Use Tier 1 and Tier 2 only.
   the brain. Dominant variants cause developmental and epileptic encephalopathy 17.
 - The asymmetry that makes treatment thinkable: ClinGen rates haploinsufficiency as having
   **little evidence**, while gnomAD shows strong missense depletion (Z = 6.10, 166 observed vs
-  478.7 expected). Losing a copy is mild; carrying a broken copy is severe.
+  478.7 expected). Losing a copy causes childhood-onset epilepsy, mild intellectual disability and dystonia,
+  apparently fully penetrant (Søndergaard et al. 2026, PMID 43040882); carrying a broken copy
+  causes developmental and epileptic encephalopathy. The asymmetry is real but is one of degree.
+  ClinGen's rating predates Søndergaard et al. 2026 and may be revisited.
 - End with the question: *which single pathogenic variant, if any, could be corrected cleanly,
   and why that one?*
 

@@ -133,6 +133,23 @@ rhetorically. A child died.
 
 ---
 
+**Update, December 2026.** The preclinical mouse study underpinning this trial — "In vivo base
+editing of Chd3 rescues behavioural abnormalities in mice" — was retracted by *Nature* on
+15 December 2026. The grounds included data inconsistencies, unresolved ethical-approval
+concerns, and confirmed errors in the reported frequencies for **bystander editing at the CHD3
+target site and for editing at a candidate off-target site**; the editors state they lost
+confidence in the reliability of the study.
+
+That is this project's own subject matter. The single clinical attempt at CNS base editing rested
+on evidence about precisely the quantity the base-editing route here depends on, and that
+evidence has been retracted, not merely questioned. It does not show that base editing is unsafe
+or that bystander editing is frequent, and it is one study rather than the field. It means the
+empirical basis for judging bystander risk in CNS base editing is weaker than it appeared, and
+that the "dirty but short" route cannot be defended by appeal to the field's general clinical
+experience.
+
+---
+
 ## For comparison: non-editing CNS therapies
 
 Two intrathecal programmes relevant to GNAO1 that do **not** use gene editing:

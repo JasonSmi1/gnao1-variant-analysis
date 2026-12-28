@@ -1,7 +1,9 @@
 # Literature
 
 Every DOI below was resolved against Crossref and checked for retraction notices.
-**25 of 25 resolve; none is retracted.** See `VERIFICATION.md` section K.
+**30 of 30 resolve; none is retracted.** The NCBI ID converter fails on 16 of the
+repository's DOIs; a direct `[AID]` PubMed search resolves every one, and an audit must use
+`[AID]` search as its fallback. See `VERIFICATION.md` section K.
 
 Literature records retrieved via PubMed. Papers read as abstracts only are marked.
 
@@ -105,6 +107,28 @@ Literature records retrieved via PubMed. Papers read as abstracts only are marke
   https://doi.org/10.1016/j.eclinm.2026.104092
 - **NCT06967727**, **NCT04950946** — natural-history registries.
 
+## Added 28 December 2026
+
+- **Patterson et al. 2026** — pooled screen of ~12,000 barcoded pegRNAs; five PE2 design
+  parameters, with edit-to-nick distance identified in the Discussion as the most significant
+  determinant in their dataset. *Full-text verified. Caveat: dataset-specific; contradicts
+  Kim et al. (+1 to +14 largely unremarkable for 1-bp substitutions).*
+  PMID 41208252. https://doi.org/10.1080/13816810.2025.2576786
+
+- **Momplaisir et al. 2025** — Rap1GAP1a identified as a Gαo-GTP effector; G203E, R209H/C and
+  E246G disrupt the interaction. **Full-text verified** (PMC12329598). *Variants tested: G203E,
+  R209H, E246G, N242T, A221D, plus Q205L as control. E246K was not tested.*
+  PMID 40615045. https://doi.org/10.1016/j.jbc.2025.110446
+
+- **Brunori et al. 2026** — conditional G203R knock-in mouse; circuit-dependent phenotypes and
+  opposite caffeine responses by circuit. PMID 41902602. https://doi.org/10.1002/mds.70276
+
+- **Yu et al. 2023** — DeepPrime: prediction of prime-editing efficiency across systems and cell
+  types. *Primary method paper.* PMID 37119812. https://doi.org/10.1016/j.cell.2023.03.034
+
+- **Lee & Kim 2027** — protocol chapter for designing pegRNAs with DeepPrime. *Protocol, not the
+  method paper.* PMID 43015539. https://doi.org/10.1007/978-1-0716-5667-9_3
+
 ## Databases
 
 Ensembl (ENSG00000087258, Compara), UniProt P09471, gnomAD v4 and its ClinVar mirror
@@ -113,7 +137,7 @@ Human Protein Atlas, ClinicalTrials.gov. Full attribution in `CITATION.md`.
 
 ## A note on reading depth
 
-Of the 25 sources, one was read in full, several were read as abstracts with specific figures
+Of the 30 sources, several were read in full, several were read as abstracts with specific figures
 or values checked, and the remainder were read as abstracts only and are marked above. Where a
 number in this project comes from a paper rather than from computation, it comes from a source
 marked as read beyond the abstract.

@@ -122,12 +122,29 @@ report `skip`. A skip is not a pass.
 
 ## Citations
 
-All **25** DOIs cited anywhere in this repository were resolved against Crossref and
-checked for retraction notices on 16 December 2026.
+All **25** DOIs cited in this repository as of 16 December 2026 were resolved against Crossref
+and checked for retraction notices on that date.
 
 - resolve successfully: **25 of 25**
 - retracted: **0**
 - carrying a correction or expression of concern: **0**
+
+**Addendum, 28 December 2026.** Six further DOIs were added to the repository and checked by
+PubMed lookup rather than by the Crossref script, so they are not in the table below. The
+repository now cites **31** unique DOIs in total.
+
+| DOI | PMID | Year | Journal | Verified |
+|---|---|---|---|---|
+| `10.1080/13816810.2025.2576786` | 41208252 | 2026 | Ophthalmic Genetics | indexed; no PMC copy, ranking claim supplied from Discussion |
+| `10.1016/j.jbc.2025.110446` | 40615045 | 2025 | J Biol Chem | full text read (PMC12329598) |
+| `10.1002/mds.70276` | 41902602 | 2026 | Movement Disorders | indexed |
+| `10.1016/j.cell.2023.03.034` | 37119812 | 2023 | Cell | indexed |
+| `10.1007/978-1-0716-5667-9_3` | 43015539 | 2027 | Methods Mol Biol | indexed |
+| `10.1002/ajmg.a.70332` | 43040882 | 2026 | Am J Med Genet A | indexed; abstract read |
+
+No retraction notice was found for any of the six. Note that the NCBI ID converter fails on 16 of
+the repository's DOIs while a direct `[AID]` PubMed search resolves every one — any future audit
+must use `[AID]` search as its fallback, or it will wrongly report indexed papers as unindexed.
 
 | DOI | Year | Journal | Resolves |
 |---|---|---|---|

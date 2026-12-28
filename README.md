@@ -61,12 +61,16 @@ Here's the part that matters most, and it's counterintuitive:
 
 > **Having one broken copy is far worse than having one missing copy.**
 
-Lose a copy of the gene outright and you get mild problems late in life. Children with the
+Lose a copy of the gene outright and you get epilepsy, mild intellectual disability or learning
+difficulties, and dystonia — from childhood, not late in life, and across the 16 reviewed
+individuals the phenotype appears fully penetrant
+([Søndergaard et al. 2026](https://doi.org/10.1002/ajmg.a.70332), PMID 43040882). Children with the
 *broken* copy have devastating disease from infancy. So the damaged protein isn't merely failing
 to work — it's **actively getting in the way** of the healthy copy.
 
-If you've done any programming: a missing function is a crash you can route around. A function
-that grabs a shared resource and never releases it brings the whole program down.
+If you've done any programming: a missing function is a crash — but a recoverable one. A
+function that grabs a shared resource and never releases it brings the whole program down. Both
+are faults; one is survivable. That is the difference here, and it is a difference of degree.
 
 **That asymmetry is the entire reason a treatment might be possible.** Silence or repair the
 broken copy and the good copy can get on with the job.
@@ -276,10 +280,22 @@ RNA-editing approach would have at each of the 12 candidate sites.*
 
 | Tool | Variants it could reach |
 |---|---|
-| Base editor | 34 of 76 |
-| Prime editor | the other 42 |
-| ADAR / RNA editing | 12 — all of which a base editor also reaches |
+| Base editor, cleanly | **24** of 76 |
+| Base editor, with a damaging bystander | 10 — all of which prime editing also reaches without a bystander (all require an NG PAM) |
+| Prime editor only | the other 42 |
+| ADAR / RNA editing | 12 — all are G>A transitions, so all are also base-editable |
 | **Reachable by nothing** | **0** |
+
+Prime editing therefore covers **52 of 76**, not 42. For the ten in the second row there is a
+real choice rather than a single route — and it is not a free one. See
+[`docs/ROUTE_TRADEOFFS.md`](docs/ROUTE_TRADEOFFS.md).
+
+Eight of the ten meet all four headline design criteria (nine meet the geometry criterion), and
+all ten satisfy the fifth, post-edit homology criterion — but all ten require the relaxed NG PAM.
+Whether they outperform dirty base editing depends on (a) the clinical severity of the bystander
+allele relative to the original variant and (b) whether the efficiency cost of an NG PAM and a
+larger payload outweighs eliminating the bystander. Neither has been determined, and the current
+cohort size may not permit determining (a) at all.
 
 I designed and simulated a working guide for **every one** of the 42 that base editing can't
 touch. All 42 restore the reference sequence on paper. On paper means in silico; none of it has
