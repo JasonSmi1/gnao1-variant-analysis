@@ -3,9 +3,9 @@
 > **An undergraduate bioinformatics study**
 > Student: Jason S.
 
-> AI Agent: Claude Opus 5
+> AI Agent: Claude Opus 5, DeepSeek
 
-> This entire project was written by Claude and cross-checked by myself, mostly for fun because I have too much time. None will be used or attempted to be published.
+> This entire project was written by Claude and cross-checked by myself, mostly for fun because I have too much time. None will be attempted to be published formally.
 
 > Research pathway: [CODE — Characterizing Our DNA Exceptions](https://www.hudsonalphacode.org/), HudsonAlpha Institute for Biotechnology
 
